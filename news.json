@@ -1,0 +1,57 @@
+{
+ "updated": "6 декабря 2026, 18:00",
+ "items": [
+  {
+   "tag": "Рынок",
+   "title": "IDC: смартфоны продолжат дорожать в 2027 году",
+   "text": "По прогнозу IDC, средняя цена смартфона в 2026 году вырастет на 28,7% и ещё на 16,5% в 2027-м. Причина в дефиците памяти: производители уже закладывают повышение цен на 10–30%.",
+   "source": "IDC",
+   "url": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027/",
+   "shop": "/mobilnye-telefony/",
+   "shopText": "Смартфоны по текущим ценам"
+  },
+  {
+   "tag": "Память",
+   "title": "Micron ушла с рынка флеш-памяти для смартфонов",
+   "text": "Глава Micron Санджей Мехротра заявил, что компания практически вышла из мобильной NAND-памяти и отдаёт мощности под SSD для дата-центров. Оперативную память LPDDR5X и LPDDR6 для телефонов Micron выпускать продолжит.",
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6"
+  },
+  {
+   "tag": "Samsung",
+   "title": "Galaxy S25 могут запретить ввозить в США",
+   "text": "Комиссия по международной торговле США решила, что Samsung нарушила патент Maxell на функцию камеры. Если президент США не отменит решение за 60 дней, запрет на ввоз Galaxy S25 вступит в силу в конце января 2027 года.",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2336574/samsung-galaxy-s25-possible-us-import-ban-camera-feature/",
+   "shop": "/mobilnye-telefony/smartfony-samsung/galaxy-s25/",
+   "shopText": "Galaxy S25 в каталоге"
+  },
+  {
+   "tag": "Google",
+   "title": "Вышла первая бета Android 18",
+   "text": "Google начала рассылать Android 18 Beta 1 на смартфоны Pixel. Версия рассчитана на разработчиков, а финальный релиз ожидается во втором квартале 2027 года.",
+   "source": "Android Developers",
+   "url": "https://developer.android.com/blog/posts/the-first-beta-of-android-18",
+   "shop": "/brand/Google/",
+   "shopText": "Смартфоны Pixel"
+  },
+  {
+   "tag": "Xiaomi",
+   "title": "Xiaomi 18 покажут в Китае в декабре",
+   "text": "Президент Xiaomi в Китае Лу Вэйбин подтвердил в Weibo, что базовый Xiaomi 18 выйдет в этом месяце. Точную дату компания пока не назвала.",
+   "source": "91mobiles",
+   "url": "https://www.91mobiles.com/hub/xiaomi-18-design-official-look-dual-200mp-cameras/",
+   "shop": "/brand/Xiaomi/",
+   "shopText": "Xiaomi в каталоге"
+  },
+  {
+   "tag": "Huawei",
+   "title": "Huawei Mate X8 поступил в продажу в Китае",
+   "text": "Складной Mate X8 с экраном 8,2 дюйма и батареей 6200 мА·ч продаётся в Китае с 4 декабря, цена начинается от 12 999 юаней. Чем он отличается от Mate X7, мы разобрали в блоге.",
+   "source": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-huawei-mate-x8-price-specs-apac-china/",
+   "shop": "/blog/huawei-mate-x8-chto-izmenilos/",
+   "shopText": "Наш разбор"
+  }
+ ]
+}
