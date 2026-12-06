@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ключ API wearetech.ru</title>
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 16px;color:#1f2937}code{display:block;padding:12px;background:#f3f4f6;border-radius:8px;word-break:break-all;font-size:15px}button{margin-top:10px;padding:8px 16px;border-radius:8px;border:1px solid #1f2937;background:#1f2937;color:#fff;cursor:pointer}.err{color:#b91c1c}</style></head>
+<body><h1>Ключ API для публикации постов</h1><div id="box"></div>
+<script>
+(function(){
+  var h=new URLSearchParams(location.hash.slice(1)), t=h.get('access_token'), box=document.getElementById('box');
+  history.replaceState(null,'',location.pathname);
+  if(!t){ box.innerHTML='<p class="err">Ключа нет в адресе'+(h.get('error')?' (ошибка: '+h.get('error')+')':'')+'. Попробуйте ещё раз.</p>'; return; }
+  box.innerHTML='<p>Скопируйте ключ и вставьте его в GitHub: Settings → Secrets and variables → Actions → New repository secret, имя <b>WA_TOKEN</b>.</p><code id="t"></code><button id="c">Скопировать</button><p>Ключ видите только вы: он не отправляется ни на какой сервер и пропадёт с этой страницы, когда вы её закроете.</p>';
+  document.getElementById('t').textContent=t;
+  document.getElementById('c').onclick=function(){navigator.clipboard.writeText(t).then(function(){document.getElementById('c').textContent='Скопировано';});};
+})();
+</script></body></html>
