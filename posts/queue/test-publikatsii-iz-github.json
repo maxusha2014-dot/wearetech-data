@@ -1,1 +1,12 @@
-{"title": "Тест публикации из GitHub", "url": "test-publikatsii-iz-github", "text": "<p>Проверка автоматической публикации. Пост останется черновиком.</p>", "meta_title": "Тест | WeAreTech", "meta_description": "Тест", "meta_keywords": "тест", "cover": "covers/test-publikatsii-iz-github.png", "status": "draft"}
+{
+ "title": "Тест публикации из GitHub",
+ "url": "test-publikatsii-iz-github",
+ "text": "<p>Проверка автоматической публикации. Пост останется черновиком.</p>",
+ "meta_title": "Тест | WeAreTech",
+ "meta_description": "Тест",
+ "meta_keywords": "тест",
+ "cover": "covers/test-publikatsii-iz-github.png",
+ "status": "draft",
+ "post_id": 8,
+ "cover_url": "https://wearetech.ru/wa-data/public/photos/12/00/12/12.970.png"
+}

@@ -59,22 +59,35 @@ def main():
         p = json.load(open(path, encoding='utf-8'))
         print('==', path, p.get('title'))
         try:
-            cover = None
-            if p.get('cover') and os.path.exists(p['cover']):
+            def save_progress():  # чтобы при повторном запуске не создать пост и обложку второй раз
+                json.dump(p, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+            cover = p.get('cover_url')
+            if not cover and p.get('cover') and os.path.exists(p['cover']):
                 with open(p['cover'], 'rb') as fh:
                     info = api('photos.photo.add', data={'status': 1, 'name': p['title']},
                                files={'file': (os.path.basename(p['cover']), fh, 'image/png')})
                 cover = photo_url(info)
+                p['cover_url'] = cover
+                save_progress()
                 print('обложка:', cover)
-            post = api('blog.post.add', data={'blog_id': BLOG_ID, 'title': p['title']})
-            pid = post['id']
+            pid = p.get('post_id')
+            if not pid:
+                post = api('blog.post.add', data={'blog_id': BLOG_ID, 'title': p['title']})
+                pid = post['id']
+                p['post_id'] = pid
+                save_progress()
             upd = {k: p[k] for k in ('title', 'text', 'url', 'meta_title', 'meta_description', 'meta_keywords') if p.get(k)}
             if p.get('status') == 'draft':  # тестовый или отложенный пост: оставить черновиком
                 upd['status'] = 'draft'
-            post = api('blog.post.update', data=upd, params={'id': pid})
+            try:
+                post = api('blog.post.update', data=upd, params={'id': pid})
+            except RuntimeError as e:
+                # после сохранения метод перечитывает пост поиском, который не видит черновики: данные уже записаны
+                if 'Post not found' not in str(e) or p.get('status') != 'draft':
+                    raise
+                post = {}
             url = post.get('url') or p.get('url')
             print('опубликован id=%s url=%s' % (pid, url))
-            p['post_id'] = pid
             p['post_url'] = '%s/blog/%s/' % (SITE, url)
             if cover:
                 p['cover_url'] = cover
