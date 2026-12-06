@@ -21,12 +21,12 @@ import requests
 SITE = 'https://wearetech.ru'
 TOKEN = os.environ.get('WA_TOKEN', '').strip()
 BLOG_ID = int(os.environ.get('WA_BLOG_ID', '1'))
-HDR = {'Authorization': 'Bearer ' + TOKEN}
 
 
 def api(method, data=None, files=None, params=None):
+    # хостинг отрезает заголовок Authorization, поэтому ключ передаём полем POST-запроса
     r = requests.post(SITE + '/api.php/' + method, params=dict(params or {}, format='json'),
-                      data=data or {}, files=files, headers=HDR, timeout=120)
+                      data=dict(data or {}, access_token=TOKEN), files=files, timeout=120)
     try:
         j = r.json()
     except ValueError:
