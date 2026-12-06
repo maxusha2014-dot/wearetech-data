@@ -8,7 +8,8 @@
   "meta_title": "... | WeAreTech",
   "meta_description": "...",
   "meta_keywords": "...",
-  "cover": "covers/slug-posta.png"         # обложка 1600x900 в репозитории, необязательно
+  "cover": "covers/slug-posta.png",        # обложка 1600x900 в репозитории, необязательно
+  "status": "draft"                        # необязательно: сохранить черновиком, не публиковать
 }
 После публикации файл переносится в posts/published/, туда же дописываются id поста и адрес обложки;
 адрес обложки добавляется в covers.json (по нему тема подставляет картинку в карточку поста).
@@ -68,6 +69,8 @@ def main():
             post = api('blog.post.add', data={'blog_id': BLOG_ID, 'title': p['title']})
             pid = post['id']
             upd = {k: p[k] for k in ('title', 'text', 'url', 'meta_title', 'meta_description', 'meta_keywords') if p.get(k)}
+            if p.get('status') == 'draft':  # тестовый или отложенный пост: оставить черновиком
+                upd['status'] = 'draft'
             post = api('blog.post.update', data=upd, params={'id': pid})
             url = post.get('url') or p.get('url')
             print('опубликован id=%s url=%s' % (pid, url))
