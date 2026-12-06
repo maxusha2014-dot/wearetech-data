@@ -1,0 +1,1517 @@
+{
+ "updated": "6 декабря 2026",
+ "models": [
+  {
+   "t": "phone",
+   "n": "iPhone 16",
+   "u": "/mobilnye-telefony/smartfony-apple/iphone-16/"
+  },
+  {
+   "t": "phone",
+   "n": "iPhone 16 Plus",
+   "u": "/mobilnye-telefony/smartfony-apple/iphone-16-plus/"
+  },
+  {
+   "t": "phone",
+   "n": "iPhone 16 Pro",
+   "u": "/mobilnye-telefony/smartfony-apple/iphone-16-pro/"
+  },
+  {
+   "t": "phone",
+   "n": "iPhone 16 Pro Max",
+   "u": "/mobilnye-telefony/smartfony-apple/iphone-16-pro-max/"
+  },
+  {
+   "t": "phone",
+   "n": "iPhone 17",
+   "u": "/mobilnye-telefony/smartfony-apple/17/"
+  },
+  {
+   "t": "phone",
+   "n": "iPhone 17e",
+   "u": "/mobilnye-telefony/smartfony-apple/iphone-17e/"
+  },
+  {
+   "t": "phone",
+   "n": "iPhone 17 Air",
+   "u": "/mobilnye-telefony/smartfony-apple/17-air/"
+  },
+  {
+   "t": "phone",
+   "n": "iPhone 17 Pro",
+   "u": "/mobilnye-telefony/smartfony-apple/17-pro/"
+  },
+  {
+   "t": "phone",
+   "n": "iPhone 17 Pro Max",
+   "u": "/mobilnye-telefony/smartfony-apple/17-pro-max/"
+  },
+  {
+   "t": "phone",
+   "n": "iPhone 18 Pro",
+   "u": "/mobilnye-telefony/smartfony-apple/iphone-18-pro/"
+  },
+  {
+   "t": "phone",
+   "n": "iPhone 18 Pro Max",
+   "u": "/mobilnye-telefony/smartfony-apple/iphone-18-pro-max/"
+  },
+  {
+   "t": "phone",
+   "n": "iPhone Duo",
+   "u": "/mobilnye-telefony/smartfony-apple/iphone-duo/"
+  },
+  {
+   "t": "phone",
+   "n": "Google Pixel 10a",
+   "u": "/mobilnye-telefony/smartfony-google/pixel-10a/"
+  },
+  {
+   "t": "phone",
+   "n": "Google Pixel 11",
+   "u": "/mobilnye-telefony/smartfony-google/pixel-11/"
+  },
+  {
+   "t": "phone",
+   "n": "Google Pixel 11 Pro",
+   "u": "/mobilnye-telefony/smartfony-google/pixel-11-pro/"
+  },
+  {
+   "t": "phone",
+   "n": "Google Pixel 11 Pro XL",
+   "u": "/mobilnye-telefony/smartfony-google/pixel-11-pro-xl/"
+  },
+  {
+   "t": "phone",
+   "n": "Google Pixel 11 Pro Fold",
+   "u": "/mobilnye-telefony/smartfony-google/pixel-11-pro-fold/"
+  },
+  {
+   "t": "phone",
+   "n": "Honor X5d Plus",
+   "u": "/mobilnye-telefony/smartfony-honor/x5d-plus/"
+  },
+  {
+   "t": "phone",
+   "n": "Honor X7d",
+   "u": "/mobilnye-telefony/smartfony-honor/x7d/"
+  },
+  {
+   "t": "phone",
+   "n": "Honor X7e",
+   "u": "/mobilnye-telefony/smartfony-honor/x7e/"
+  },
+  {
+   "t": "phone",
+   "n": "Honor X6e",
+   "u": "/mobilnye-telefony/smartfony-honor/honor-x6e/"
+  },
+  {
+   "t": "phone",
+   "n": "Honor X8d",
+   "u": "/mobilnye-telefony/smartfony-honor/x8d/"
+  },
+  {
+   "t": "phone",
+   "n": "Honor X9d",
+   "u": "/mobilnye-telefony/smartfony-honor/x9d/"
+  },
+  {
+   "t": "phone",
+   "n": "Honor X9e Pro",
+   "u": "/mobilnye-telefony/smartfony-honor/honor-x9e-pro/"
+  },
+  {
+   "t": "phone",
+   "n": "Honor Turbo",
+   "u": "/mobilnye-telefony/smartfony-honor/honor-turbo/"
+  },
+  {
+   "t": "phone",
+   "n": "Honor 400",
+   "u": "/mobilnye-telefony/smartfony-honor/400/"
+  },
+  {
+   "t": "phone",
+   "n": "Honor 400 Pro",
+   "u": "/mobilnye-telefony/smartfony-honor/400-pro/"
+  },
+  {
+   "t": "phone",
+   "n": "Honor 600 Lite",
+   "u": "/mobilnye-telefony/smartfony-honor/600-lite/"
+  },
+  {
+   "t": "phone",
+   "n": "Honor 600",
+   "u": "/mobilnye-telefony/smartfony-honor/600/"
+  },
+  {
+   "t": "phone",
+   "n": "Honor 600 Pro",
+   "u": "/mobilnye-telefony/smartfony-honor/600-pro/"
+  },
+  {
+   "t": "phone",
+   "n": "Honor Magic 7",
+   "u": "/mobilnye-telefony/smartfony-honor/magic-7/"
+  },
+  {
+   "t": "phone",
+   "n": "Honor Magic 7 Pro",
+   "u": "/mobilnye-telefony/smartfony-honor/magic-7-pro/"
+  },
+  {
+   "t": "phone",
+   "n": "Honor Magic 8 Pro",
+   "u": "/mobilnye-telefony/smartfony-honor/magic-8-pro/"
+  },
+  {
+   "t": "phone",
+   "n": "Huawei Nova Y74",
+   "u": "/mobilnye-telefony/smartfony-huawei/nova-y74/"
+  },
+  {
+   "t": "phone",
+   "n": "Huawei Nova 14i",
+   "u": "/mobilnye-telefony/smartfony-huawei/nova-14i/"
+  },
+  {
+   "t": "phone",
+   "n": "Huawei Nova 15",
+   "u": "/mobilnye-telefony/smartfony-huawei/nova-15/"
+  },
+  {
+   "t": "phone",
+   "n": "Huawei Nova 15 Pro",
+   "u": "/mobilnye-telefony/smartfony-huawei/nova-15-pro/"
+  },
+  {
+   "t": "phone",
+   "n": "Huawei Nova 15 Max",
+   "u": "/mobilnye-telefony/smartfony-huawei/nova-15-max/"
+  },
+  {
+   "t": "phone",
+   "n": "Huawei Nova 16z",
+   "u": "/mobilnye-telefony/smartfony-huawei/huawei-nova-16z/"
+  },
+  {
+   "t": "phone",
+   "n": "Huawei Nova 16s",
+   "u": "/mobilnye-telefony/smartfony-huawei/huawei-nova-16s/"
+  },
+  {
+   "t": "phone",
+   "n": "Huawei Nova 16s Pro",
+   "u": "/mobilnye-telefony/smartfony-huawei/huawei-nova-16s-pro/"
+  },
+  {
+   "t": "phone",
+   "n": "Huawei Pura 80",
+   "u": "/mobilnye-telefony/smartfony-huawei/pura-80/"
+  },
+  {
+   "t": "phone",
+   "n": "Huawei Pura 80 Pro",
+   "u": "/mobilnye-telefony/smartfony-huawei/pura-80-pro/"
+  },
+  {
+   "t": "phone",
+   "n": "Huawei Pura 80 Ultra",
+   "u": "/mobilnye-telefony/smartfony-huawei/pura-80-ultra/"
+  },
+  {
+   "t": "phone",
+   "n": "Huawei Pura 90s Pro",
+   "u": "/mobilnye-telefony/smartfony-huawei/pura-90s-pro/"
+  },
+  {
+   "t": "phone",
+   "n": "Huawei Pura 90s Pro Max",
+   "u": "/mobilnye-telefony/smartfony-huawei/pura-90s-pro-max/"
+  },
+  {
+   "t": "phone",
+   "n": "Huawei Mate 80 Pro",
+   "u": "/mobilnye-telefony/smartfony-huawei/mate-80-pro/"
+  },
+  {
+   "t": "phone",
+   "n": "Huawei Mate X7",
+   "u": "/mobilnye-telefony/smartfony-huawei/mate-x7/"
+  },
+  {
+   "t": "phone",
+   "n": "Huawei Mate XT",
+   "u": "/mobilnye-telefony/smartfony-huawei/mate-xt/"
+  },
+  {
+   "t": "phone",
+   "n": "OnePlus 15R",
+   "u": "/mobilnye-telefony/smartfony-oneplus/15r/"
+  },
+  {
+   "t": "phone",
+   "n": "OnePlus 15",
+   "u": "/mobilnye-telefony/smartfony-oneplus/15/"
+  },
+  {
+   "t": "phone",
+   "n": "OnePlus Nord CE6",
+   "u": "/mobilnye-telefony/smartfony-oneplus/nord-ce6/"
+  },
+  {
+   "t": "phone",
+   "n": "OnePlus Nord 6",
+   "u": "/mobilnye-telefony/smartfony-oneplus/nord-6/"
+  },
+  {
+   "t": "phone",
+   "n": "Poco C81 Pro",
+   "u": "/mobilnye-telefony/smartfony-poco/c81-pro/"
+  },
+  {
+   "t": "phone",
+   "n": "Poco C85",
+   "u": "/mobilnye-telefony/smartfony-poco/c85/"
+  },
+  {
+   "t": "phone",
+   "n": "Poco C95 Pro",
+   "u": "/mobilnye-telefony/smartfony-poco/poco-c95-pro/"
+  },
+  {
+   "t": "phone",
+   "n": "Poco M7",
+   "u": "/mobilnye-telefony/smartfony-poco/m7/"
+  },
+  {
+   "t": "phone",
+   "n": "Poco M8s 5G",
+   "u": "/mobilnye-telefony/smartfony-poco/m8s-5g/"
+  },
+  {
+   "t": "phone",
+   "n": "Poco M8",
+   "u": "/mobilnye-telefony/smartfony-poco/m8/"
+  },
+  {
+   "t": "phone",
+   "n": "Poco M8 Pro",
+   "u": "/mobilnye-telefony/smartfony-poco/m8-pro/"
+  },
+  {
+   "t": "phone",
+   "n": "Poco X8",
+   "u": "/mobilnye-telefony/smartfony-poco/poco-x8/"
+  },
+  {
+   "t": "phone",
+   "n": "Poco X8 Pro",
+   "u": "/mobilnye-telefony/smartfony-poco/x8-pro/"
+  },
+  {
+   "t": "phone",
+   "n": "Poco X8 Pro Max",
+   "u": "/mobilnye-telefony/smartfony-poco/x8-pro-max/"
+  },
+  {
+   "t": "phone",
+   "n": "Poco F8 Pro",
+   "u": "/mobilnye-telefony/smartfony-poco/f8-pro/"
+  },
+  {
+   "t": "phone",
+   "n": "Poco F8 Ultra",
+   "u": "/mobilnye-telefony/smartfony-poco/f8-ultra/"
+  },
+  {
+   "t": "phone",
+   "n": "Poco F9 Pro",
+   "u": "/mobilnye-telefony/smartfony-poco/poco-f9-pro/"
+  },
+  {
+   "t": "phone",
+   "n": "Poco F9 Ultra",
+   "u": "/mobilnye-telefony/smartfony-poco/poco-f9-ultra/"
+  },
+  {
+   "t": "phone",
+   "n": "Realme C85",
+   "u": "/mobilnye-telefony/smartfony-realme/c85/"
+  },
+  {
+   "t": "phone",
+   "n": "Realme C85 Pro",
+   "u": "/mobilnye-telefony/smartfony-realme/c85-pro/"
+  },
+  {
+   "t": "phone",
+   "n": "Realme C100i",
+   "u": "/mobilnye-telefony/smartfony-realme/c100i/"
+  },
+  {
+   "t": "phone",
+   "n": "Realme C100x",
+   "u": "/mobilnye-telefony/smartfony-realme/c100x/"
+  },
+  {
+   "t": "phone",
+   "n": "Realme 16 5G",
+   "u": "/mobilnye-telefony/smartfony-realme/16-5g/"
+  },
+  {
+   "t": "phone",
+   "n": "Realme 16 Pro 5G",
+   "u": "/mobilnye-telefony/smartfony-realme/16-pro-5g/"
+  },
+  {
+   "t": "phone",
+   "n": "Realme 16 Pro+ 5G",
+   "u": "/mobilnye-telefony/smartfony-realme/16-pro-plus-5g/"
+  },
+  {
+   "t": "phone",
+   "n": "Realme GT 7T",
+   "u": "/mobilnye-telefony/smartfony-realme/gt-7t/"
+  },
+  {
+   "t": "phone",
+   "n": "Realme GT 7",
+   "u": "/mobilnye-telefony/smartfony-realme/gt-7/"
+  },
+  {
+   "t": "phone",
+   "n": "Realme GT 8 Pro",
+   "u": "/mobilnye-telefony/smartfony-realme/gt-8-pro/"
+  },
+  {
+   "t": "phone",
+   "n": "Redmi A7 Pro",
+   "u": "/mobilnye-telefony/smartfony-redmi/a7-pro/"
+  },
+  {
+   "t": "phone",
+   "n": "Redmi Note 15 Pro",
+   "u": "/mobilnye-telefony/smartfony-redmi/note-15-pro/"
+  },
+  {
+   "t": "phone",
+   "n": "Redmi Note 15 Pro 5G",
+   "u": "/mobilnye-telefony/smartfony-redmi/note-15-pro-5g/"
+  },
+  {
+   "t": "phone",
+   "n": "Redmi Note 15 Pro+",
+   "u": "/mobilnye-telefony/smartfony-redmi/note-15-pro-plus/"
+  },
+  {
+   "t": "phone",
+   "n": "Redmi 17",
+   "u": "/mobilnye-telefony/smartfony-redmi/17/"
+  },
+  {
+   "t": "phone",
+   "n": "Redmi 17 5G",
+   "u": "/mobilnye-telefony/smartfony-redmi/17-5g/"
+  },
+  {
+   "t": "phone",
+   "n": "Redmi Note 17",
+   "u": "/mobilnye-telefony/smartfony-redmi/redmi-note-17/"
+  },
+  {
+   "t": "phone",
+   "n": "Redmi Note 17 5G",
+   "u": "/mobilnye-telefony/smartfony-redmi/note-17-5g/"
+  },
+  {
+   "t": "phone",
+   "n": "Redmi Note 17 Pro 5G",
+   "u": "/mobilnye-telefony/smartfony-redmi/redmi-note-17-pro-5g/"
+  },
+  {
+   "t": "phone",
+   "n": "Redmi Note 17 Pro Max 5G",
+   "u": "/mobilnye-telefony/smartfony-redmi/redmi-note-17-pro-max-5g/"
+  },
+  {
+   "t": "phone",
+   "n": "Samsung Galaxy A07",
+   "u": "/mobilnye-telefony/smartfony-samsung/galaxy-a07/"
+  },
+  {
+   "t": "phone",
+   "n": "Samsung Galaxy A07s",
+   "u": "/mobilnye-telefony/smartfony-samsung/samsung-galaxy-a07s/"
+  },
+  {
+   "t": "phone",
+   "n": "Samsung Galaxy A08",
+   "u": "/mobilnye-telefony/smartfony-samsung/samsung-galaxy-a08/"
+  },
+  {
+   "t": "phone",
+   "n": "Samsung Galaxy A17",
+   "u": "/mobilnye-telefony/smartfony-samsung/galaxy-a17/"
+  },
+  {
+   "t": "phone",
+   "n": "Samsung Galaxy A18",
+   "u": "/mobilnye-telefony/smartfony-samsung/samsung-galaxy-a18/"
+  },
+  {
+   "t": "phone",
+   "n": "Samsung Galaxy A27 5G",
+   "u": "/mobilnye-telefony/smartfony-samsung/galaxy-a27-5g/"
+  },
+  {
+   "t": "phone",
+   "n": "Samsung Galaxy A37",
+   "u": "/mobilnye-telefony/smartfony-samsung/galaxy-a37/"
+  },
+  {
+   "t": "phone",
+   "n": "Samsung Galaxy A57",
+   "u": "/mobilnye-telefony/smartfony-samsung/galaxy-a57/"
+  },
+  {
+   "t": "phone",
+   "n": "Samsung Galaxy S25 FE",
+   "u": "/mobilnye-telefony/smartfony-samsung/galaxy-s25-fe/"
+  },
+  {
+   "t": "phone",
+   "n": "Samsung Galaxy S25 Edge",
+   "u": "/mobilnye-telefony/smartfony-samsung/galaxy-s25-edge/"
+  },
+  {
+   "t": "phone",
+   "n": "Samsung Galaxy S25",
+   "u": "/mobilnye-telefony/smartfony-samsung/galaxy-s25/"
+  },
+  {
+   "t": "phone",
+   "n": "Samsung Galaxy S25+",
+   "u": "/mobilnye-telefony/smartfony-samsung/galaxy-s25-plus/"
+  },
+  {
+   "t": "phone",
+   "n": "Samsung Galaxy S25 Ultra",
+   "u": "/mobilnye-telefony/smartfony-samsung/galaxy-s25-ultra/"
+  },
+  {
+   "t": "phone",
+   "n": "Samsung Galaxy S26 FE",
+   "u": "/mobilnye-telefony/smartfony-samsung/samsung-galaxy-s26-fe/"
+  },
+  {
+   "t": "phone",
+   "n": "Samsung Galaxy S26",
+   "u": "/mobilnye-telefony/smartfony-samsung/galaxy-s26/"
+  },
+  {
+   "t": "phone",
+   "n": "Samsung Galaxy S26+",
+   "u": "/mobilnye-telefony/smartfony-samsung/galaxy-s26-plus/"
+  },
+  {
+   "t": "phone",
+   "n": "Samsung Galaxy S26 Ultra",
+   "u": "/mobilnye-telefony/smartfony-samsung/galaxy-s26-ultra/"
+  },
+  {
+   "t": "phone",
+   "n": "Samsung Galaxy Z Flip8",
+   "u": "/mobilnye-telefony/smartfony-samsung/galaxy-z-flip8/"
+  },
+  {
+   "t": "phone",
+   "n": "Samsung Galaxy Z Fold8",
+   "u": "/mobilnye-telefony/smartfony-samsung/galaxy-z-fold8/"
+  },
+  {
+   "t": "phone",
+   "n": "Samsung Galaxy Z Fold8 Ultra",
+   "u": "/mobilnye-telefony/smartfony-samsung/galaxy-z-fold8-ultra/"
+  },
+  {
+   "t": "phone",
+   "n": "Xiaomi 17",
+   "u": "/mobilnye-telefony/smartfony-xiaomi/17/"
+  },
+  {
+   "t": "phone",
+   "n": "Xiaomi 17T",
+   "u": "/mobilnye-telefony/smartfony-xiaomi/17t/"
+  },
+  {
+   "t": "phone",
+   "n": "Xiaomi 17T Pro",
+   "u": "/mobilnye-telefony/smartfony-xiaomi/17t-pro/"
+  },
+  {
+   "t": "phone",
+   "n": "Xiaomi 17 Pro",
+   "u": "/mobilnye-telefony/smartfony-xiaomi/17-pro/"
+  },
+  {
+   "t": "phone",
+   "n": "Xiaomi 17 Pro Max",
+   "u": "/mobilnye-telefony/smartfony-xiaomi/17-pro-max/"
+  },
+  {
+   "t": "phone",
+   "n": "Xiaomi 18 Pro Max",
+   "u": "/mobilnye-telefony/smartfony-xiaomi/xiaomi-18-pro-max/"
+  },
+  {
+   "t": "phone",
+   "n": "Xiaomi 17 Ultra",
+   "u": "/mobilnye-telefony/smartfony-xiaomi/17-ultra/"
+  },
+  {
+   "t": "phone",
+   "n": "Xiaomi MIX Flip",
+   "u": "/mobilnye-telefony/smartfony-xiaomi/mix-flip/"
+  },
+  {
+   "t": "tablet",
+   "n": "Apple iPad mini 7gen (A17 Pro)",
+   "u": "/planshety/planshety-apple/ipad-mini-7gen-a17-pro/"
+  },
+  {
+   "t": "tablet",
+   "n": "Apple iPad Mini OLED",
+   "u": "/planshety/planshety-apple/apple-ipad-mini-oled/"
+  },
+  {
+   "t": "tablet",
+   "n": "Apple iPad 11\" (A16)",
+   "u": "/planshety/planshety-apple/ipad-11-a16/"
+  },
+  {
+   "t": "tablet",
+   "n": "Apple iPad Air 11\" (M3)",
+   "u": "/planshety/planshety-apple/ipad-air-11-m3/"
+  },
+  {
+   "t": "tablet",
+   "n": "Apple iPad Air 13\" (M3)",
+   "u": "/planshety/planshety-apple/ipad-air-13-m3/"
+  },
+  {
+   "t": "tablet",
+   "n": "Apple iPad Air 11\" (M4) 2026",
+   "u": "/planshety/planshety-apple/ipad-air-11-m4/"
+  },
+  {
+   "t": "tablet",
+   "n": "Apple iPad Air 13\" (M4) 2026",
+   "u": "/planshety/planshety-apple/ipad-air-13-m4-2026/"
+  },
+  {
+   "t": "tablet",
+   "n": "Apple iPad Pro 11\" (M4)",
+   "u": "/planshety/planshety-apple/ipad-pro-11-m4/"
+  },
+  {
+   "t": "tablet",
+   "n": "Apple iPad Pro 13\" (M4)",
+   "u": "/planshety/planshety-apple/ipad-pro-13-m4/"
+  },
+  {
+   "t": "tablet",
+   "n": "Apple iPad Pro 11\" (M5)",
+   "u": "/planshety/planshety-apple/ipad-pro-11-m5/"
+  },
+  {
+   "t": "tablet",
+   "n": "Apple iPad Pro 13\" (M5)",
+   "u": "/planshety/planshety-apple/ipad-pro-13-m5/"
+  },
+  {
+   "t": "tablet",
+   "n": "Honor Pad N Series",
+   "u": "/planshety/planshety-honor/honor-pad-x8a/"
+  },
+  {
+   "t": "tablet",
+   "n": "Honor Pad X Series",
+   "u": "/planshety/planshety-honor/honor-pad-x9a/"
+  },
+  {
+   "t": "tablet",
+   "n": "Honor MagicPad Series",
+   "u": "/planshety/planshety-honor/honor-magicpad-series/"
+  },
+  {
+   "t": "tablet",
+   "n": "Huawei MatePad 11.5\" S",
+   "u": "/planshety/planshety-huawei/matepad-11-5-s/"
+  },
+  {
+   "t": "tablet",
+   "n": "Huawei MatePad SE 11\"",
+   "u": "/planshety/planshety-huawei/matepad-se-11/"
+  },
+  {
+   "t": "tablet",
+   "n": "Huawei MatePad Mini",
+   "u": "/planshety/planshety-huawei/matepad-mini/"
+  },
+  {
+   "t": "tablet",
+   "n": "Huawei MatePad Air",
+   "u": "/planshety/planshety-huawei/huawei-matepad-air/"
+  },
+  {
+   "t": "tablet",
+   "n": "Huawei MatePad Pro 12.2\"",
+   "u": "/planshety/planshety-huawei/matepad-pro-12-2/"
+  },
+  {
+   "t": "tablet",
+   "n": "Huawei MatePad Pro Max",
+   "u": "/planshety/planshety-huawei/matepad-pro-max/"
+  },
+  {
+   "t": "tablet",
+   "n": "OnePlus Pad Lite",
+   "u": "/planshety/planshety-oneplus/oneplus-pad-lite/"
+  },
+  {
+   "t": "tablet",
+   "n": "OnePlus Pad Go 2",
+   "u": "/planshety/planshety-oneplus/oneplus-pad-go-2/"
+  },
+  {
+   "t": "tablet",
+   "n": "OnePlus Pad 4",
+   "u": "/planshety/planshety-oneplus/oneplus-pad-4/"
+  },
+  {
+   "t": "tablet",
+   "n": "Poco Pad C1",
+   "u": "/planshety/planshety-poco/poco-pad-c1/"
+  },
+  {
+   "t": "tablet",
+   "n": "Poco Pad M1",
+   "u": "/planshety/planshety-poco/poco-pad-m1/"
+  },
+  {
+   "t": "tablet",
+   "n": "Poco Pad X1",
+   "u": "/planshety/planshety-poco/poco-pad-x1/"
+  },
+  {
+   "t": "tablet",
+   "n": "Redmi Pad 2 9.7\"",
+   "u": "/planshety/planshety-redmi/redmi-pad-2-9-7/"
+  },
+  {
+   "t": "tablet",
+   "n": "Redmi Pad 2",
+   "u": "/planshety/planshety-redmi/redmi-pad-2/"
+  },
+  {
+   "t": "tablet",
+   "n": "Redmi Pad 2 Pro",
+   "u": "/planshety/planshety-redmi/redmi-pad-2-pro/"
+  },
+  {
+   "t": "tablet",
+   "n": "Samsung Galaxy Tab A11",
+   "u": "/planshety/planshety-samsung/galaxy-tab-a11/"
+  },
+  {
+   "t": "tablet",
+   "n": "Samsung Galaxy Tab A11+",
+   "u": "/planshety/planshety-samsung/galaxy-tab-a11-plus/"
+  },
+  {
+   "t": "tablet",
+   "n": "Samsung Galaxy Tab S11 5G",
+   "u": "/planshety/planshety-samsung/tab-s11-5g/"
+  },
+  {
+   "t": "tablet",
+   "n": "Samsung Galaxy Tab S11 Ultra 5G",
+   "u": "/planshety/planshety-samsung/galaxy-tab-s11-ultra-5g/"
+  },
+  {
+   "t": "tablet",
+   "n": "Samsung Galaxy Tab S12+",
+   "u": "/planshety/planshety-samsung/samsung-galaxy-tab-s12-plus/"
+  },
+  {
+   "t": "tablet",
+   "n": "Samsung Galaxy Tab S12 Ultra",
+   "u": "/planshety/planshety-samsung/samsung-galaxy-tab-s12-ultra/"
+  },
+  {
+   "t": "tablet",
+   "n": "Xiaomi Pad Mini (Redmi K Pad)",
+   "u": "/planshety/planshety-xiaomi/xiaomi-pad-mini-redmi-k-pad/"
+  },
+  {
+   "t": "tablet",
+   "n": "Xiaomi Pad 8",
+   "u": "/planshety/planshety-xiaomi/xiaomi-pad-8/"
+  },
+  {
+   "t": "tablet",
+   "n": "Xiaomi Pad 8 Pro",
+   "u": "/planshety/planshety-xiaomi/xiaomi-pad-8-pro/"
+  },
+  {
+   "t": "pc",
+   "n": "Apple iMac 2026",
+   "u": "/kompyutery-i-noutbuki/monobloki/apple-imac-2026/"
+  },
+  {
+   "t": "pc",
+   "n": "Apple iMac",
+   "u": "/kompyutery-i-noutbuki/monobloki/apple-imac/"
+  },
+  {
+   "t": "laptop",
+   "n": "Apple MacBook Neo",
+   "u": "/kompyutery-i-noutbuki/noutbuki/noutbuki-apple/macbook-neo/"
+  },
+  {
+   "t": "laptop",
+   "n": "Apple MacBook Air 13 (M5)",
+   "u": "/kompyutery-i-noutbuki/noutbuki/noutbuki-apple/macbook-air/apple-macbook-air-13-m5/"
+  },
+  {
+   "t": "laptop",
+   "n": "Apple MacBook Air 13 (Custom)",
+   "u": "/kompyutery-i-noutbuki/noutbuki/noutbuki-apple/macbook-air/apple-macbook-air-13-custom/"
+  },
+  {
+   "t": "laptop",
+   "n": "Apple MacBook Air 15 (M5)",
+   "u": "/kompyutery-i-noutbuki/noutbuki/noutbuki-apple/macbook-air-15/apple-macbook-air-15-m5/"
+  },
+  {
+   "t": "laptop",
+   "n": "Apple MacBook Air 15 (Custom)",
+   "u": "/kompyutery-i-noutbuki/noutbuki/noutbuki-apple/macbook-air-15/apple-macbook-air-15-custom/"
+  },
+  {
+   "t": "laptop",
+   "n": "Apple MacBook Pro 14 (M5)",
+   "u": "/kompyutery-i-noutbuki/noutbuki/noutbuki-apple/macbook-pro/apple-macbook-pro-14-m5/"
+  },
+  {
+   "t": "laptop",
+   "n": "Apple MacBook Pro 14 (M6) 2026",
+   "u": "/kompyutery-i-noutbuki/noutbuki/noutbuki-apple/macbook-pro/apple-macbook-pro-14-m6-2026/"
+  },
+  {
+   "t": "laptop",
+   "n": "Apple MacBook Pro 14 (Custom)",
+   "u": "/kompyutery-i-noutbuki/noutbuki/noutbuki-apple/macbook-pro/apple-macbook-pro-14-custom/"
+  },
+  {
+   "t": "laptop",
+   "n": "Apple MacBook Pro 16",
+   "u": "/kompyutery-i-noutbuki/noutbuki/noutbuki-apple/macbook-pro-16/"
+  },
+  {
+   "t": "laptop",
+   "n": "Apple MacBook Pro PROLED XDR Display 14",
+   "u": "/kompyutery-i-noutbuki/noutbuki/noutbuki-apple/apple-macbook-pro-proled-xdr-display-14/"
+  },
+  {
+   "t": "laptop",
+   "n": "Apple MacBook Pro PROLED XDR Display 16",
+   "u": "/kompyutery-i-noutbuki/noutbuki/noutbuki-apple/apple-macbook-pro-proled-xdr-display-16/"
+  },
+  {
+   "t": "laptop",
+   "n": "Ноутбуки Honor",
+   "u": "/kompyutery-i-noutbuki/noutbuki/noutbuki-honor/"
+  },
+  {
+   "t": "laptop",
+   "n": "Ноутбуки Huawei",
+   "u": "/kompyutery-i-noutbuki/noutbuki/noutbuki-huawei/"
+  },
+  {
+   "t": "laptop",
+   "n": "Ноутбуки Samsung",
+   "u": "/kompyutery-i-noutbuki/noutbuki/noutbuki-samsung/"
+  },
+  {
+   "t": "pc",
+   "n": "Apple Mac Mini M6 (2026)",
+   "u": "/kompyutery-i-noutbuki/sistemnye-bloki-i-mini-pk/apple-mac-mini-m6-2026/"
+  },
+  {
+   "t": "pc",
+   "n": "Apple Mac Mini M5 Pro (2026)",
+   "u": "/kompyutery-i-noutbuki/sistemnye-bloki-i-mini-pk/apple-mac-mini-m5-pro-2026/"
+  },
+  {
+   "t": "pc",
+   "n": "Apple Mac Studio M5 (2026)",
+   "u": "/kompyutery-i-noutbuki/sistemnye-bloki-i-mini-pk/apple-mac-studio-m5-2026/"
+  },
+  {
+   "t": "pc",
+   "n": "Apple Mac Mini M4",
+   "u": "/kompyutery-i-noutbuki/sistemnye-bloki-i-mini-pk/apple-mac-mini-m4/"
+  },
+  {
+   "t": "pc",
+   "n": "Apple Mac Studio",
+   "u": "/kompyutery-i-noutbuki/sistemnye-bloki-i-mini-pk/apple-mac-studio/"
+  },
+  {
+   "t": "watch",
+   "n": "Apple Watch SE 3",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-apple/apple-watch-se-3/"
+  },
+  {
+   "t": "watch",
+   "n": "Apple Watch Series 11",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-apple/apple-watch-series-11/"
+  },
+  {
+   "t": "watch",
+   "n": "Apple Watch Ultra 3",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-apple/apple-watch-ultra-3/"
+  },
+  {
+   "t": "watch",
+   "n": "Apple Watch Series 12",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-apple/apple-watch-series-12/"
+  },
+  {
+   "t": "watch",
+   "n": "Apple Watch Ultra 4",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-apple/apple-watch-ultra-4/"
+  },
+  {
+   "t": "watch",
+   "n": "Huawei Watch Fit 5",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-huawei/huawei-watch-fit-5/"
+  },
+  {
+   "t": "watch",
+   "n": "Huawei Watch Fit 5 Pro",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-huawei/fit-5-pro/"
+  },
+  {
+   "t": "watch",
+   "n": "Huawei Watch Fit 4",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-huawei/fit-4/"
+  },
+  {
+   "t": "watch",
+   "n": "Huawei Watch Fit 4 Pro",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-huawei/fit-4-pro/"
+  },
+  {
+   "t": "watch",
+   "n": "Huawei Watch 5",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-huawei/watch-5/"
+  },
+  {
+   "t": "watch",
+   "n": "Huawei Watch GT 6",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-huawei/watch-gt-6/"
+  },
+  {
+   "t": "watch",
+   "n": "Huawei Watch GT 6 Pro",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-huawei/watch-gt-6-pro/"
+  },
+  {
+   "t": "watch",
+   "n": "Huawei Watch GT 7",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-huawei/huawei-watch-gt-7/"
+  },
+  {
+   "t": "watch",
+   "n": "Huawei Watch GT 7 Pro",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-huawei/huawei-watch-gt-7-pro/"
+  },
+  {
+   "t": "watch",
+   "n": "Huawei Watch Ultimate 2",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-huawei/watch-ultimate-2/"
+  },
+  {
+   "t": "watch",
+   "n": "Huawei Watch GT Runner 2",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-huawei/watch-gt-runner-2/"
+  },
+  {
+   "t": "watch",
+   "n": "OnePlus Watch 3 43mm",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-oneplus/oneplus-watch-3-43mm/"
+  },
+  {
+   "t": "watch",
+   "n": "OnePlus Watch Lite",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-oneplus/oneplus-watch-lite/"
+  },
+  {
+   "t": "watch",
+   "n": "OnePlus Watch 4",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-oneplus/oneplus-watch-4/"
+  },
+  {
+   "t": "watch",
+   "n": "Realme Watch S5",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-realme/realme-watch-s5/"
+  },
+  {
+   "t": "watch",
+   "n": "Realme Watch 5",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-realme/realme-watch-5/"
+  },
+  {
+   "t": "watch",
+   "n": "Redmi Watch 6 NFC",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-redmi/redmi-watch-6-nfc/"
+  },
+  {
+   "t": "watch",
+   "n": "Redmi Watch 6",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-redmi/redmi-watch-6/"
+  },
+  {
+   "t": "watch",
+   "n": "Samsung Galaxy Watch8",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-samsung/galaxy-watch8/"
+  },
+  {
+   "t": "watch",
+   "n": "Samsung Galaxy Watch8 Classic",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-samsung/galaxy-watch8-classic/"
+  },
+  {
+   "t": "watch",
+   "n": "Samsung Galaxy Watch Ultra",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-samsung/galaxy-watch-ultra/"
+  },
+  {
+   "t": "watch",
+   "n": "Samsung Galaxy Watch9",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-samsung/galaxy-watch9/"
+  },
+  {
+   "t": "watch",
+   "n": "Samsung Galaxy Watch Ultra2 (LTE)",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-samsung/galaxy-watch-ultra2-lte/"
+  },
+  {
+   "t": "watch",
+   "n": "Xiaomi Watch S4 41mm",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-xiaomi/xiaomi-watch-s4-41mm/"
+  },
+  {
+   "t": "watch",
+   "n": "Xiaomi Watch S5 46mm",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-xiaomi/xiaomi-watch-s5-46mm/"
+  },
+  {
+   "t": "watch",
+   "n": "Xiaomi Watch 5",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-xiaomi/xiaomi-watch-5/"
+  },
+  {
+   "t": "speaker",
+   "n": "Яндекс Станция Лайт 2",
+   "u": "/umnaya-elektronika/umnye-kolonki/yandeks-yandex/yandeks-stantsiya-layt-2/"
+  },
+  {
+   "t": "speaker",
+   "n": "Яндекс Станция Лайт 2 с часами",
+   "u": "/umnaya-elektronika/umnye-kolonki/yandeks-yandex/yandeks-stantsiya-layt-2-s-chasami/"
+  },
+  {
+   "t": "speaker",
+   "n": "Яндекс Станция Стрит",
+   "u": "/umnaya-elektronika/umnye-kolonki/yandeks-yandex/yandeks-stantsiya-strit/"
+  },
+  {
+   "t": "speaker",
+   "n": "Яндекс Станция Мини 3",
+   "u": "/umnaya-elektronika/umnye-kolonki/yandeks-yandex/yandeks-stantsiya-mini-3/"
+  },
+  {
+   "t": "speaker",
+   "n": "Яндекс Станция Мини 3 Про",
+   "u": "/umnaya-elektronika/umnye-kolonki/yandeks-yandex/yandeks-stantsiya-mini-3-pro/"
+  },
+  {
+   "t": "speaker",
+   "n": "Яндекс Станция Миди",
+   "u": "/umnaya-elektronika/umnye-kolonki/yandeks-yandex/yandeks-stantsiya-midi/"
+  },
+  {
+   "t": "speaker",
+   "n": "Яндекс Станция 3",
+   "u": "/umnaya-elektronika/umnye-kolonki/yandeks-yandex/yandeks-stantsiya-3/"
+  },
+  {
+   "t": "speaker",
+   "n": "Яндекс Станция Макс",
+   "u": "/umnaya-elektronika/umnye-kolonki/yandeks-yandex/yandeks-stantsiya-maks/"
+  },
+  {
+   "t": "speaker",
+   "n": "Яндекс Станция Дуо Макс",
+   "u": "/umnaya-elektronika/umnye-kolonki/yandeks-yandex/yandeks-stantsiya-duo-maks/"
+  },
+  {
+   "t": "glasses",
+   "n": "Ray-Ban Meta* Blayzer Optics Gen 2",
+   "u": "/umnaya-elektronika/umnye-ochki/ray-ban-meta/ray-ban-meta-blayzer-optics-gen-2/"
+  },
+  {
+   "t": "glasses",
+   "n": "Ray-Ban Meta* Headliner Gen 2",
+   "u": "/umnaya-elektronika/umnye-ochki/ray-ban-meta/ray-ban-meta-headliner-gen-2/"
+  },
+  {
+   "t": "glasses",
+   "n": "Ray-Ban Meta* Low Bridge Fit Headliner Gen 2",
+   "u": "/umnaya-elektronika/umnye-ochki/ray-ban-meta/ray-ban-meta-low-bridge-fit-headliner-gen-2/"
+  },
+  {
+   "t": "glasses",
+   "n": "Ray-Ban Meta* Scriber Optics Gen 2",
+   "u": "/umnaya-elektronika/umnye-ochki/ray-ban-meta/ray-ban-meta-scriber-optics-gen-2/"
+  },
+  {
+   "t": "glasses",
+   "n": "Ray-Ban Meta* Skyler Gen 2",
+   "u": "/umnaya-elektronika/umnye-ochki/ray-ban-meta/ray-ban-meta-skyler-gen-2/"
+  },
+  {
+   "t": "glasses",
+   "n": "Ray-Ban Meta* Wayfarer Gen 2",
+   "u": "/umnaya-elektronika/umnye-ochki/ray-ban-meta/ray-ban-meta-wayfarer-gen-2/"
+  },
+  {
+   "t": "glasses",
+   "n": "Ray-Ban Meta* Display",
+   "u": "/umnaya-elektronika/umnye-ochki/ray-ban-meta-display/"
+  },
+  {
+   "t": "glasses",
+   "n": "Xiaomi Smart Audio Glasses",
+   "u": "/umnaya-elektronika/umnye-ochki/umnye-ochki-xiaomi/xiaomi-smart-audio-glasses/"
+  },
+  {
+   "t": "glasses",
+   "n": "Mijia Smart Audio Glasses",
+   "u": "/umnaya-elektronika/umnye-ochki/umnye-ochki-xiaomi/mijia-smart-audio-glasses/"
+  },
+  {
+   "t": "tv",
+   "n": "Мониторы Apple",
+   "u": "/tv-audio-i-video/monitory/monitory-apple/"
+  },
+  {
+   "t": "audio",
+   "n": "Apple AirPods (наушники Apple)",
+   "u": "/tv-audio-i-video/naushniki/naushniki-apple/"
+  },
+  {
+   "t": "audio",
+   "n": "Google Pixel Buds Pro 2",
+   "u": "/tv-audio-i-video/naushniki/naushniki-google/google-pixel-buds-pro-2/"
+  },
+  {
+   "t": "audio",
+   "n": "Google Pixel Buds 2a",
+   "u": "/tv-audio-i-video/naushniki/naushniki-google/google-pixel-buds-2a/"
+  },
+  {
+   "t": "audio",
+   "n": "Huawei FreeClip",
+   "u": "/tv-audio-i-video/naushniki/naushniki-huawei/huawei-freeclip/"
+  },
+  {
+   "t": "audio",
+   "n": "Huawei FreeBuds",
+   "u": "/tv-audio-i-video/naushniki/naushniki-huawei/huawei-freebuds/"
+  },
+  {
+   "t": "audio",
+   "n": "OnePlus Nord Buds 4 Pro",
+   "u": "/tv-audio-i-video/naushniki/naushniki-oneplus/oneplus-nord-buds-4-pro/"
+  },
+  {
+   "t": "audio",
+   "n": "Oneplus Nord Buds 4",
+   "u": "/tv-audio-i-video/naushniki/naushniki-oneplus/oneplus-nord-buds-4/"
+  },
+  {
+   "t": "audio",
+   "n": "OnePlus Buds 4",
+   "u": "/tv-audio-i-video/naushniki/naushniki-oneplus/oneplus-buds-4/"
+  },
+  {
+   "t": "audio",
+   "n": "Realme Buds Air8 Pro",
+   "u": "/tv-audio-i-video/naushniki/naushniki-realme/realme-buds-air8-pro/"
+  },
+  {
+   "t": "audio",
+   "n": "Realme Buds T500 Pro",
+   "u": "/tv-audio-i-video/naushniki/naushniki-realme/realme-buds-t500-pro/"
+  },
+  {
+   "t": "audio",
+   "n": "Realme Buds Clip",
+   "u": "/tv-audio-i-video/naushniki/naushniki-realme/realme-buds-clip/"
+  },
+  {
+   "t": "audio",
+   "n": "Realme Buds Air8",
+   "u": "/tv-audio-i-video/naushniki/naushniki-realme/realme-buds-air-8/"
+  },
+  {
+   "t": "audio",
+   "n": "Redmi Buds 8 Pro",
+   "u": "/tv-audio-i-video/naushniki/naushniki-redmi/redmi-buds-8-pro/"
+  },
+  {
+   "t": "audio",
+   "n": "Redmi Buds 8 Active",
+   "u": "/tv-audio-i-video/naushniki/naushniki-redmi/redmi-buds-8-active/"
+  },
+  {
+   "t": "audio",
+   "n": "Redmi Buds 8 Lite",
+   "u": "/tv-audio-i-video/naushniki/naushniki-redmi/redmi-buds-8-lite/"
+  },
+  {
+   "t": "audio",
+   "n": "Redmi Buds 8",
+   "u": "/tv-audio-i-video/naushniki/naushniki-redmi/redmi-buds-8/"
+  },
+  {
+   "t": "audio",
+   "n": "Samsung Galaxy Buds (наушники Samsung)",
+   "u": "/tv-audio-i-video/naushniki/naushniki-samsung/"
+  },
+  {
+   "t": "audio",
+   "n": "Наушники Sony",
+   "u": "/tv-audio-i-video/naushniki/naushniki-sony/"
+  },
+  {
+   "t": "audio",
+   "n": "Наушники Xbox",
+   "u": "/tv-audio-i-video/naushniki/naushniki-xbox/"
+  },
+  {
+   "t": "audio",
+   "n": "Xiaomi Buds 6",
+   "u": "/tv-audio-i-video/naushniki/naushniki-xiaomi/xiaomi-buds-6/"
+  },
+  {
+   "t": "audio",
+   "n": "Xiaomi Buds 5 Pro",
+   "u": "/tv-audio-i-video/naushniki/naushniki-xiaomi/xiaomi-buds-5-pro/"
+  },
+  {
+   "t": "audio",
+   "n": "Xiaomi OpenWear Stereo Pro",
+   "u": "/tv-audio-i-video/naushniki/naushniki-xiaomi/xiaomi-openwear-stereo-pro/"
+  },
+  {
+   "t": "tv",
+   "n": "Apple TV",
+   "u": "/tv-audio-i-video/tv-pristavki/apple-tv/"
+  },
+  {
+   "t": "console",
+   "n": "Nintendo",
+   "u": "/konsoli/nintendo/"
+  },
+  {
+   "t": "console",
+   "n": "Oculus",
+   "u": "/konsoli/oculus/"
+  },
+  {
+   "t": "console",
+   "n": "Sony PlayStation",
+   "u": "/konsoli/sony-playstation/"
+  },
+  {
+   "t": "console",
+   "n": "Steam Deck",
+   "u": "/konsoli/steam-deck/"
+  },
+  {
+   "t": "console",
+   "n": "Xbox",
+   "u": "/konsoli/xbox/"
+  }
+ ],
+ "pairs": [
+  {
+   "a": "/mobilnye-telefony/smartfony-apple/iphone-18-pro-max/",
+   "b": "/mobilnye-telefony/smartfony-samsung/galaxy-s26-ultra/",
+   "title": "iPhone 18 Pro Max vs Galaxy S26 Ultra",
+   "verdict": "Два самых больших флагмана сезона с экраном 6,9 дюйма. iPhone берёт аккумулятором и экосистемой Apple, Galaxy стоит заметно дешевле и умеет то, чего нет у iPhone: стилус S Pen и два телеобъектива.",
+   "a_pros": [
+    "аккумулятор 5567 мА·ч против 5000 мА·ч",
+    "процессор A20 Pro и обновления iOS на много лет вперёд",
+    "связка с Mac, iPad, Apple Watch и AirPods"
+   ],
+   "b_pros": [
+    "встроенный стилус S Pen для заметок и подписи документов",
+    "два телеобъектива: 3x и 5x, основная камера 200 Мп",
+    "легче на 35 г и обычно дешевле"
+   ],
+   "a_who": "тем, у кого уже есть техника Apple, и тем, кто снимает много видео",
+   "b_who": "тем, кто работает с телефона, пишет от руки и любит дальний зум"
+  },
+  {
+   "a": "/mobilnye-telefony/smartfony-apple/17/",
+   "b": "/mobilnye-telefony/smartfony-samsung/galaxy-s26/",
+   "title": "iPhone 17 vs Galaxy S26",
+   "verdict": "Базовые флагманы одного размера, 6,3 дюйма. Главная разница в камере: у Galaxy S26 есть телеобъектив с трёхкратным зумом, у iPhone 17 его нет. iPhone ярче экраном, Galaxy легче и обычно дешевле.",
+   "a_pros": [
+    "экран ярче: 3000 нит против 2600",
+    "две камеры по 48 Мп, включая сверхширокоугольную",
+    "iOS и экосистема Apple"
+   ],
+   "b_pros": [
+    "телеобъектив с оптическим зумом 3x",
+    "12 ГБ оперативной памяти против 8 ГБ",
+    "аккумулятор 4300 мА·ч против 3692, при этом легче на 10 г"
+   ],
+   "a_who": "тем, кто переходит с прошлого iPhone и снимает в основном без зума",
+   "b_who": "тем, кому нужен компактный Android с зумом и запасом памяти"
+  },
+  {
+   "a": "/mobilnye-telefony/smartfony-samsung/galaxy-s26-ultra/",
+   "b": "/mobilnye-telefony/smartfony-xiaomi/17-ultra/",
+   "title": "Galaxy S26 Ultra vs Xiaomi 17 Ultra",
+   "verdict": "Спор двух камерофонов. Xiaomi 17 Ultra ставит на перископ 200 Мп, 16 ГБ памяти и батарею 6800 мА·ч. Galaxy S26 Ultra отвечает стилусом, двумя телеобъективами и привычной One UI с долгой поддержкой.",
+   "a_pros": [
+    "стилус S Pen",
+    "два телеобъектива: 3x и 5x",
+    "легче на 10 г, обычно дешевле"
+   ],
+   "b_pros": [
+    "аккумулятор 6800 мА·ч против 5000",
+    "16 ГБ оперативной памяти против 12 ГБ",
+    "защита IP69: выдерживает струи горячей воды под давлением"
+   ],
+   "a_who": "тем, кто ценит стилус и предсказуемые обновления",
+   "b_who": "тем, кто много снимает на дальний зум и не хочет заряжать телефон каждый вечер"
+  },
+  {
+   "a": "/mobilnye-telefony/smartfony-google/pixel-11/",
+   "b": "/mobilnye-telefony/smartfony-samsung/galaxy-s26/",
+   "title": "Pixel 11 vs Galaxy S26",
+   "verdict": "Оба компактные, 6,3 дюйма, оба с 12 ГБ памяти. Pixel 11 даёт больше батарею и пятикратный зум, Galaxy S26 легче на 30 г и обычно дешевле.",
+   "a_pros": [
+    "аккумулятор 4985 мА·ч против 4300",
+    "оптический зум 5x против 3x",
+    "экран ярче: 3000 нит против 2600"
+   ],
+   "b_pros": [
+    "легче: 167 г против 197 г",
+    "обычно дешевле",
+    "One UI с большим количеством настроек"
+   ],
+   "a_who": "тем, кто снимает на зум и хочет «чистый» Android",
+   "b_who": "тем, кому важен лёгкий телефон и цена"
+  },
+  {
+   "a": "/mobilnye-telefony/smartfony-oneplus/15/",
+   "b": "/mobilnye-telefony/smartfony-samsung/galaxy-s26-plus/",
+   "title": "OnePlus 15 vs Galaxy S26+",
+   "verdict": "Стоят почти одинаково, но устроены по-разному. OnePlus 15 сделан на выносливость: аккумулятор 7300 мА·ч и Snapdragon 8 Elite Gen 5. Galaxy S26+ легче, ярче экраном и с более долгой поддержкой.",
+   "a_pros": [
+    "аккумулятор 7300 мА·ч против 4900",
+    "Snapdragon 8 Elite Gen 5",
+    "оптический зум 3,5x"
+   ],
+   "b_pros": [
+    "легче: 190 г против 215 г",
+    "экран ярче: 2600 нит против 1800",
+    "долгая поддержка обновлениями Samsung"
+   ],
+   "a_who": "тем, кто много играет и далеко от розетки",
+   "b_who": "тем, кому нужен лёгкий флагман на каждый день"
+  },
+  {
+   "a": "/mobilnye-telefony/smartfony-poco/poco-f9-ultra/",
+   "b": "/mobilnye-telefony/smartfony-oneplus/15/",
+   "title": "Poco F9 Ultra vs OnePlus 15",
+   "verdict": "Оба на Snapdragon 8 Elite Gen 5, оба с огромными батареями. Poco F9 Ultra берёт камерой 200 Мп и аккумулятором 8050 мА·ч, OnePlus 15 легче и с более дальним зумом.",
+   "a_pros": [
+    "аккумулятор 8050 мА·ч против 7300",
+    "основная камера 200 Мп",
+    "экран 6,9 дюйма"
+   ],
+   "b_pros": [
+    "легче на 20 г",
+    "оптический зум 3,5x против 2,5x",
+    "защита IP66 и IP68"
+   ],
+   "a_who": "тем, кому нужен максимум экрана и автономности",
+   "b_who": "тем, кто хочет флагманскую начинку в чуть более лёгком корпусе"
+  },
+  {
+   "a": "/mobilnye-telefony/smartfony-samsung/galaxy-a57/",
+   "b": "/mobilnye-telefony/smartfony-redmi/note-15-pro-plus/",
+   "title": "Galaxy A57 vs Redmi Note 15 Pro+",
+   "verdict": "Средний класс по близкой цене. Redmi Note 15 Pro+ даёт камеру 200 Мп, батарею 6500 мА·ч и защиту IP69. Galaxy A57 заметно легче, у него три камеры и долгие обновления Samsung.",
+   "a_pros": [
+    "легче: 179 г против 207 г",
+    "три камеры: основная, широкоугольная и макро",
+    "долгая поддержка обновлениями"
+   ],
+   "b_pros": [
+    "основная камера 200 Мп",
+    "аккумулятор 6500 мА·ч против 5000",
+    "экран ярче: 3200 нит против 1900, защита IP69"
+   ],
+   "a_who": "тем, кто ценит лёгкий корпус и надёжный софт",
+   "b_who": "тем, кому нужны автономность и детальные фото"
+  },
+  {
+   "a": "/mobilnye-telefony/smartfony-poco/x8-pro/",
+   "b": "/mobilnye-telefony/smartfony-realme/16-pro-5g/",
+   "title": "Poco X8 Pro vs Realme 16 Pro 5G",
+   "verdict": "Почти одинаковая цена, разные приоритеты. Poco X8 Pro быстрее благодаря Dimensity 8500-Ultra, Realme 16 Pro снимает на 200 Мп, держит дольше и защищён по IP69K.",
+   "a_pros": [
+    "процессор Dimensity 8500-Ultra, заметно мощнее",
+    "компактнее: экран 6,59 дюйма",
+    "защита IP68"
+   ],
+   "b_pros": [
+    "основная камера 200 Мп",
+    "аккумулятор 7000 мА·ч против 6500",
+    "легче: 192 г против 201 г, защита IP69K"
+   ],
+   "a_who": "тем, кто играет и ценит скорость",
+   "b_who": "тем, кто снимает и хочет телефон на два дня"
+  },
+  {
+   "a": "/mobilnye-telefony/smartfony-apple/iphone-18-pro/",
+   "b": "/mobilnye-telefony/smartfony-apple/iphone-18-pro-max/",
+   "title": "iPhone 18 Pro vs iPhone 18 Pro Max",
+   "verdict": "Внутри одно и то же: A20 Pro, 12 ГБ памяти и три камеры по 48 Мп. Разница в размере экрана, батарее и весе.",
+   "a_pros": [
+    "компактный: экран 6,3 дюйма",
+    "легче на 38 г: 211 г против 249 г",
+    "дешевле"
+   ],
+   "b_pros": [
+    "экран 6,9 дюйма",
+    "аккумулятор 5567 мА·ч против 4288"
+   ],
+   "a_who": "тем, кто пользуется телефоном одной рукой",
+   "b_who": "тем, кто смотрит видео и не хочет брать с собой пауэрбанк"
+  },
+  {
+   "a": "/mobilnye-telefony/smartfony-apple/17-pro/",
+   "b": "/mobilnye-telefony/smartfony-apple/iphone-18-pro/",
+   "title": "iPhone 17 Pro vs iPhone 18 Pro",
+   "verdict": "Прошлогодний и нынешний Pro одного размера. iPhone 18 Pro получил процессор A20 Pro и батарею побольше, остальное поменялось мало. iPhone 17 Pro теперь заметно дешевле.",
+   "a_pros": [
+    "дешевле",
+    "почти та же камера: три модуля по 48 Мп",
+    "легче на 5 г"
+   ],
+   "b_pros": [
+    "процессор A20 Pro",
+    "аккумулятор 4288 мА·ч против 3988",
+    "новее на год: дольше будет получать обновления"
+   ],
+   "a_who": "тем, кто хочет Pro-камеру и экономит",
+   "b_who": "тем, кто берёт телефон на несколько лет"
+  },
+  {
+   "a": "/mobilnye-telefony/smartfony-samsung/galaxy-s26/",
+   "b": "/mobilnye-telefony/smartfony-samsung/galaxy-s26-ultra/",
+   "title": "Galaxy S26 vs S26 Ultra",
+   "verdict": "Младший и старший флагманы Samsung этого года. Ultra даёт стилус, камеру 200 Мп, два телеобъектива и большой экран. S26 заметно легче и стоит меньше.",
+   "a_pros": [
+    "компактный: 6,3 дюйма и 167 г",
+    "дешевле",
+    "та же оперативная память, 12 ГБ"
+   ],
+   "b_pros": [
+    "стилус S Pen",
+    "основная камера 200 Мп и два телеобъектива: 3x и 5x",
+    "экран 6,9 дюйма и аккумулятор 5000 мА·ч"
+   ],
+   "a_who": "тем, кому нужен лёгкий флагман",
+   "b_who": "тем, кто хочет лучшее у Samsung без компромиссов"
+  },
+  {
+   "a": "/mobilnye-telefony/smartfony-samsung/galaxy-s25-ultra/",
+   "b": "/mobilnye-telefony/smartfony-samsung/galaxy-s26-ultra/",
+   "title": "Galaxy S25 Ultra vs S26 Ultra",
+   "verdict": "Отличия между поколениями небольшие: тот же экран 6,9 дюйма, тот же набор камер и та же батарея 5000 мА·ч. S26 Ultra получил процессор Snapdragon 8 Elite Gen 5 и стал легче на 4 г. S25 Ultra теперь заметно дешевле.",
+   "a_pros": [
+    "дешевле",
+    "те же камеры: 200 + 50 + 50 + 10 Мп",
+    "тот же стилус S Pen"
+   ],
+   "b_pros": [
+    "новый процессор Snapdragon 8 Elite Gen 5",
+    "новее на год: дольше будет получать обновления",
+    "чуть легче: 214 г против 218 г"
+   ],
+   "a_who": "тем, кто хочет Ultra и экономит",
+   "b_who": "тем, кто берёт телефон на 4–5 лет"
+  },
+  {
+   "a": "/mobilnye-telefony/smartfony-xiaomi/17t/",
+   "b": "/mobilnye-telefony/smartfony-xiaomi/17t-pro/",
+   "title": "Xiaomi 17T vs 17T Pro",
+   "verdict": "Братья с одинаковыми камерами 50 + 50 + 12 Мп. 17T Pro получил флагманский Dimensity 9500, экран больше и батарею 7000 мА·ч. 17T компактнее и дешевле.",
+   "a_pros": [
+    "компактнее: экран 6,59 дюйма, вес 200 г",
+    "дешевле",
+    "те же камеры"
+   ],
+   "b_pros": [
+    "процессор Dimensity 9500 вместо Dimensity 8500-Ultra",
+    "аккумулятор 7000 мА·ч против 6500",
+    "экран 6,83 дюйма"
+   ],
+   "a_who": "тем, кому нужен удобный телефон с хорошей камерой",
+   "b_who": "тем, кто играет и смотрит видео"
+  },
+  {
+   "a": "/mobilnye-telefony/smartfony-poco/poco-f9-pro/",
+   "b": "/mobilnye-telefony/smartfony-poco/poco-f9-ultra/",
+   "title": "Poco F9 Pro vs F9 Ultra",
+   "verdict": "Оба на Snapdragon 8 Elite Gen 5 и с основной камерой 200 Мп. Ultra больше экраном, держит дольше и снимает широкоугольником 50 Мп. Pro компактнее и легче.",
+   "a_pros": [
+    "компактный: экран 6,59 дюйма",
+    "легче: 206 г против 235 г"
+   ],
+   "b_pros": [
+    "аккумулятор 8050 мА·ч против 6330",
+    "экран 6,9 дюйма",
+    "широкоугольная камера 50 Мп против 8 Мп"
+   ],
+   "a_who": "тем, кому нужен мощный и удобный телефон",
+   "b_who": "тем, кто хочет максимум батареи и экрана"
+  }
+ ]
+}
