@@ -1,5 +1,5 @@
 {
- "updated": "6 декабря 2026",
+ "updated": "7 декабря 2026",
  "models": [
   {
    "t": "phone",
@@ -818,8 +818,13 @@
   },
   {
    "t": "laptop",
-   "n": "Apple MacBook Pro 16",
-   "u": "/kompyutery-i-noutbuki/noutbuki/noutbuki-apple/macbook-pro-16/"
+   "n": "Apple MacBook Pro 16 (M5)",
+   "u": "/kompyutery-i-noutbuki/noutbuki/noutbuki-apple/macbook-pro-16/apple-macbook-pro-16-m5/"
+  },
+  {
+   "t": "laptop",
+   "n": "Apple MacBook Pro 16 (Custom)",
+   "u": "/kompyutery-i-noutbuki/noutbuki/noutbuki-apple/macbook-pro-16/apple-macbook-pro-16-custom/"
   },
   {
    "t": "laptop",
