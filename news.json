@@ -1,6 +1,15 @@
 {
- "updated": "7 декабря 2026, 08:54",
+ "updated": "7 декабря 2026, 17:54",
  "items": [
+  {
+   "tag": "Рынок",
+   "title": "SK hynix прекратит выпуск 24 ГБ памяти для смартфонов",
+   "text": "По данным Maeil Business Newspaper, в 2027 году SK hynix остановит производство модулей LPDDR5X на 24 ГБ: из-за подорожания памяти производители смартфонов переходят на версии с 12 и 16 ГБ. В компании заявили, что возобновят выпуск, если спрос вернётся.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/07/24-gb-ozu-v-smartfonax-isceznut-sk-hynix-ostanavlivaet-proizvodstvo-lpddr5x-takogo-obieema.html",
+   "shop": "/mobilnye-telefony/",
+   "shopText": "Смартфоны по текущим ценам"
+  },
   {
    "tag": "Xiaomi",
    "title": "Xiaomi 18 представят 10 декабря",
@@ -11,6 +20,24 @@
    "shopText": "Xiaomi в каталоге"
   },
   {
+   "tag": "Nintendo",
+   "title": "Switch 2 с Sports Resort подешевеет в США до $499,99",
+   "text": "С 13 по 19 декабря комплект Nintendo Switch 2 с игрой Nintendo Switch Sports Resort будет стоить 499,99 доллара вместо 529,99. В те же дни часть игр для Switch и Switch 2 подешевеет на 20 долларов.",
+   "source": "Nintendo (Business Wire)",
+   "url": "https://finance.yahoo.com/media-advertising/articles/unwrap-savings-limited-time-offer-140000430.html",
+   "shop": "/brand/Nintendo/",
+   "shopText": "Nintendo в каталоге"
+  },
+  {
+   "tag": "Часы",
+   "title": "Xiaomi Watch 6 получат титановый корпус и ЭКГ",
+   "text": "Часы покажут в Китае 10 декабря вместе с Xiaomi 18. Корпус уменьшился с 47 до 46 мм и сделан из титана вместо стали, экран закрыт сапфировым стеклом. Заявлены ЭКГ, режим для тенниса и более 150 спортивных режимов.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/07/titanovyi-korpus-46-mm-sapfirovoe-steklo-ekg-i-150-rezimov-anonsirovany-casy-xiaomi-watch-6.html",
+   "shop": "/umnaya-elektronika/smart-chasy/",
+   "shopText": "Смарт-часы в каталоге"
+  },
+  {
    "tag": "Рынок",
    "title": "Техсбор на смартфоны начнут брать с 27 декабря",
    "text": "Правительство перенесло запуск технологического сбора с 1 на 27 декабря. За смартфон с данными в системе маркировки он составит 250 рублей, без них 496 рублей. Сбор платят производители и импортёры.",
@@ -18,33 +45,6 @@
    "url": "https://www.cnews.ru/news/top/2026-12-01_tehsbor_estno_ego_kak_by",
    "shop": "/mobilnye-telefony/",
    "shopText": "Смартфоны по текущим ценам"
-  },
-  {
-   "tag": "Google",
-   "title": "Умные очки Google и Samsung поступят в продажу 10 декабря",
-   "text": "Очки с Gemini, камерой 12 Мп и автономностью до 9 часов начнут продавать в США 10 декабря. Оправы Warby Parker стоят от 395 долларов, Gentle Monster от 449 долларов.",
-   "source": "Google",
-   "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/",
-   "shop": "/brand/Google/",
-   "shopText": "Google в каталоге"
-  },
-  {
-   "tag": "Рынок",
-   "title": "IDC: смартфоны продолжат дорожать в 2027 году",
-   "text": "По прогнозу IDC, средняя цена смартфона в 2026 году вырастет на 28,7% и ещё на 16,5% в 2027-м. Причина в дефиците памяти: производители уже закладывают повышение цен на 10–30%.",
-   "source": "IDC",
-   "url": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027/",
-   "shop": "/mobilnye-telefony/",
-   "shopText": "Смартфоны по текущим ценам"
-  },
-  {
-   "tag": "Samsung",
-   "title": "Galaxy S25 могут запретить ввозить в США",
-   "text": "Комиссия по международной торговле США решила, что Samsung нарушила патент Maxell на функцию камеры. Если президент США не отменит решение за 60 дней, запрет на ввоз Galaxy S25 вступит в силу в конце января 2027 года.",
-   "source": "Engadget",
-   "url": "https://www.engadget.com/2336574/samsung-galaxy-s25-possible-us-import-ban-camera-feature/",
-   "shop": "/mobilnye-telefony/smartfony-samsung/galaxy-s25/",
-   "shopText": "Galaxy S25 в каталоге"
   },
   {
    "tag": "Huawei",
