@@ -1,6 +1,33 @@
 {
- "updated": "6 декабря 2026, 18:00",
+ "updated": "7 декабря 2026, 08:54",
  "items": [
+  {
+   "tag": "Xiaomi",
+   "title": "Xiaomi 18 представят 10 декабря",
+   "text": "Xiaomi подтвердила, что базовый Xiaomi 18 покажут в Китае 10 декабря. Лу Вэйбин заявил, что память за год подорожала на 400% и смартфоны продолжат расти в цене.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/xiaomi_18_to_debut_on_december_10_new_color_option_revealed-news-75794.php",
+   "shop": "/brand/Xiaomi/",
+   "shopText": "Xiaomi в каталоге"
+  },
+  {
+   "tag": "Рынок",
+   "title": "Техсбор на смартфоны начнут брать с 27 декабря",
+   "text": "Правительство перенесло запуск технологического сбора с 1 на 27 декабря. За смартфон с данными в системе маркировки он составит 250 рублей, без них 496 рублей. Сбор платят производители и импортёры.",
+   "source": "CNews",
+   "url": "https://www.cnews.ru/news/top/2026-12-01_tehsbor_estno_ego_kak_by",
+   "shop": "/mobilnye-telefony/",
+   "shopText": "Смартфоны по текущим ценам"
+  },
+  {
+   "tag": "Google",
+   "title": "Умные очки Google и Samsung поступят в продажу 10 декабря",
+   "text": "Очки с Gemini, камерой 12 Мп и автономностью до 9 часов начнут продавать в США 10 декабря. Оправы Warby Parker стоят от 395 долларов, Gentle Monster от 449 долларов.",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/",
+   "shop": "/brand/Google/",
+   "shopText": "Google в каталоге"
+  },
   {
    "tag": "Рынок",
    "title": "IDC: смартфоны продолжат дорожать в 2027 году",
@@ -11,13 +38,6 @@
    "shopText": "Смартфоны по текущим ценам"
   },
   {
-   "tag": "Память",
-   "title": "Micron ушла с рынка флеш-памяти для смартфонов",
-   "text": "Глава Micron Санджей Мехротра заявил, что компания практически вышла из мобильной NAND-памяти и отдаёт мощности под SSD для дата-центров. Оперативную память LPDDR5X и LPDDR6 для телефонов Micron выпускать продолжит.",
-   "source": "Tom's Hardware",
-   "url": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6"
-  },
-  {
    "tag": "Samsung",
    "title": "Galaxy S25 могут запретить ввозить в США",
    "text": "Комиссия по международной торговле США решила, что Samsung нарушила патент Maxell на функцию камеры. Если президент США не отменит решение за 60 дней, запрет на ввоз Galaxy S25 вступит в силу в конце января 2027 года.",
@@ -25,24 +45,6 @@
    "url": "https://www.engadget.com/2336574/samsung-galaxy-s25-possible-us-import-ban-camera-feature/",
    "shop": "/mobilnye-telefony/smartfony-samsung/galaxy-s25/",
    "shopText": "Galaxy S25 в каталоге"
-  },
-  {
-   "tag": "Google",
-   "title": "Вышла первая бета Android 18",
-   "text": "Google начала рассылать Android 18 Beta 1 на смартфоны Pixel. Версия рассчитана на разработчиков, а финальный релиз ожидается во втором квартале 2027 года.",
-   "source": "Android Developers",
-   "url": "https://developer.android.com/blog/posts/the-first-beta-of-android-18",
-   "shop": "/brand/Google/",
-   "shopText": "Смартфоны Pixel"
-  },
-  {
-   "tag": "Xiaomi",
-   "title": "Xiaomi 18 покажут в Китае в декабре",
-   "text": "Президент Xiaomi в Китае Лу Вэйбин подтвердил в Weibo, что базовый Xiaomi 18 выйдет в этом месяце. Точную дату компания пока не назвала.",
-   "source": "91mobiles",
-   "url": "https://www.91mobiles.com/hub/xiaomi-18-design-official-look-dual-200mp-cameras/",
-   "shop": "/brand/Xiaomi/",
-   "shopText": "Xiaomi в каталоге"
   },
   {
    "tag": "Huawei",
