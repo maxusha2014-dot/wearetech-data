@@ -1,12 +1,39 @@
 {
- "updated": "7 декабря 2026, 17:54",
+ "updated": "8 декабря 2026, 08:59",
  "items": [
   {
-   "tag": "Рынок",
-   "title": "SK hynix прекратит выпуск 24 ГБ памяти для смартфонов",
-   "text": "По данным Maeil Business Newspaper, в 2027 году SK hynix остановит производство модулей LPDDR5X на 24 ГБ: из-за подорожания памяти производители смартфонов переходят на версии с 12 и 16 ГБ. В компании заявили, что возобновят выпуск, если спрос вернётся.",
+   "tag": "Samsung",
+   "title": "Galaxy S23 и Z Fold 5 не получат One UI 10",
+   "text": "Серия Galaxy S23, Z Fold 5, Z Flip 5, Galaxy A54 и другие модели 2023 года не обновятся до Android 18 и One UI 10: обещанные им четыре обновления ОС закончились на Android 17. Патчи безопасности для них будут выходить примерно до 2028 года.",
    "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/07/24-gb-ozu-v-smartfonax-isceznut-sk-hynix-ostanavlivaet-proizvodstvo-lpddr5x-takogo-obieema.html",
+   "url": "https://www.ixbt.com/news/2026/12/08/samsung-ne-vypustit-one-ui-10-dlia-galaxy-s23-galaxy-a54-galaxy-m54-i-mnogix-drugix-smartfonov.html",
+   "shop": "/brand/Samsung/",
+   "shopText": "Samsung в каталоге"
+  },
+  {
+   "tag": "Google",
+   "title": "Google прекратила обновлять Pixel 6 и Pixel 6 Pro",
+   "text": "Смартфоны 2021 года попали в список устройств, которые больше не получают новые версии Android и патчи безопасности. Они остаются на Android 17 QPR1 с декабрьским патчем, Pixel 6a пока поддерживается.",
+   "source": "9to5Google",
+   "url": "https://9to5google.com/2026/12/07/google-pixel-6-updates-end/",
+   "shop": "/brand/Google/",
+   "shopText": "Google в каталоге"
+  },
+  {
+   "tag": "Цены",
+   "title": "Galaxy S27 и S27+ не подорожают, по данным инсайдеров",
+   "text": "По данным инсайдера Lanzuk, в Корее Galaxy S27 и S27+ сохранят цены Galaxy S26 и S26+ после осеннего повышения. Galaxy S27 Pro и S27 Ultra подорожают на несколько процентов.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/only_two_galaxy_s27_models_are_now_rumored_to_get_a_price_hike-news-75802.php",
+   "shop": "/mobilnye-telefony/",
+   "shopText": "Смартфоны в каталоге"
+  },
+  {
+   "tag": "Рынок",
+   "title": "Техсбор на смартфоны начнут брать с 27 декабря",
+   "text": "Правительство перенесло запуск технологического сбора с 1 на 27 декабря. За смартфон с данными в системе маркировки он составит 250 рублей, без них 496 рублей. Сбор платят производители и импортёры.",
+   "source": "CNews",
+   "url": "https://www.cnews.ru/news/top/2026-12-01_tehsbor_estno_ego_kak_by",
    "shop": "/mobilnye-telefony/",
    "shopText": "Смартфоны по текущим ценам"
   },
@@ -20,15 +47,6 @@
    "shopText": "Xiaomi в каталоге"
   },
   {
-   "tag": "Nintendo",
-   "title": "Switch 2 с Sports Resort подешевеет в США до $499,99",
-   "text": "С 13 по 19 декабря комплект Nintendo Switch 2 с игрой Nintendo Switch Sports Resort будет стоить 499,99 доллара вместо 529,99. В те же дни часть игр для Switch и Switch 2 подешевеет на 20 долларов.",
-   "source": "Nintendo (Business Wire)",
-   "url": "https://finance.yahoo.com/media-advertising/articles/unwrap-savings-limited-time-offer-140000430.html",
-   "shop": "/brand/Nintendo/",
-   "shopText": "Nintendo в каталоге"
-  },
-  {
    "tag": "Часы",
    "title": "Xiaomi Watch 6 получат титановый корпус и ЭКГ",
    "text": "Часы покажут в Китае 10 декабря вместе с Xiaomi 18. Корпус уменьшился с 47 до 46 мм и сделан из титана вместо стали, экран закрыт сапфировым стеклом. Заявлены ЭКГ, режим для тенниса и более 150 спортивных режимов.",
@@ -36,24 +54,6 @@
    "url": "https://www.ixbt.com/news/2026/12/07/titanovyi-korpus-46-mm-sapfirovoe-steklo-ekg-i-150-rezimov-anonsirovany-casy-xiaomi-watch-6.html",
    "shop": "/umnaya-elektronika/smart-chasy/",
    "shopText": "Смарт-часы в каталоге"
-  },
-  {
-   "tag": "Рынок",
-   "title": "Техсбор на смартфоны начнут брать с 27 декабря",
-   "text": "Правительство перенесло запуск технологического сбора с 1 на 27 декабря. За смартфон с данными в системе маркировки он составит 250 рублей, без них 496 рублей. Сбор платят производители и импортёры.",
-   "source": "CNews",
-   "url": "https://www.cnews.ru/news/top/2026-12-01_tehsbor_estno_ego_kak_by",
-   "shop": "/mobilnye-telefony/",
-   "shopText": "Смартфоны по текущим ценам"
-  },
-  {
-   "tag": "Huawei",
-   "title": "Huawei Mate X8 поступил в продажу в Китае",
-   "text": "Складной Mate X8 с экраном 8,2 дюйма и батареей 6200 мА·ч продаётся в Китае с 4 декабря, цена начинается от 12 999 юаней. Чем он отличается от Mate X7, мы разобрали в блоге.",
-   "source": "TechRepublic",
-   "url": "https://www.techrepublic.com/article/news-huawei-mate-x8-price-specs-apac-china/",
-   "shop": "/blog/huawei-mate-x8-chto-izmenilos/",
-   "shopText": "Наш разбор"
   }
  ]
 }
