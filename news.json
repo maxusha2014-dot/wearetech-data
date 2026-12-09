@@ -1,41 +1,32 @@
 {
- "updated": "8 декабря 2026, 08:59",
+ "updated": "9 декабря 2026, 08:55",
  "items": [
   {
+   "tag": "Xbox",
+   "title": "GTA VI можно запустить на телевизорах Samsung без консоли",
+   "text": "С 8 декабря игра доступна через Xbox Cloud Gaming в приложении Xbox на смарт-телевизорах Samsung 2021 года и новее. Тем, кто уже купил GTA VI на Xbox, повторно платить не нужно, для игры требуется Bluetooth-геймпад.",
+   "source": "Xbox Wire",
+   "url": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/",
+   "shop": "/brand/Xbox/",
+   "shopText": "Xbox в каталоге"
+  },
+  {
    "tag": "Samsung",
-   "title": "Galaxy S23 и Z Fold 5 не получат One UI 10",
-   "text": "Серия Galaxy S23, Z Fold 5, Z Flip 5, Galaxy A54 и другие модели 2023 года не обновятся до Android 18 и One UI 10: обещанные им четыре обновления ОС закончились на Android 17. Патчи безопасности для них будут выходить примерно до 2028 года.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/08/samsung-ne-vypustit-one-ui-10-dlia-galaxy-s23-galaxy-a54-galaxy-m54-i-mnogix-drugix-smartfonov.html",
+   "title": "Samsung сократит выпуск смартфонов в 2027 году до 230 млн",
+   "text": "По данным инсайдеров, план снижен с 256 до 230 млн штук, и всё сокращение пришлось на серию Galaxy A: 167 млн вместо 193 млн. Выпуск флагманов остаётся на уровне 63 млн, план пересмотрели из-за дорогой памяти.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/samsung_cuts_its_2027_smartphone_production_plan_and_the_a_series_is_most_impacted-news-75818.php",
    "shop": "/brand/Samsung/",
    "shopText": "Samsung в каталоге"
   },
   {
-   "tag": "Google",
-   "title": "Google прекратила обновлять Pixel 6 и Pixel 6 Pro",
-   "text": "Смартфоны 2021 года попали в список устройств, которые больше не получают новые версии Android и патчи безопасности. Они остаются на Android 17 QPR1 с декабрьским патчем, Pixel 6a пока поддерживается.",
-   "source": "9to5Google",
-   "url": "https://9to5google.com/2026/12/07/google-pixel-6-updates-end/",
-   "shop": "/brand/Google/",
-   "shopText": "Google в каталоге"
-  },
-  {
-   "tag": "Цены",
-   "title": "Galaxy S27 и S27+ не подорожают, по данным инсайдеров",
-   "text": "По данным инсайдера Lanzuk, в Корее Galaxy S27 и S27+ сохранят цены Galaxy S26 и S26+ после осеннего повышения. Galaxy S27 Pro и S27 Ultra подорожают на несколько процентов.",
-   "source": "GSMArena",
-   "url": "https://www.gsmarena.com/only_two_galaxy_s27_models_are_now_rumored_to_get_a_price_hike-news-75802.php",
+   "tag": "Рынок",
+   "title": "Российский 5G поддерживает почти четверть смартфонов в сети МТС",
+   "text": "К российским сетям 5G могут подключаться 24% смартфонов абонентов МТС, на 5,7 п. п. больше, чем в декабре 2025 года. Среди брендов лидирует Xiaomi с долей 33,7%, за ней идут Samsung и Honor. Сеть 5G на частоте 2100 МГц работает в 57 городах.",
+   "source": "CNews",
+   "url": "https://www.cnews.ru/news/line/2026-12-08_analitika_mts_24_smartfonov",
    "shop": "/mobilnye-telefony/",
    "shopText": "Смартфоны в каталоге"
-  },
-  {
-   "tag": "Рынок",
-   "title": "Техсбор на смартфоны начнут брать с 27 декабря",
-   "text": "Правительство перенесло запуск технологического сбора с 1 на 27 декабря. За смартфон с данными в системе маркировки он составит 250 рублей, без них 496 рублей. Сбор платят производители и импортёры.",
-   "source": "CNews",
-   "url": "https://www.cnews.ru/news/top/2026-12-01_tehsbor_estno_ego_kak_by",
-   "shop": "/mobilnye-telefony/",
-   "shopText": "Смартфоны по текущим ценам"
   },
   {
    "tag": "Xiaomi",
@@ -47,13 +38,22 @@
    "shopText": "Xiaomi в каталоге"
   },
   {
-   "tag": "Часы",
-   "title": "Xiaomi Watch 6 получат титановый корпус и ЭКГ",
-   "text": "Часы покажут в Китае 10 декабря вместе с Xiaomi 18. Корпус уменьшился с 47 до 46 мм и сделан из титана вместо стали, экран закрыт сапфировым стеклом. Заявлены ЭКГ, режим для тенниса и более 150 спортивных режимов.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/07/titanovyi-korpus-46-mm-sapfirovoe-steklo-ekg-i-150-rezimov-anonsirovany-casy-xiaomi-watch-6.html",
-   "shop": "/umnaya-elektronika/smart-chasy/",
-   "shopText": "Смарт-часы в каталоге"
+   "tag": "Apple",
+   "title": "Apple готовит HomeView с роботизированной рукой к 2027 году",
+   "text": "По данным инсайдеров Bloomberg, у новой версии умного дисплея будет экран около 9 дюймов на моторизованном держателе, который поворачивается к собеседнику. Apple обсуждает цену до 1000 долларов, нынешний HomeView стоит 299 долларов.",
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/08/report-apple-makes-progress-on-robotic-homeview-eyes-2027-launch/",
+   "shop": "/brand/Apple/",
+   "shopText": "Apple в каталоге"
+  },
+  {
+   "tag": "Рынок",
+   "title": "Техсбор на смартфоны начнут брать с 27 декабря",
+   "text": "Правительство перенесло запуск технологического сбора с 1 на 27 декабря. За смартфон с данными в системе маркировки он составит 250 рублей, без них 496 рублей. Сбор платят производители и импортёры.",
+   "source": "CNews",
+   "url": "https://www.cnews.ru/news/top/2026-12-01_tehsbor_estno_ego_kak_by",
+   "shop": "/mobilnye-telefony/",
+   "shopText": "Смартфоны по текущим ценам"
   }
  ]
 }
