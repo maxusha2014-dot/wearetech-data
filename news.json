@@ -1,50 +1,23 @@
 {
- "updated": "9 декабря 2026, 08:55",
+ "updated": "10 декабря 2026, 17:55",
  "items": [
   {
-   "tag": "Xbox",
-   "title": "GTA VI можно запустить на телевизорах Samsung без консоли",
-   "text": "С 8 декабря игра доступна через Xbox Cloud Gaming в приложении Xbox на смарт-телевизорах Samsung 2021 года и новее. Тем, кто уже купил GTA VI на Xbox, повторно платить не нужно, для игры требуется Bluetooth-геймпад.",
-   "source": "Xbox Wire",
-   "url": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/",
-   "shop": "/brand/Xbox/",
-   "shopText": "Xbox в каталоге"
-  },
-  {
-   "tag": "Samsung",
-   "title": "Samsung сократит выпуск смартфонов в 2027 году до 230 млн",
-   "text": "По данным инсайдеров, план снижен с 256 до 230 млн штук, и всё сокращение пришлось на серию Galaxy A: 167 млн вместо 193 млн. Выпуск флагманов остаётся на уровне 63 млн, план пересмотрели из-за дорогой памяти.",
-   "source": "GSMArena",
-   "url": "https://www.gsmarena.com/samsung_cuts_its_2027_smartphone_production_plan_and_the_a_series_is_most_impacted-news-75818.php",
-   "shop": "/brand/Samsung/",
-   "shopText": "Samsung в каталоге"
-  },
-  {
-   "tag": "Рынок",
-   "title": "Российский 5G поддерживает почти четверть смартфонов в сети МТС",
-   "text": "К российским сетям 5G могут подключаться 24% смартфонов абонентов МТС, на 5,7 п. п. больше, чем в декабре 2025 года. Среди брендов лидирует Xiaomi с долей 33,7%, за ней идут Samsung и Honor. Сеть 5G на частоте 2100 МГц работает в 57 городах.",
-   "source": "CNews",
-   "url": "https://www.cnews.ru/news/line/2026-12-08_analitika_mts_24_smartfonov",
-   "shop": "/mobilnye-telefony/",
-   "shopText": "Смартфоны в каталоге"
-  },
-  {
    "tag": "Xiaomi",
-   "title": "Xiaomi 18 представят 10 декабря",
-   "text": "Xiaomi подтвердила, что базовый Xiaomi 18 покажут в Китае 10 декабря. Лу Вэйбин заявил, что память за год подорожала на 400% и смартфоны продолжат расти в цене.",
-   "source": "GSMArena",
-   "url": "https://www.gsmarena.com/xiaomi_18_to_debut_on_december_10_new_color_option_revealed-news-75794.php",
+   "title": "Xiaomi 18 вышел в Китае с двумя камерами на 200 Мп",
+   "text": "Xiaomi 18 получил ту же основную камеру и телевик на 200 Мп, что и 18 Pro, экран 6,4 дюйма на 120 Гц, Snapdragon 8 Elite Gen 6 и батарею 7250 мА·ч. В Китае он стоит от 5499 юаней за версию 12/256 ГБ, о выходе в других странах Xiaomi пока не сообщала.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1053560/xiaomi-18-launch-china-cameras-specs-price",
    "shop": "/brand/Xiaomi/",
    "shopText": "Xiaomi в каталоге"
   },
   {
-   "tag": "Apple",
-   "title": "Apple готовит HomeView с роботизированной рукой к 2027 году",
-   "text": "По данным инсайдеров Bloomberg, у новой версии умного дисплея будет экран около 9 дюймов на моторизованном держателе, который поворачивается к собеседнику. Apple обсуждает цену до 1000 долларов, нынешний HomeView стоит 299 долларов.",
-   "source": "9to5Mac",
-   "url": "https://9to5mac.com/2026/12/08/report-apple-makes-progress-on-robotic-homeview-eyes-2027-launch/",
-   "shop": "/brand/Apple/",
-   "shopText": "Apple в каталоге"
+   "tag": "Рынок",
+   "title": "IDC: в 2027 году смартфоны подорожают ещё на 16,5%",
+   "text": "По прогнозу IDC, из-за дефицита памяти средняя цена смартфона вырастет до 682 долларов, а мировые поставки упадут до 953 млн штук. ПК подорожают в среднем на 15,7%, их поставки сократятся до 227 млн, это минимум с 2005 года.",
+   "source": "TechRadar",
+   "url": "https://www.techradar.com/pro/bad-news-for-hardware-buyers-idc-report-predicts-no-relief-from-ram-price-rises-for-at-least-another-year-with-fewer-pcs-and-smartphones-to-go-around",
+   "shop": "/kompyutery-i-noutbuki/",
+   "shopText": "Ноутбуки по текущим ценам"
   },
   {
    "tag": "Рынок",
@@ -54,6 +27,33 @@
    "url": "https://www.cnews.ru/news/top/2026-12-01_tehsbor_estno_ego_kak_by",
    "shop": "/mobilnye-telefony/",
    "shopText": "Смартфоны по текущим ценам"
+  },
+  {
+   "tag": "OnePlus",
+   "title": "OnePlus Pad Go 2r вышел в Индии со стилусом в комплекте",
+   "text": "Планшет получил экран 12,61 дюйма с частотой 90 Гц, процессор Helio G200 и батарею 11 000 мА·ч с зарядкой 45 Вт. Продажи в Индии начнутся 16 декабря, цена от 29 999 рупий.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/oneplus_pad_go_2r_launches_with_126inch_90hz_display_bundled_stylus_and_11000mah_battery-news-75828.php",
+   "shop": "/planshety/",
+   "shopText": "Планшеты в каталоге"
+  },
+  {
+   "tag": "Наушники",
+   "title": "Поставки полноразмерных беспроводных наушников выросли на 17%",
+   "text": "По данным Omdia, мировой рынок персонального аудио в третьем квартале 2026 года сократился на 3,5%, а поставки полноразмерных беспроводных наушников выросли на 17,1%. Быстрее всего рос сегмент от 300 до 399 долларов: плюс 66,8% за год.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/global_personal_audio_device_market_falls_in_q3_2026_yearoveryear_but_demand_for_headphones_surges-news-75835.php",
+   "shop": "/tv-audio-i-video/naushniki/",
+   "shopText": "Наушники в каталоге"
+  },
+  {
+   "tag": "Samsung",
+   "title": "Samsung сократит выпуск смартфонов в 2027 году до 230 млн",
+   "text": "По данным инсайдеров, план снижен с 256 до 230 млн штук, и всё сокращение пришлось на серию Galaxy A: 167 млн вместо 193 млн. Выпуск флагманов остаётся на уровне 63 млн, план пересмотрели из-за дорогой памяти.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/samsung_cuts_its_2027_smartphone_production_plan_and_the_a_series_is_most_impacted-news-75818.php",
+   "shop": "/brand/Samsung/",
+   "shopText": "Samsung в каталоге"
   }
  ]
 }
