@@ -1,23 +1,41 @@
 {
- "updated": "10 декабря 2026, 17:55",
+ "updated": "11 декабря 2026, 08:53",
  "items": [
   {
-   "tag": "Xiaomi",
-   "title": "Xiaomi 18 вышел в Китае с двумя камерами на 200 Мп",
-   "text": "Xiaomi 18 получил ту же основную камеру и телевик на 200 Мп, что и 18 Pro, экран 6,4 дюйма на 120 Гц, Snapdragon 8 Elite Gen 6 и батарею 7250 мА·ч. В Китае он стоит от 5499 юаней за версию 12/256 ГБ, о выходе в других странах Xiaomi пока не сообщала.",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1053560/xiaomi-18-launch-china-cameras-specs-price",
-   "shop": "/brand/Xiaomi/",
-   "shopText": "Xiaomi в каталоге"
+   "tag": "Samsung",
+   "title": "Умные очки Samsung поступили в продажу в США",
+   "text": "С 10 декабря очки с ассистентом Gemini продают Warby Parker и Gentle Monster, сама Samsung их не продаёт. Оправы Warby Parker стоят от 395 долларов, модели Gentle Monster от 449 до 489 долларов.",
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/samsung-android-xr-smart-glasses-us-sale-3744945/",
+   "shop": "/brand/Samsung/",
+   "shopText": "Samsung в каталоге"
   },
   {
-   "tag": "Рынок",
-   "title": "IDC: в 2027 году смартфоны подорожают ещё на 16,5%",
-   "text": "По прогнозу IDC, из-за дефицита памяти средняя цена смартфона вырастет до 682 долларов, а мировые поставки упадут до 953 млн штук. ПК подорожают в среднем на 15,7%, их поставки сократятся до 227 млн, это минимум с 2005 года.",
-   "source": "TechRadar",
-   "url": "https://www.techradar.com/pro/bad-news-for-hardware-buyers-idc-report-predicts-no-relief-from-ram-price-rises-for-at-least-another-year-with-fewer-pcs-and-smartphones-to-go-around",
-   "shop": "/kompyutery-i-noutbuki/",
-   "shopText": "Ноутбуки по текущим ценам"
+   "tag": "Huawei",
+   "title": "Складной Huawei Pura X Max вышел на мировой рынок",
+   "text": "Глобальную версию показали 10 декабря в Стамбуле: процессор Kirin 9030 Pro, батарея 5300 мА·ч, внешний экран 5,4 дюйма и внутренний 7,7 дюйма. В Европе версия 12/256 ГБ стоит 1849 евро, сервисов Google в смартфоне нет.",
+   "source": "Digital Trends",
+   "url": "https://www.digitaltrends.com/phones/huawei-pura-x-max-global-launch/",
+   "shop": "/brand/Huawei/",
+   "shopText": "Huawei в каталоге"
+  },
+  {
+   "tag": "Apple",
+   "title": "iPhone 18 Pro Max подешевел в России до 120 тысяч рублей",
+   "text": "Версию на 256 ГБ продают за 120 тысяч рублей, у отдельных продавцов от 110 тысяч. В октябре смартфон стоил от 130 тысяч, на старте продаж от 189 тысяч рублей.",
+   "source": "Hi-Tech Mail",
+   "url": "https://hi-tech.mail.ru/news/163059-flagmanskij-iphone-18-pro-max-podeshevel-v-rossii-pered-novym-godom/",
+   "shop": "/brand/Apple/",
+   "shopText": "Apple в каталоге"
+  },
+  {
+   "tag": "Xiaomi",
+   "title": "Xiaomi 18 за 4 часа продали больше, чем Xiaomi 17 за 28 часов",
+   "text": "Об этом сообщил президент Xiaomi Лу Вэйбин после старта продаж в Китае. Xiaomi 18 с двумя камерами на 200 Мп и батареей 7250 мА·ч стоит от 5499 юаней за версию 12/256 ГБ.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/11/xiaomi-za-4-casa-prodala-bolse-smartfonov-xiaomi-18-cem-bylo-prodano-xiaomi-17-za-28-casov.html",
+   "shop": "/brand/Xiaomi/",
+   "shopText": "Xiaomi в каталоге"
   },
   {
    "tag": "Рынок",
@@ -29,31 +47,13 @@
    "shopText": "Смартфоны по текущим ценам"
   },
   {
-   "tag": "OnePlus",
-   "title": "OnePlus Pad Go 2r вышел в Индии со стилусом в комплекте",
-   "text": "Планшет получил экран 12,61 дюйма с частотой 90 Гц, процессор Helio G200 и батарею 11 000 мА·ч с зарядкой 45 Вт. Продажи в Индии начнутся 16 декабря, цена от 29 999 рупий.",
-   "source": "GSMArena",
-   "url": "https://www.gsmarena.com/oneplus_pad_go_2r_launches_with_126inch_90hz_display_bundled_stylus_and_11000mah_battery-news-75828.php",
-   "shop": "/planshety/",
-   "shopText": "Планшеты в каталоге"
-  },
-  {
-   "tag": "Наушники",
-   "title": "Поставки полноразмерных беспроводных наушников выросли на 17%",
-   "text": "По данным Omdia, мировой рынок персонального аудио в третьем квартале 2026 года сократился на 3,5%, а поставки полноразмерных беспроводных наушников выросли на 17,1%. Быстрее всего рос сегмент от 300 до 399 долларов: плюс 66,8% за год.",
-   "source": "GSMArena",
-   "url": "https://www.gsmarena.com/global_personal_audio_device_market_falls_in_q3_2026_yearoveryear_but_demand_for_headphones_surges-news-75835.php",
-   "shop": "/tv-audio-i-video/naushniki/",
-   "shopText": "Наушники в каталоге"
-  },
-  {
-   "tag": "Samsung",
-   "title": "Samsung сократит выпуск смартфонов в 2027 году до 230 млн",
-   "text": "По данным инсайдеров, план снижен с 256 до 230 млн штук, и всё сокращение пришлось на серию Galaxy A: 167 млн вместо 193 млн. Выпуск флагманов остаётся на уровне 63 млн, план пересмотрели из-за дорогой памяти.",
-   "source": "GSMArena",
-   "url": "https://www.gsmarena.com/samsung_cuts_its_2027_smartphone_production_plan_and_the_a_series_is_most_impacted-news-75818.php",
-   "shop": "/brand/Samsung/",
-   "shopText": "Samsung в каталоге"
+   "tag": "Рынок",
+   "title": "IDC: в 2027 году смартфоны подорожают ещё на 16,5%",
+   "text": "По прогнозу IDC, из-за дефицита памяти средняя цена смартфона вырастет до 682 долларов, а мировые поставки упадут до 953 млн штук. ПК подорожают в среднем на 15,7%, их поставки сократятся до 227 млн, это минимум с 2005 года.",
+   "source": "TechRadar",
+   "url": "https://www.techradar.com/pro/bad-news-for-hardware-buyers-idc-report-predicts-no-relief-from-ram-price-rises-for-at-least-another-year-with-fewer-pcs-and-smartphones-to-go-around",
+   "shop": "/kompyutery-i-noutbuki/",
+   "shopText": "Ноутбуки по текущим ценам"
   }
  ]
 }
