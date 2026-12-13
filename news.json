@@ -1,32 +1,23 @@
 {
- "updated": "11 декабря 2026, 08:53",
+ "updated": "13 декабря 2026, 14:51",
  "items": [
   {
-   "tag": "Samsung",
-   "title": "Умные очки Samsung поступили в продажу в США",
-   "text": "С 10 декабря очки с ассистентом Gemini продают Warby Parker и Gentle Monster, сама Samsung их не продаёт. Оправы Warby Parker стоят от 395 долларов, модели Gentle Monster от 449 до 489 долларов.",
-   "source": "Android Authority",
-   "url": "https://www.androidauthority.com/samsung-android-xr-smart-glasses-us-sale-3744945/",
-   "shop": "/brand/Samsung/",
-   "shopText": "Samsung в каталоге"
-  },
-  {
    "tag": "Huawei",
-   "title": "Складной Huawei Pura X Max вышел на мировой рынок",
-   "text": "Глобальную версию показали 10 декабря в Стамбуле: процессор Kirin 9030 Pro, батарея 5300 мА·ч, внешний экран 5,4 дюйма и внутренний 7,7 дюйма. В Европе версия 12/256 ГБ стоит 1849 евро, сервисов Google в смартфоне нет.",
-   "source": "Digital Trends",
-   "url": "https://www.digitaltrends.com/phones/huawei-pura-x-max-global-launch/",
+   "title": "Huawei: дефицит памяти поднимет цены на смартфоны в 2027 году",
+   "text": "Ротационный председатель Huawei Эрик Сюй заявил, что из-за подорожания памяти производителям придётся поднять розничные цены на смартфоны в 2027 году. Улучшения на мировом рынке он ждёт во второй половине 2028 года, в Китае дефицит может продлиться до 2029 года.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/13/smartfony-podorozaiut-eshhe-silnee-v-prodazi-upadut-huawei-predupredila-o-dvux-godax-problem-iz-za-deficita-pamiati.html",
    "shop": "/brand/Huawei/",
    "shopText": "Huawei в каталоге"
   },
   {
-   "tag": "Apple",
-   "title": "iPhone 18 Pro Max подешевел в России до 120 тысяч рублей",
-   "text": "Версию на 256 ГБ продают за 120 тысяч рублей, у отдельных продавцов от 110 тысяч. В октябре смартфон стоил от 130 тысяч, на старте продаж от 189 тысяч рублей.",
-   "source": "Hi-Tech Mail",
-   "url": "https://hi-tech.mail.ru/news/163059-flagmanskij-iphone-18-pro-max-podeshevel-v-rossii-pered-novym-godom/",
-   "shop": "/brand/Apple/",
-   "shopText": "Apple в каталоге"
+   "tag": "Honor",
+   "title": "Honor X10 Note с экраном 7,5 дюйма поступит в продажу 30 декабря",
+   "text": "Honor открыла в Китае резервирование X10 Note на JD.com за 1 юань, цену пока не назвали. Honor подтвердила экран 7,5 дюйма и поддержку сотовой связи, по данным инсайдеров, батарея будет на 8800 мА·ч.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/13/bolsoi-smartfon-honor-x10-note-s-ekranom-75-diuima-i-batareei-8800-mac-mogut-predstavit-30-dekabria-plansetofon-pokazali-vo-vsex-cvetax.html",
+   "shop": "/brand/Honor/",
+   "shopText": "Honor в каталоге"
   },
   {
    "tag": "Xiaomi",
@@ -38,6 +29,24 @@
    "shopText": "Xiaomi в каталоге"
   },
   {
+   "tag": "Apple",
+   "title": "iPhone 18 Pro Max подешевел в России до 120 тысяч рублей",
+   "text": "Версию на 256 ГБ продают за 120 тысяч рублей, у отдельных продавцов от 110 тысяч. В октябре смартфон стоил от 130 тысяч, на старте продаж от 189 тысяч рублей.",
+   "source": "Hi-Tech Mail",
+   "url": "https://hi-tech.mail.ru/news/163059-flagmanskij-iphone-18-pro-max-podeshevel-v-rossii-pered-novym-godom/",
+   "shop": "/brand/Apple/",
+   "shopText": "Apple в каталоге"
+  },
+  {
+   "tag": "Samsung",
+   "title": "Samsung выпустит в 2027 году на 26 млн смартфонов меньше",
+   "text": "По данным ZDNet Korea, Samsung снизила план выпуска смартфонов на 2027 год до 230 млн штук, в октябре он составлял 256 млн. Всё сокращение приходится на Galaxy A: со 193 до 167 млн штук, план по флагманам не изменился.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/samsung_cuts_its_2027_smartphone_production_plan_and_the_a_series_is_most_impacted-news-75818.php",
+   "shop": "/brand/Samsung/",
+   "shopText": "Samsung в каталоге"
+  },
+  {
    "tag": "Рынок",
    "title": "Техсбор на смартфоны начнут брать с 27 декабря",
    "text": "Правительство перенесло запуск технологического сбора с 1 на 27 декабря. За смартфон с данными в системе маркировки он составит 250 рублей, без них 496 рублей. Сбор платят производители и импортёры.",
@@ -45,15 +54,6 @@
    "url": "https://www.cnews.ru/news/top/2026-12-01_tehsbor_estno_ego_kak_by",
    "shop": "/mobilnye-telefony/",
    "shopText": "Смартфоны по текущим ценам"
-  },
-  {
-   "tag": "Рынок",
-   "title": "IDC: в 2027 году смартфоны подорожают ещё на 16,5%",
-   "text": "По прогнозу IDC, из-за дефицита памяти средняя цена смартфона вырастет до 682 долларов, а мировые поставки упадут до 953 млн штук. ПК подорожают в среднем на 15,7%, их поставки сократятся до 227 млн, это минимум с 2005 года.",
-   "source": "TechRadar",
-   "url": "https://www.techradar.com/pro/bad-news-for-hardware-buyers-idc-report-predicts-no-relief-from-ram-price-rises-for-at-least-another-year-with-fewer-pcs-and-smartphones-to-go-around",
-   "shop": "/kompyutery-i-noutbuki/",
-   "shopText": "Ноутбуки по текущим ценам"
   }
  ]
 }
