@@ -1,5 +1,5 @@
 {
- "updated": "7 декабря 2026",
+ "updated": "14 декабря 2026",
  "models": [
   {
    "t": "phone",
@@ -123,6 +123,16 @@
   },
   {
    "t": "phone",
+   "n": "Honor X5e S",
+   "u": "/mobilnye-telefony/smartfony-honor/honor-x5e-s/"
+  },
+  {
+   "t": "phone",
+   "n": "Honor X8e",
+   "u": "/mobilnye-telefony/smartfony-honor/honor-x8e/"
+  },
+  {
+   "t": "phone",
    "n": "Honor Turbo",
    "u": "/mobilnye-telefony/smartfony-honor/honor-turbo/"
   },
@@ -170,11 +180,6 @@
    "t": "phone",
    "n": "Huawei Nova Y74",
    "u": "/mobilnye-telefony/smartfony-huawei/nova-y74/"
-  },
-  {
-   "t": "phone",
-   "n": "Huawei Nova 14i",
-   "u": "/mobilnye-telefony/smartfony-huawei/nova-14i/"
   },
   {
    "t": "phone",
@@ -560,6 +565,11 @@
    "t": "phone",
    "n": "Xiaomi 17 Pro Max",
    "u": "/mobilnye-telefony/smartfony-xiaomi/17-pro-max/"
+  },
+  {
+   "t": "phone",
+   "n": "Xiaomi 18 Pro",
+   "u": "/mobilnye-telefony/smartfony-xiaomi/xiaomi-18-pro/"
   },
   {
    "t": "phone",
@@ -1023,6 +1033,11 @@
   },
   {
    "t": "watch",
+   "n": "Xiaomi Watch S5 41mm",
+   "u": "/umnaya-elektronika/smart-chasy/smart-chasy-xiaomi/xiaomi-watch-s5-41mm/"
+  },
+  {
+   "t": "watch",
    "n": "Xiaomi Watch S5 46mm",
    "u": "/umnaya-elektronika/smart-chasy/smart-chasy-xiaomi/xiaomi-watch-s5-46mm/"
   },
@@ -1466,22 +1481,40 @@
    "b_who": "тем, кто хочет лучшее у Samsung без компромиссов"
   },
   {
-   "a": "/mobilnye-telefony/smartfony-samsung/galaxy-s25-ultra/",
-   "b": "/mobilnye-telefony/smartfony-samsung/galaxy-s26-ultra/",
-   "title": "Galaxy S25 Ultra vs S26 Ultra",
-   "verdict": "Отличия между поколениями небольшие: тот же экран 6,9 дюйма, тот же набор камер и та же батарея 5000 мА·ч. S26 Ultra получил процессор Snapdragon 8 Elite Gen 5 и стал легче на 4 г. S25 Ultra теперь заметно дешевле.",
+   "a": "/mobilnye-telefony/smartfony-xiaomi/xiaomi-18-pro/",
+   "b": "/mobilnye-telefony/smartfony-xiaomi/xiaomi-18-pro-max/",
+   "title": "Xiaomi 18 Pro vs 18 Pro Max",
+   "verdict": "У обоих чип на 2 нм, основная камера и телеобъектив по 200 Мп и второй экран на задней крышке. 18 Pro Max крупнее: экран 6,9 дюйма, батарея 7050 мА·ч, зарядка 100 Вт и LOFIC в основной камере для сложного света. 18 Pro весит 198 г против 229 г.",
    "a_pros": [
-    "дешевле",
-    "те же камеры: 200 + 50 + 50 + 10 Мп",
-    "тот же стилус S Pen"
+    "компактнее: экран 6,4 дюйма, вес 198 г",
+    "те же камеры 200 + 200 Мп с 3,2-кратным зумом",
+    "задний экран 2,7 дюйма для селфи на основную камеру"
    ],
    "b_pros": [
-    "новый процессор Snapdragon 8 Elite Gen 5",
-    "новее на год: дольше будет получать обновления",
-    "чуть легче: 214 г против 218 г"
+    "аккумулятор 7050 мА·ч против 6000",
+    "зарядка 100 Вт против 90 Вт",
+    "Snapdragon 8 Elite Extreme Gen 6 и LOFIC в основной камере"
    ],
-   "a_who": "тем, кто хочет Ultra и экономит",
-   "b_who": "тем, кто берёт телефон на 4–5 лет"
+   "a_who": "тем, кому нужны флагманские камеры в небольшом корпусе",
+   "b_who": "тем, кто много снимает и смотрит видео"
+  },
+  {
+   "a": "/mobilnye-telefony/smartfony-xiaomi/17-pro/",
+   "b": "/mobilnye-telefony/smartfony-xiaomi/xiaomi-18-pro/",
+   "title": "Xiaomi 17 Pro vs 18 Pro",
+   "verdict": "18 Pro получил основную камеру 200 Мп вместо 50 Мп, чип на 2 нм и экран ярче на 500 нит. 17 Pro легче на 6 г, тоньше и держит больше заряда: 6300 мА·ч против 6000 и зарядка 100 Вт против 90 Вт.",
+   "a_pros": [
+    "аккумулятор 6300 мА·ч и зарядка 100 Вт",
+    "легче и тоньше: 192 г и 8 мм",
+    "экран с более высоким разрешением 2656 × 1220"
+   ],
+   "b_pros": [
+    "основная камера 200 Мп вместо 50 Мп",
+    "Snapdragon 8 Elite Gen 6 по техпроцессу 2 нм",
+    "яркость экрана до 4000 нит и режим приватности"
+   ],
+   "a_who": "тем, кому важнее автономность",
+   "b_who": "тем, кто выбирает телефон ради камеры"
   },
   {
    "a": "/mobilnye-telefony/smartfony-xiaomi/17t/",
