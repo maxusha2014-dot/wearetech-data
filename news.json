@@ -1,5 +1,5 @@
 {
- "updated": "14 декабря 2026, 08:54",
+ "updated": "14 декабря 2026, 17:54",
  "items": [
   {
    "tag": "Samsung",
@@ -9,6 +9,33 @@
    "url": "https://www.rbc.ru/technology_and_media/14/12/2026/6b1e5e3917ad8cb48ad78b4d",
    "shop": "/brand/Samsung/",
    "shopText": "Samsung в каталоге"
+  },
+  {
+   "tag": "Honor",
+   "title": "Honor Magic 9 Pro Max выйдет в красном цвете 16 декабря",
+   "text": "Версию Lucky Red покажут 16 декабря на фестивале Honor Global Creator Festival в Шэньчжэне, предзаказ открыт на JD.com. Характеристики остаются прежними: Snapdragon 8 Elite Extreme Gen 6, батарея 8800 мА·ч и две камеры по 200 Мп.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/14/snapdragon-8-elite-extreme-gen-6-8800-mac-dve-kamery-po-200-mp-100-vt-i-ip69k-honor-magic-9-pro-max-v-novoi-versii-vyxodit-16-dekabria.html",
+   "shop": "/brand/Honor/",
+   "shopText": "Honor в каталоге"
+  },
+  {
+   "tag": "Samsung",
+   "title": "Samsung зарегистрировала товарный знак Z Flex",
+   "text": "Заявки на название Z Flex поданы в Южной Корее, Великобритании, ЕС и Австралии, корейская датирована 9 декабря. По данным инсайдеров, так может называться первый смартфон Samsung с выдвижным гибким экраном.",
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/samsung-galaxy-z-flex-trademark-3746043/",
+   "shop": "/brand/Samsung/",
+   "shopText": "Samsung в каталоге"
+  },
+  {
+   "tag": "Realme",
+   "title": "Realme показала дизайн смартфона 17 Ultra",
+   "text": "Realme 17 Ultra выйдет в цветах Ultra Red и Ultra Silver, у него металлическая рамка, стеклянная задняя панель и контакты для внешнего аксессуара рядом с камерами. По данным инсайдеров, внутри будет Snapdragon 8 Gen 5 и основная камера на 200 Мп.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/realme_17_ultra_design_and_color_options_revealed-news-75899.php",
+   "shop": "/brand/Realme/",
+   "shopText": "Realme в каталоге"
   },
   {
    "tag": "Apple",
@@ -27,33 +54,6 @@
    "url": "https://www.oneplus.com/cn/turbo-7-series-launch",
    "shop": "/brand/OnePlus/",
    "shopText": "OnePlus в каталоге"
-  },
-  {
-   "tag": "Samsung",
-   "title": "Galaxy XCover8 и Galaxy A18 5G прошли сертификацию FCC",
-   "text": "Защищённый XCover8 зарегистрирован под номерами SM-G586U и SM-G586B, в документах указаны 5G, NFC и Wi-Fi 5. Сертификат получил и Galaxy A18 5G, ранее TÜV Rheinland подтвердил для него зарядку мощностью 25 Вт.",
-   "source": "GSMArena",
-   "url": "https://www.gsmarena.com/samsung_galaxy_xcover8_and_galaxy_a18_5g_get_fcc_certified-news-75887.php",
-   "shop": "/brand/Samsung/",
-   "shopText": "Samsung в каталоге"
-  },
-  {
-   "tag": "Рынок",
-   "title": "Техсбор на смартфоны начнут брать с 27 декабря",
-   "text": "Правительство перенесло запуск технологического сбора с 1 на 27 декабря. За смартфон с данными в системе маркировки он составит 250 рублей, без них 496 рублей. Сбор платят производители и импортёры.",
-   "source": "CNews",
-   "url": "https://www.cnews.ru/news/top/2026-12-01_tehsbor_estno_ego_kak_by",
-   "shop": "/mobilnye-telefony/",
-   "shopText": "Смартфоны по текущим ценам"
-  },
-  {
-   "tag": "Honor",
-   "title": "Honor X10 Note с экраном 7,5 дюйма поступит в продажу 30 декабря",
-   "text": "Honor открыла в Китае резервирование X10 Note на JD.com за 1 юань, цену пока не назвали. Honor подтвердила экран 7,5 дюйма и поддержку сотовой связи, по данным инсайдеров, батарея будет на 8800 мА·ч.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/13/bolsoi-smartfon-honor-x10-note-s-ekranom-75-diuima-i-batareei-8800-mac-mogut-predstavit-30-dekabria-plansetofon-pokazali-vo-vsex-cvetax.html",
-   "shop": "/brand/Honor/",
-   "shopText": "Honor в каталоге"
   }
  ]
 }
