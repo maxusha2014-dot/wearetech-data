@@ -1,6 +1,24 @@
 {
- "updated": "15 декабря 2026, 08:54",
+ "updated": "15 декабря 2026, 17:54",
  "items": [
+  {
+   "tag": "vivo",
+   "title": "vivo X500 E поступил в продажу в России за 43 тысячи рублей",
+   "text": "Продажи начались 14 декабря, версия с 8 и 256 ГБ памяти стоит от 43 000 рублей. У смартфона экран 6,59 дюйма на 144 Гц, аккумулятор 7200 мА·ч с зарядкой 90 Вт и телекамера 50 Мп с трёхкратным оптическим зумом.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/15/kamerofon-srednego-urovnia-vivo-x500-e-vysel-v-rossii-dve-50-megapikselnye-kamery-sony-7200-mac-90-vt-ip69-i-snapdragon-7-gen-4-za-43-tys-rublei.html",
+   "shop": "/mobilnye-telefony/",
+   "shopText": "Смартфоны в каталоге"
+  },
+  {
+   "tag": "Apple",
+   "title": "Apple отложила ИИ-сводки разговоров в Apple Watch",
+   "text": "Функции Siri Recap и Live Rewind для Watch Series 12 и Ultra 4 не вошли в watchOS 27.3 и остались в бета-версиях. Первая составляет сводки разговоров, вторая показывает текстом последние 15 секунд речи. Новую дату выхода Apple не назвала.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+   "shop": "/umnaya-elektronika/smart-chasy/",
+   "shopText": "Смарт-часы в каталоге"
+  },
   {
    "tag": "Apple",
    "title": "Apple выпустила iOS 27.3 с новым приложением «Здоровье»",
@@ -11,40 +29,22 @@
    "shopText": "Apple в каталоге"
   },
   {
-   "tag": "TCL",
-   "title": "В России начались продажи смартфонов TCL P80",
-   "text": "Продажи стартовали 14 декабря: P80 стоит 33 999 рублей, P80 Pro от 37 999, P80 Ultra от 45 999. У всех трёх AMOLED-экран 6,83 дюйма на 120 Гц и защита IP68, в Pro и Ultra есть покрытие NxtPaper против бликов.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/15/ekran-kak-bumaga-v-rossii-startovali-prodazi-tcl-p80-p80-pro-i-p80-ultra.html",
-   "shop": "/mobilnye-telefony/",
-   "shopText": "Смартфоны в каталоге"
-  },
-  {
    "tag": "Samsung",
-   "title": "Смартфоны Samsung получили доступ к 5G у четырёх операторов РФ",
-   "text": "МТС, Билайн, МегаФон и Т2 открыли сеть 5G для новых моделей Galaxy S, A и F. В МТС на Samsung приходится 19,3% устройств абонентов, которые работают в российских сетях 5G, на iPhone доступ пока не включён.",
-   "source": "РБК",
-   "url": "https://www.rbc.ru/technology_and_media/14/12/2026/6b1e5e3917ad8cb48ad78b4d",
+   "title": "Galaxy S26 получил третью бета-версию One UI 9.5",
+   "text": "Прошивка вышла в Южной Корее, затем в Великобритании и Германии. Samsung исправила сбои камеры, Wi-Fi и Bluetooth, а также посторонние шумы динамиков на Galaxy S26, S26+ и S26 Ultra.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/15/samsung-ulucsila-rabotu-galaxy-s26-galaxy-s26-i-galaxy-s26-ultra-one-ui-95-beta-3-vysla-v-evrope.html",
    "shop": "/brand/Samsung/",
    "shopText": "Samsung в каталоге"
   },
   {
-   "tag": "Роскачество",
-   "title": "Роскачество в 2027 году начнёт проверять смартфоны",
-   "text": "Организация откроет лабораторию мобильной техники и начнёт с распространённых бюджетных моделей. Смартфоны проверят на прочность и устойчивость связи, оценят и качество комплектующих, сообщил руководитель Роскачества Максим Протасов 14 декабря.",
-   "source": "ТАСС",
-   "url": "https://tass.ru/ekonomika/28416525",
+   "tag": "Motorola",
+   "title": "Motorola покажет широкий складной смартфон 6 января",
+   "text": "Компания назвала дату презентации на выставке CES 2027, но не имя модели. По данным инсайдеров, смартфон выйдет как Razr Flex 27 с внутренним экраном 6,92 дюйма, внешним на 4,97 дюйма и чипом Snapdragon 8 Gen 5.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/motorola_razr_flex_27_set_for_ces_2027_debut_new_leaked_images_compare_it_with_iphone_duo-news-75912.php",
    "shop": "/mobilnye-telefony/",
    "shopText": "Смартфоны в каталоге"
-  },
-  {
-   "tag": "Samsung",
-   "title": "Samsung прекратила обновлять Galaxy A04, A04e и M04",
-   "text": "Смартфоны 2022 года больше не будут получать обновления безопасности, последний пакет вышел в ноябре 2026 года. Новые версии Android для них закончились раньше, на One UI 6.1 с Android 14.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/14/samsung-bolse-ne-budet-obnovliat-tri-populiarnyx-biudzetnyx-smartfona.html",
-   "shop": "/brand/Samsung/",
-   "shopText": "Samsung в каталоге"
   },
   {
    "tag": "OnePlus",
