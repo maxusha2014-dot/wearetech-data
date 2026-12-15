@@ -1,6 +1,24 @@
 {
- "updated": "14 декабря 2026, 17:54",
+ "updated": "15 декабря 2026, 08:54",
  "items": [
+  {
+   "tag": "Apple",
+   "title": "Apple выпустила iOS 27.3 с новым приложением «Здоровье»",
+   "text": "В «Здоровье» появились сводка за день и оценка возраста здоровья, iPhone Duo теперь можно разблокировать по лицу через внешнюю камеру. Siri AI научилась раскладывать фото и письма по папкам, русского языка в списке поддерживаемых нет.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/ios_273_is_out_with_face_unlock_for_the_iphone_duo_and_a_new_health_app-news-75908.php",
+   "shop": "/brand/Apple/",
+   "shopText": "Apple в каталоге"
+  },
+  {
+   "tag": "TCL",
+   "title": "В России начались продажи смартфонов TCL P80",
+   "text": "Продажи стартовали 14 декабря: P80 стоит 33 999 рублей, P80 Pro от 37 999, P80 Ultra от 45 999. У всех трёх AMOLED-экран 6,83 дюйма на 120 Гц и защита IP68, в Pro и Ultra есть покрытие NxtPaper против бликов.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/15/ekran-kak-bumaga-v-rossii-startovali-prodazi-tcl-p80-p80-pro-i-p80-ultra.html",
+   "shop": "/mobilnye-telefony/",
+   "shopText": "Смартфоны в каталоге"
+  },
   {
    "tag": "Samsung",
    "title": "Смартфоны Samsung получили доступ к 5G у четырёх операторов РФ",
@@ -11,40 +29,22 @@
    "shopText": "Samsung в каталоге"
   },
   {
-   "tag": "Honor",
-   "title": "Honor Magic 9 Pro Max выйдет в красном цвете 16 декабря",
-   "text": "Версию Lucky Red покажут 16 декабря на фестивале Honor Global Creator Festival в Шэньчжэне, предзаказ открыт на JD.com. Характеристики остаются прежними: Snapdragon 8 Elite Extreme Gen 6, батарея 8800 мА·ч и две камеры по 200 Мп.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/14/snapdragon-8-elite-extreme-gen-6-8800-mac-dve-kamery-po-200-mp-100-vt-i-ip69k-honor-magic-9-pro-max-v-novoi-versii-vyxodit-16-dekabria.html",
-   "shop": "/brand/Honor/",
-   "shopText": "Honor в каталоге"
+   "tag": "Роскачество",
+   "title": "Роскачество в 2027 году начнёт проверять смартфоны",
+   "text": "Организация откроет лабораторию мобильной техники и начнёт с распространённых бюджетных моделей. Смартфоны проверят на прочность и устойчивость связи, оценят и качество комплектующих, сообщил руководитель Роскачества Максим Протасов 14 декабря.",
+   "source": "ТАСС",
+   "url": "https://tass.ru/ekonomika/28416525",
+   "shop": "/mobilnye-telefony/",
+   "shopText": "Смартфоны в каталоге"
   },
   {
    "tag": "Samsung",
-   "title": "Samsung зарегистрировала товарный знак Z Flex",
-   "text": "Заявки на название Z Flex поданы в Южной Корее, Великобритании, ЕС и Австралии, корейская датирована 9 декабря. По данным инсайдеров, так может называться первый смартфон Samsung с выдвижным гибким экраном.",
-   "source": "Android Authority",
-   "url": "https://www.androidauthority.com/samsung-galaxy-z-flex-trademark-3746043/",
+   "title": "Samsung прекратила обновлять Galaxy A04, A04e и M04",
+   "text": "Смартфоны 2022 года больше не будут получать обновления безопасности, последний пакет вышел в ноябре 2026 года. Новые версии Android для них закончились раньше, на One UI 6.1 с Android 14.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/14/samsung-bolse-ne-budet-obnovliat-tri-populiarnyx-biudzetnyx-smartfona.html",
    "shop": "/brand/Samsung/",
    "shopText": "Samsung в каталоге"
-  },
-  {
-   "tag": "Realme",
-   "title": "Realme показала дизайн смартфона 17 Ultra",
-   "text": "Realme 17 Ultra выйдет в цветах Ultra Red и Ultra Silver, у него металлическая рамка, стеклянная задняя панель и контакты для внешнего аксессуара рядом с камерами. По данным инсайдеров, внутри будет Snapdragon 8 Gen 5 и основная камера на 200 Мп.",
-   "source": "GSMArena",
-   "url": "https://www.gsmarena.com/realme_17_ultra_design_and_color_options_revealed-news-75899.php",
-   "shop": "/brand/Realme/",
-   "shopText": "Realme в каталоге"
-  },
-  {
-   "tag": "Apple",
-   "title": "iPhone 18 и iPhone 18e могут выйти до марта 2027 года",
-   "text": "По данным инсайдеров, которые приводит Марк Гурман из Bloomberg, до марта Apple покажет iPhone 18e, iPhone 18, базовый iPad, MacBook Neo и MacBook Air. Оба iPhone получат чип A20 и 9 ГБ оперативной памяти.",
-   "source": "MacRumors",
-   "url": "https://www.macrumors.com/2026/12/13/new-apple-products-by-march-report/",
-   "shop": "/brand/Apple/",
-   "shopText": "Apple в каталоге"
   },
   {
    "tag": "OnePlus",
