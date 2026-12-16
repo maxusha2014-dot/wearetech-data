@@ -1,32 +1,21 @@
 {
- "updated": "16 декабря 2026, 08:54",
+ "updated": "16 декабря 2026, 17:54",
  "items": [
   {
-   "tag": "Redmi",
-   "title": "Redmi Note 18 представят в Китае 22 декабря",
-   "text": "Xiaomi подтвердила три модели: Note 18, Note 18 Pro и Note 18 Pro Max, предзаказ в Китае уже открыт. По данным инсайдеров, базовая версия получит аккумулятор 8888 мА·ч и зарядку 45 Вт.",
+   "tag": "Honor",
+   "title": "Honor откроет предзаказ на Power 3 14 января",
+   "text": "Компания показала смартфон на тизере, предзаказ начнётся 14 января 2027 года. По данным инсайдеров, Power 3 получит аккумулятор около 14 000 мА·ч с зарядкой 90 Вт и экран 7 дюймов. У Power 2 ёмкость 10 080 мА·ч.",
    "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/16/predstavleny-smartfony-redmi-note-18-i-redmi-note-18-pro-max-batareia-8888-mac-kamera-50-mp-i-meniaiushhaia-cvet-zadniaia-panel.html",
-   "shop": "/brand/Redmi/",
-   "shopText": "Redmi в каталоге"
+   "url": "https://www.ixbt.com/news/2026/12/16/vot-eto-nastoiashhii-monstr-avtonomnosti-honor-power-3-s-batareei-14-000-mac-anonsirovan-oficialno.html",
+   "shop": "/brand/Honor/",
+   "shopText": "Honor в каталоге"
   },
   {
-   "tag": "Apple",
-   "title": "iPhone Duo появился в наличии в магазинах Apple",
-   "text": "Складной смартфон можно забрать в день заказа или на следующий: GSMArena проверила Нью-Йорк, Торонто, Лондон, Берлин, Сидней, Мумбаи и Пекин. Выбор зависит от цвета и объёма памяти. Онлайн-заказ в США привозят за 3–5 рабочих дней, в Европе за 2–4.",
-   "source": "GSMArena",
-   "url": "https://www.gsmarena.com/the_iphone_duo_is_now_available_for_immediate_instore_pickup-news-75916.php",
-   "shop": "/brand/Apple/",
-   "shopText": "Apple в каталоге"
-  },
-  {
-   "tag": "Samsung",
-   "title": "Samsung могла отложить платную подписку Galaxy AI",
-   "text": "По данным инсайдеров, из бета-версии One UI 9.5 пропали упоминания тарифа Galaxy AI Premium за $4,99 в месяц и лимит в три бесплатных видео. Samsung подписку не анонсировала, тариф могут вернуть к выходу Galaxy S27.",
-   "source": "Android Authority",
-   "url": "https://www.androidauthority.com/samsung-galaxy-ai-premium-plan-on-hold-leak-3746551/",
-   "shop": "/brand/Samsung/",
-   "shopText": "Samsung в каталоге"
+   "tag": "Яндекс",
+   "title": "Яндекс на месяц открыл ИИ-агента «Алисы AI» бесплатно",
+   "text": "С 16 декабря режим «Действуй!» доступен всем жителям России. Без опции «Алиса Плюс» начислят 450 квантов, их хватит примерно на 20 задач средней сложности. Агент заполняет формы на сайтах и звонит в организации, покупки нужно подтверждать.",
+   "source": "Хабр",
+   "url": "https://habr.com/ru/articles/1120762/"
   },
   {
    "tag": "OnePlus",
@@ -38,22 +27,31 @@
    "shopText": "OnePlus в каталоге"
   },
   {
-   "tag": "vivo",
-   "title": "vivo X500 E поступил в продажу в России за 43 тысячи рублей",
-   "text": "Продажи начались 14 декабря, версия с 8 и 256 ГБ памяти стоит от 43 000 рублей. У смартфона экран 6,59 дюйма на 144 Гц, аккумулятор 7200 мА·ч с зарядкой 90 Вт и телекамера 50 Мп с трёхкратным оптическим зумом.",
+   "tag": "Redmi",
+   "title": "Redmi Note 18 представят в Китае 22 декабря",
+   "text": "Xiaomi подтвердила три модели: Note 18, Note 18 Pro и Note 18 Pro Max, предзаказ в Китае уже открыт. По данным инсайдеров, базовая версия получит аккумулятор 8888 мА·ч и зарядку 45 Вт.",
    "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/15/kamerofon-srednego-urovnia-vivo-x500-e-vysel-v-rossii-dve-50-megapikselnye-kamery-sony-7200-mac-90-vt-ip69-i-snapdragon-7-gen-4-za-43-tys-rublei.html",
-   "shop": "/mobilnye-telefony/",
-   "shopText": "Смартфоны в каталоге"
+   "url": "https://www.ixbt.com/news/2026/12/16/predstavleny-smartfony-redmi-note-18-i-redmi-note-18-pro-max-batareia-8888-mac-kamera-50-mp-i-meniaiushhaia-cvet-zadniaia-panel.html",
+   "shop": "/brand/Redmi/",
+   "shopText": "Redmi в каталоге"
   },
   {
    "tag": "Apple",
-   "title": "Apple выпустила iOS 27.3 с новым приложением «Здоровье»",
-   "text": "В «Здоровье» появились сводка за день и оценка возраста здоровья, iPhone Duo теперь можно разблокировать по лицу через внешнюю камеру. Siri AI научилась раскладывать фото и письма по папкам, русского языка в списке поддерживаемых нет.",
+   "title": "iPhone 18, 18e и Air 2 могут пойти в производство к концу марта",
+   "text": "По данным инсайдеров, на которые ссылается Economic Daily News, пробная сборка начнётся в ближайшее время. iPhone 18 и Air 2 будет собирать Foxconn, iPhone 18e достанется Pegatron. Apple эти модели не анонсировала.",
    "source": "GSMArena",
-   "url": "https://www.gsmarena.com/ios_273_is_out_with_face_unlock_for_the_iphone_duo_and_a_new_health_app-news-75908.php",
+   "url": "https://www.gsmarena.com/apple_rumored_to_start_mass_production_of_iphone_18_18e_and_air_2_by_the_end_of_march-news-75918.php",
    "shop": "/brand/Apple/",
    "shopText": "Apple в каталоге"
+  },
+  {
+   "tag": "Рынок",
+   "title": "В 50 млн смартфонов в 2027 году поставят восстановленную память",
+   "text": "Counterpoint Research оценивает это почти в 5% мирового рынка, в 2026 году таких смартфонов около 20 млн. Речь в основном о бюджетных моделях: на памяти производители экономят 40–60%.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1056243/smartphone-makers-are-turning-to-recycled-ram-to-keep-costs-down",
+   "shop": "/mobilnye-telefony/",
+   "shopText": "Смартфоны в каталоге"
   }
  ]
 }
