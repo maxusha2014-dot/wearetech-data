@@ -1,6 +1,42 @@
 {
- "updated": "15 декабря 2026, 17:54",
+ "updated": "16 декабря 2026, 08:54",
  "items": [
+  {
+   "tag": "Redmi",
+   "title": "Redmi Note 18 представят в Китае 22 декабря",
+   "text": "Xiaomi подтвердила три модели: Note 18, Note 18 Pro и Note 18 Pro Max, предзаказ в Китае уже открыт. По данным инсайдеров, базовая версия получит аккумулятор 8888 мА·ч и зарядку 45 Вт.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/16/predstavleny-smartfony-redmi-note-18-i-redmi-note-18-pro-max-batareia-8888-mac-kamera-50-mp-i-meniaiushhaia-cvet-zadniaia-panel.html",
+   "shop": "/brand/Redmi/",
+   "shopText": "Redmi в каталоге"
+  },
+  {
+   "tag": "Apple",
+   "title": "iPhone Duo появился в наличии в магазинах Apple",
+   "text": "Складной смартфон можно забрать в день заказа или на следующий: GSMArena проверила Нью-Йорк, Торонто, Лондон, Берлин, Сидней, Мумбаи и Пекин. Продажи начались в конце октября, и до декабря iPhone Duo приходилось ждать неделями.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/the_iphone_duo_is_now_available_for_immediate_instore_pickup-news-75916.php",
+   "shop": "/brand/Apple/",
+   "shopText": "Apple в каталоге"
+  },
+  {
+   "tag": "Samsung",
+   "title": "Samsung могла отложить платную подписку Galaxy AI",
+   "text": "По данным инсайдеров, из бета-версии One UI 9.5 пропали упоминания тарифа Galaxy AI Premium за $4,99 в месяц и лимит в три бесплатных видео. Samsung подписку не анонсировала, тариф могут вернуть к выходу Galaxy S27.",
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/samsung-galaxy-ai-premium-plan-on-hold-leak-3746551/",
+   "shop": "/brand/Samsung/",
+   "shopText": "Samsung в каталоге"
+  },
+  {
+   "tag": "OnePlus",
+   "title": "OnePlus представит Turbo 7 и Turbo 7 Pro 17 декабря",
+   "text": "Презентация пройдёт в Китае 17 декабря в 19:00 по местному времени, предзаказ уже открыт. Turbo 7 Pro работает на Snapdragon 8 Gen 5, к нему выпустят чехол с вентилятором, который питается через контакты на задней панели.",
+   "source": "OnePlus",
+   "url": "https://www.oneplus.com/cn/turbo-7-series-launch",
+   "shop": "/brand/OnePlus/",
+   "shopText": "OnePlus в каталоге"
+  },
   {
    "tag": "vivo",
    "title": "vivo X500 E поступил в продажу в России за 43 тысячи рублей",
@@ -12,48 +48,12 @@
   },
   {
    "tag": "Apple",
-   "title": "Apple отложила ИИ-сводки разговоров в Apple Watch",
-   "text": "Функции Siri Recap и Live Rewind для Watch Series 12 и Ultra 4 не вошли в watchOS 27.3 и остались в бета-версиях. Первая составляет сводки разговоров, вторая показывает текстом последние 15 секунд речи. Новую дату выхода Apple не назвала.",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-   "shop": "/umnaya-elektronika/smart-chasy/",
-   "shopText": "Смарт-часы в каталоге"
-  },
-  {
-   "tag": "Apple",
    "title": "Apple выпустила iOS 27.3 с новым приложением «Здоровье»",
    "text": "В «Здоровье» появились сводка за день и оценка возраста здоровья, iPhone Duo теперь можно разблокировать по лицу через внешнюю камеру. Siri AI научилась раскладывать фото и письма по папкам, русского языка в списке поддерживаемых нет.",
    "source": "GSMArena",
    "url": "https://www.gsmarena.com/ios_273_is_out_with_face_unlock_for_the_iphone_duo_and_a_new_health_app-news-75908.php",
    "shop": "/brand/Apple/",
    "shopText": "Apple в каталоге"
-  },
-  {
-   "tag": "Samsung",
-   "title": "Galaxy S26 получил третью бета-версию One UI 9.5",
-   "text": "Прошивка вышла в Южной Корее, затем в Великобритании и Германии. Samsung исправила сбои камеры, Wi-Fi и Bluetooth, а также посторонние шумы динамиков на Galaxy S26, S26+ и S26 Ultra.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/15/samsung-ulucsila-rabotu-galaxy-s26-galaxy-s26-i-galaxy-s26-ultra-one-ui-95-beta-3-vysla-v-evrope.html",
-   "shop": "/brand/Samsung/",
-   "shopText": "Samsung в каталоге"
-  },
-  {
-   "tag": "Motorola",
-   "title": "Motorola покажет широкий складной смартфон 6 января",
-   "text": "Компания назвала дату презентации на выставке CES 2027, но не имя модели. По данным инсайдеров, смартфон выйдет как Razr Flex 27 с внутренним экраном 6,92 дюйма, внешним на 4,97 дюйма и чипом Snapdragon 8 Gen 5.",
-   "source": "GSMArena",
-   "url": "https://www.gsmarena.com/motorola_razr_flex_27_set_for_ces_2027_debut_new_leaked_images_compare_it_with_iphone_duo-news-75912.php",
-   "shop": "/mobilnye-telefony/",
-   "shopText": "Смартфоны в каталоге"
-  },
-  {
-   "tag": "OnePlus",
-   "title": "OnePlus представит Turbo 7 и Turbo 7 Pro 17 декабря",
-   "text": "Презентация пройдёт в Китае 17 декабря в 19:00 по местному времени, предзаказ уже открыт. Turbo 7 Pro работает на Snapdragon 8 Gen 5, к нему выпустят чехол с вентилятором, который питается через контакты на задней панели.",
-   "source": "OnePlus",
-   "url": "https://www.oneplus.com/cn/turbo-7-series-launch",
-   "shop": "/brand/OnePlus/",
-   "shopText": "OnePlus в каталоге"
   }
  ]
 }
