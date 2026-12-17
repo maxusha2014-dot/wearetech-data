@@ -1,6 +1,42 @@
 {
- "updated": "16 декабря 2026, 17:54",
+ "updated": "17 декабря 2026, 08:54",
  "items": [
+  {
+   "tag": "OnePlus",
+   "title": "OnePlus представит Turbo 7 и Turbo 7 Pro 17 декабря",
+   "text": "Презентация пройдёт в Китае 17 декабря в 19:00 по местному времени (14:00 по Москве), предзаказ уже открыт. Turbo 7 Pro работает на Snapdragon 8 Gen 5, к нему выпустят чехол с вентилятором, который питается через контакты на задней панели.",
+   "source": "OnePlus",
+   "url": "https://www.oneplus.com/cn/turbo-7-series-launch",
+   "shop": "/brand/OnePlus/",
+   "shopText": "OnePlus в каталоге"
+  },
+  {
+   "tag": "Apple",
+   "title": "Vision Pro почти пропал из магазинов Apple в США",
+   "text": "По подсчётам Bloomberg, самовывоз доступен в трёх магазинах из 269, и то с февраля. Сотрудники считают, что Apple распродаёт остатки. Гарнитура стоит от 3699 долларов, официально её с продажи не снимали.",
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/16/vision-pro-sales-scale-back-report-apple-stores/",
+   "shop": "/brand/Apple/",
+   "shopText": "Apple в каталоге"
+  },
+  {
+   "tag": "Redmi",
+   "title": "Планшет Redmi Pad 3 выйдет в Китае 18 декабря",
+   "text": "Xiaomi подтвердила экран 11 дюймов с разрешением 2,5K и аккумулятор 10 000 мА·ч. Компания обещает до 13 часов видео на одном заряде. Предзаказ в Китае открыт, цену пока не назвали.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/redmi_pad_3_design_and_key_features_revealed_launch_set_for_december_18-news-75940.php",
+   "shop": "/planshety/",
+   "shopText": "Планшеты в каталоге"
+  },
+  {
+   "tag": "Xiaomi",
+   "title": "Xiaomi готовит к мировому запуску QLED-телевизоры TV F Pro e",
+   "text": "На глобальном сайте появились семь моделей с диагональю от 32 до 85 дюймов. Начиная с 43 дюймов разрешение 4K, у младшей версии HD. Телевизоры работают на Fire TV, цены и дату продаж Xiaomi не назвала.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/17/xiaomi-vyvodit-na-globalnyi-rynok-biudzetnye-qled-televizory-v-lineike-tv-f-pro-e-7-modelei-s-ekranami-diagonaliu-ot-32-do-85-diuimov.html",
+   "shop": "/brand/Xiaomi/",
+   "shopText": "Xiaomi в каталоге"
+  },
   {
    "tag": "Honor",
    "title": "Honor откроет предзаказ на Power 3 14 января",
@@ -16,42 +52,6 @@
    "text": "С 16 декабря режим «Действуй!» доступен всем жителям России. Без опции «Алиса Плюс» начислят 450 квантов, их хватит примерно на 20 задач средней сложности. Агент заполняет формы на сайтах и звонит в организации, покупки нужно подтверждать.",
    "source": "Хабр",
    "url": "https://habr.com/ru/articles/1120762/"
-  },
-  {
-   "tag": "OnePlus",
-   "title": "OnePlus представит Turbo 7 и Turbo 7 Pro 17 декабря",
-   "text": "Презентация пройдёт в Китае 17 декабря в 19:00 по местному времени, предзаказ уже открыт. Turbo 7 Pro работает на Snapdragon 8 Gen 5, к нему выпустят чехол с вентилятором, который питается через контакты на задней панели.",
-   "source": "OnePlus",
-   "url": "https://www.oneplus.com/cn/turbo-7-series-launch",
-   "shop": "/brand/OnePlus/",
-   "shopText": "OnePlus в каталоге"
-  },
-  {
-   "tag": "Redmi",
-   "title": "Redmi Note 18 представят в Китае 22 декабря",
-   "text": "Xiaomi подтвердила три модели: Note 18, Note 18 Pro и Note 18 Pro Max, предзаказ в Китае уже открыт. По данным инсайдеров, базовая версия получит аккумулятор 8888 мА·ч и зарядку 45 Вт.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/16/predstavleny-smartfony-redmi-note-18-i-redmi-note-18-pro-max-batareia-8888-mac-kamera-50-mp-i-meniaiushhaia-cvet-zadniaia-panel.html",
-   "shop": "/brand/Redmi/",
-   "shopText": "Redmi в каталоге"
-  },
-  {
-   "tag": "Apple",
-   "title": "iPhone 18, 18e и Air 2 могут пойти в производство к концу марта",
-   "text": "По данным инсайдеров, на которые ссылается Economic Daily News, пробная сборка начнётся в ближайшее время. iPhone 18 и Air 2 будет собирать Foxconn, iPhone 18e достанется Pegatron. Apple эти модели не анонсировала.",
-   "source": "GSMArena",
-   "url": "https://www.gsmarena.com/apple_rumored_to_start_mass_production_of_iphone_18_18e_and_air_2_by_the_end_of_march-news-75918.php",
-   "shop": "/brand/Apple/",
-   "shopText": "Apple в каталоге"
-  },
-  {
-   "tag": "Рынок",
-   "title": "В 50 млн смартфонов в 2027 году поставят восстановленную память",
-   "text": "Counterpoint Research оценивает это почти в 5% мирового рынка, в 2026 году таких смартфонов около 20 млн. Речь в основном о бюджетных моделях: на памяти производители экономят 40–60%.",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1056243/smartphone-makers-are-turning-to-recycled-ram-to-keep-costs-down",
-   "shop": "/mobilnye-telefony/",
-   "shopText": "Смартфоны в каталоге"
   }
  ]
 }
