@@ -1,39 +1,41 @@
 {
- "updated": "17 декабря 2026, 17:56",
+ "updated": "20 декабря 2026, 17:54",
  "items": [
   {
-   "tag": "OnePlus",
-   "title": "OnePlus показала Turbo 7 Pro с вентилятором в чехле",
-   "text": "В комплект входит чехол с вентилятором, он питается от контактов на корпусе. У смартфона Snapdragon 8 Gen 5, экран до 185 Гц и аккумулятор 9000 мА·ч с зарядкой 100 Вт. В Китае цена начинается от 4299 юаней, о продажах в других странах OnePlus не сообщала.",
-   "source": "GSMArena",
-   "url": "https://www.gsmarena.com/oneplus_turbo_7_pro_announced_with_snapdragon_8_gen_5_and_a_case_with_a_cooling_fan-news-75956.php",
-   "shop": "/brand/OnePlus/",
-   "shopText": "OnePlus в каталоге"
+   "tag": "Samsung",
+   "title": "Galaxy S23 FE снова получил патч вместо One UI 9.0",
+   "text": "Прошивка S711NKSSKEZL3 вышла в Южной Корее и содержит декабрьский патч безопасности, смартфон остаётся на One UI 8.5. Galaxy S23, S23+ и S23 Ultra получили One UI 9.0 на Android 17 ещё в октябре, сроки для S23 FE Samsung не назвала.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/20/one-ui-90-dlia-galaxy-s23-fe-snova-otkladyvaetsia-samsung-vypustila-ocerednoe-obnovlenie-dlia-etoi-modeli-no-eto-vsego-lis-dekabrskii-patc.html",
+   "shop": "/brand/Samsung/",
+   "shopText": "Samsung в каталоге"
   },
   {
-   "tag": "Яндекс",
-   "title": "ИИ-агент Яндекса научился настраивать умный дом и Станции",
-   "text": "В режиме «Действуй!» «Алиса AI» собирает сценарии по описанию в чате и ищет причины сбоев по истории запусков и датчикам. Функция входит в «Алису Плюс». Без подписки её можно попробовать за 450 квантов, которые Яндекс начисляет с 16 декабря.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/17/ii-agent-deistvui-v-alise-ai-vzial-umnyi-dom-iandeksa-pod-kontrol-stanciia-teper-ponimaet-sloznye-poruceniia.html"
+   "tag": "Google",
+   "title": "Характеристики Pixel 11a показал стенд в магазине до анонса",
+   "text": "Интерактивный стенд в австралийской сети JB Hi-Fi показал Tensor G6, 8 ГБ памяти и 6,3-дюймовый экран яркостью до 3300 нит. В продаже смартфона пока нет, Google его не представляла, цена неизвестна.",
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/google-pixel-11a-retail-leak-specs-3748143/",
+   "shop": "/brand/Google/",
+   "shopText": "Google в каталоге"
   },
   {
    "tag": "Redmi",
-   "title": "Redmi Note 18 Pro выдержал пять дней под водой на глубине 2 м",
-   "text": "О результатах испытаний сообщила сама компания. Смартфон также 40 раз роняли на гранит с высоты 3 метров, экран закрыт стеклом Gorilla Glass Victus 2. Серию Redmi Note 18 представят в Китае 22 декабря.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/17/neubivaemyi-i-nepotopliaemyi-redmi-note-18-pro-vyderzivaet-naskolko-dnei-pod-vodoi-i-padenie-s-3-m.html",
-   "shop": "/brand/Redmi/",
-   "shopText": "Redmi в каталоге"
+   "title": "Redmi Pad 3 вышел в Китае с батареей 10 000 мА·ч",
+   "text": "Планшет получил 11-дюймовый экран 2560×1600 с частотой 90 Гц, процессор Helio G100 Ultra и зарядку 18 Вт. Ёмкость батареи выросла с 9000 до 10 000 мА·ч. Цена в Китае от 1799 юаней за версию 6/128 ГБ.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/redmi_pad_3_arrives_with_familiar_looks_and_larger_battery_-news-75974.php",
+   "shop": "/planshety/",
+   "shopText": "Планшеты в каталоге"
   },
   {
    "tag": "Samsung",
-   "title": "Galaxy Z TriFold 2 может получить экран шире и больше 10 дюймов",
-   "text": "По данным инсайдеров, на которых ссылается The Elec, обе створки по-прежнему будут складываться внутрь. Выпуск намечен на вторую половину 2027 года, тираж около 40 000 штук. Samsung модель не анонсировала.",
-   "source": "Android Authority",
-   "url": "https://www.androidauthority.com/samsung-galaxy-z-trifold-2-inward-folding-wider-screen-leak-3747548/",
-   "shop": "/brand/Samsung/",
-   "shopText": "Samsung в каталоге"
+   "title": "Все четыре Galaxy S27 прошли сертификацию в Индонезии",
+   "text": "В базе TKDN появились S27, S27+, S27 Pro и S27 Ultra с номерами от SM-S952B до SM-S958B, сертификаты выданы 15 декабря. Ранее линейка прошла FCC. По данным инсайдеров, анонс намечен на февраль.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/entire_samsung_galaxy_s27_series_receives_one_more_certification-news-75962.php",
+   "shop": "/mobilnye-telefony/",
+   "shopText": "Смартфоны в каталоге"
   },
   {
    "tag": "Рынок",
@@ -45,13 +47,11 @@
    "shopText": "Смартфоны в каталоге"
   },
   {
-   "tag": "Apple",
-   "title": "Vision Pro почти пропал из магазинов Apple в США",
-   "text": "По подсчётам Bloomberg, самовывоз доступен в трёх магазинах из 269, и то с февраля. Сотрудники считают, что Apple распродаёт остатки. Гарнитура стоит от 3699 долларов, официально её с продажи не снимали.",
-   "source": "9to5Mac",
-   "url": "https://9to5mac.com/2026/12/16/vision-pro-sales-scale-back-report-apple-stores/",
-   "shop": "/brand/Apple/",
-   "shopText": "Apple в каталоге"
+   "tag": "Яндекс",
+   "title": "ИИ-агент Яндекса научился настраивать умный дом и Станции",
+   "text": "В режиме «Действуй!» «Алиса AI» собирает сценарии по описанию в чате и ищет причины сбоев по истории запусков и датчикам. Функция входит в «Алису Плюс». Без подписки её можно попробовать за 450 квантов, которые Яндекс начисляет с 16 декабря.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/17/ii-agent-deistvui-v-alise-ai-vzial-umnyi-dom-iandeksa-pod-kontrol-stanciia-teper-ponimaet-sloznye-poruceniia.html"
   }
  ]
 }
