@@ -1,5 +1,5 @@
 {
- "updated": "14 декабря 2026",
+ "updated": "21 декабря 2026",
  "models": [
   {
    "t": "phone",
@@ -138,11 +138,6 @@
   },
   {
    "t": "phone",
-   "n": "Honor 400",
-   "u": "/mobilnye-telefony/smartfony-honor/400/"
-  },
-  {
-   "t": "phone",
    "n": "Honor 400 Pro",
    "u": "/mobilnye-telefony/smartfony-honor/400-pro/"
   },
@@ -175,11 +170,6 @@
    "t": "phone",
    "n": "Honor Magic 8 Pro",
    "u": "/mobilnye-telefony/smartfony-honor/magic-8-pro/"
-  },
-  {
-   "t": "phone",
-   "n": "Huawei Nova Y74",
-   "u": "/mobilnye-telefony/smartfony-huawei/nova-y74/"
   },
   {
    "t": "phone",
@@ -250,6 +240,41 @@
    "t": "phone",
    "n": "Huawei Mate XT",
    "u": "/mobilnye-telefony/smartfony-huawei/mate-xt/"
+  },
+  {
+   "t": "phone",
+   "n": "iQOO Z11x 5G",
+   "u": "/mobilnye-telefony/smartfony-iqoo/iqoo-z11x-5g/"
+  },
+  {
+   "t": "phone",
+   "n": "Lenovo Legion Y70",
+   "u": "/mobilnye-telefony/smartfony-lenovo/lenovo-legion-y70/"
+  },
+  {
+   "t": "phone",
+   "n": "Motorola Moto Edge 70 (X70 Air)",
+   "u": "/mobilnye-telefony/smartfony-motorola/motorola-moto-edge-70-x70-air/"
+  },
+  {
+   "t": "phone",
+   "n": "Nothing Phone 3",
+   "u": "/mobilnye-telefony/smartfony-nothing-phone/nothing-phone-3/"
+  },
+  {
+   "t": "phone",
+   "n": "Nothing Phone 4a",
+   "u": "/mobilnye-telefony/smartfony-nothing-phone/nothing-phone-4a/"
+  },
+  {
+   "t": "phone",
+   "n": "Nothing Phone 4a Pro",
+   "u": "/mobilnye-telefony/smartfony-nothing-phone/nothing-phone-4a-pro/"
+  },
+  {
+   "t": "phone",
+   "n": "Nothing Phone 4b",
+   "u": "/mobilnye-telefony/smartfony-nothing-phone/nothing-phone-4b/"
   },
   {
    "t": "phone",
@@ -375,16 +400,6 @@
    "t": "phone",
    "n": "Realme 16 Pro+ 5G",
    "u": "/mobilnye-telefony/smartfony-realme/16-pro-plus-5g/"
-  },
-  {
-   "t": "phone",
-   "n": "Realme GT 7T",
-   "u": "/mobilnye-telefony/smartfony-realme/gt-7t/"
-  },
-  {
-   "t": "phone",
-   "n": "Realme GT 7",
-   "u": "/mobilnye-telefony/smartfony-realme/gt-7/"
   },
   {
    "t": "phone",
@@ -540,6 +555,26 @@
    "t": "phone",
    "n": "Samsung Galaxy Z Fold8 Ultra",
    "u": "/mobilnye-telefony/smartfony-samsung/galaxy-z-fold8-ultra/"
+  },
+  {
+   "t": "phone",
+   "n": "vivo V70",
+   "u": "/mobilnye-telefony/smartfony-vivo/vivo-v70/"
+  },
+  {
+   "t": "phone",
+   "n": "vivo X500",
+   "u": "/mobilnye-telefony/smartfony-vivo/vivo-x500/"
+  },
+  {
+   "t": "phone",
+   "n": "vivo X500 Pro",
+   "u": "/mobilnye-telefony/smartfony-vivo/vivo-x500-pro/"
+  },
+  {
+   "t": "phone",
+   "n": "vivo X500 Pro Max",
+   "u": "/mobilnye-telefony/smartfony-vivo/vivo-x500-pro-max/"
   },
   {
    "t": "phone",
@@ -1338,6 +1373,24 @@
    "b_who": "тем, кто много снимает на дальний зум и не хочет заряжать телефон каждый вечер"
   },
   {
+   "a": "/mobilnye-telefony/smartfony-vivo/vivo-x500-pro/",
+   "b": "/mobilnye-telefony/smartfony-xiaomi/xiaomi-18-pro/",
+   "title": "vivo X500 Pro vs Xiaomi 18 Pro",
+   "verdict": "Два компактных флагмана с экранами около 6,4 дюйма. vivo X500 Pro держит дольше: аккумулятор 6510 мА·ч против 6000, а его экран ярче, до 4500 нит. Xiaomi 18 Pro снимает на две камеры по 200 Мп, и для селфи на основную камеру у него есть экран на задней крышке.",
+   "a_pros": [
+    "аккумулятор 6510 мА·ч и беспроводная зарядка 40 Вт",
+    "яркость экрана до 4500 нит, частота 144 Гц",
+    "защита IP68 и IP69, вес 192 г"
+   ],
+   "b_pros": [
+    "основная камера и телеобъектив по 200 Мп",
+    "задний экран 2,7 дюйма",
+    "Snapdragon 8 Elite Gen 6 по техпроцессу 2 нм"
+   ],
+   "a_who": "тем, кому важна автономность в небольшом корпусе",
+   "b_who": "тем, кто выбирает телефон ради камеры"
+  },
+  {
    "a": "/mobilnye-telefony/smartfony-google/pixel-11/",
    "b": "/mobilnye-telefony/smartfony-samsung/galaxy-s26/",
    "title": "Pixel 11 vs Galaxy S26",
@@ -1408,6 +1461,23 @@
    ],
    "a_who": "тем, кто ценит лёгкий корпус и надёжный софт",
    "b_who": "тем, кому нужны автономность и детальные фото"
+  },
+  {
+   "a": "/mobilnye-telefony/smartfony-nothing-phone/nothing-phone-4a/",
+   "b": "/mobilnye-telefony/smartfony-samsung/galaxy-a57/",
+   "title": "Nothing Phone 4a vs Galaxy A57",
+   "verdict": "Два смартфона среднего класса. Nothing Phone (4a) снимает с телеобъективом 3,5x и держит чуть дольше: 5080 мА·ч и зарядка 50 Вт. Galaxy A57 легче на 26 г и дольше получает обновления.",
+   "a_pros": [
+    "телеобъектив 50 Мп с оптическим зумом 3,5x",
+    "экран ярче: до 4500 нит против 1900",
+    "аккумулятор 5080 мА·ч и зарядка 50 Вт"
+   ],
+   "b_pros": [
+    "легче: 179 г против 205 г",
+    "долгая поддержка обновлениями Samsung"
+   ],
+   "a_who": "тем, кто часто снимает издалека",
+   "b_who": "тем, кто ценит лёгкий корпус и надёжный софт"
   },
   {
    "a": "/mobilnye-telefony/smartfony-poco/x8-pro/",
@@ -1515,24 +1585,6 @@
    ],
    "a_who": "тем, кому важнее автономность",
    "b_who": "тем, кто выбирает телефон ради камеры"
-  },
-  {
-   "a": "/mobilnye-telefony/smartfony-xiaomi/17t/",
-   "b": "/mobilnye-telefony/smartfony-xiaomi/17t-pro/",
-   "title": "Xiaomi 17T vs 17T Pro",
-   "verdict": "Братья с одинаковыми камерами 50 + 50 + 12 Мп. 17T Pro получил флагманский Dimensity 9500, экран больше и батарею 7000 мА·ч. 17T компактнее и дешевле.",
-   "a_pros": [
-    "компактнее: экран 6,59 дюйма, вес 200 г",
-    "дешевле",
-    "те же камеры"
-   ],
-   "b_pros": [
-    "процессор Dimensity 9500 вместо Dimensity 8500-Ultra",
-    "аккумулятор 7000 мА·ч против 6500",
-    "экран 6,83 дюйма"
-   ],
-   "a_who": "тем, кому нужен удобный телефон с хорошей камерой",
-   "b_who": "тем, кто играет и смотрит видео"
   },
   {
    "a": "/mobilnye-telefony/smartfony-poco/poco-f9-pro/",
