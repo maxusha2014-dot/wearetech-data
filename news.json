@@ -1,14 +1,32 @@
 {
- "updated": "20 декабря 2026, 17:54",
+ "updated": "21 декабря 2026, 08:56",
  "items": [
   {
+   "tag": "Рынок",
+   "title": "Продажи 5G-смартфонов в России выросли за год на 0,4%",
+   "text": "За январь–ноябрь 2026 года в России продали 7 млн смартфонов с поддержкой 5G, подсчитали в ICMR (бывшая «ГФК-Русь»). Годом ранее рост за тот же период составил 5,9%. Коммерческие сети 5G в 16 регионах запустили только в сентябре.",
+   "source": "Ведомости",
+   "url": "https://www.vedomosti.ru/technology/articles/2026/12/21/1422388-prodazhi-smartfonov-s-5g-perestali-rasti",
+   "shop": "/mobilnye-telefony/",
+   "shopText": "Смартфоны в каталоге"
+  },
+  {
+   "tag": "Apple",
+   "title": "В Японии iPhone разрешит отвечать на сообщения с чужих часов",
+   "text": "В 2027 году владельцы iPhone в Японии смогут отвечать на уведомления со смарт-часов других брендов. Apple также откроет для сторонних аксессуаров быстрое сопряжение и передачу сохранённых паролей Wi-Fi. План описан в годовом отчёте японской Комиссии по справедливой торговле.",
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/20/iphone-notification-replies-third-party-smartwatches-japan/",
+   "shop": "/umnaya-elektronika/smart-chasy/",
+   "shopText": "Смарт-часы в каталоге"
+  },
+  {
    "tag": "Samsung",
-   "title": "Galaxy S23 FE снова получил патч вместо One UI 9.0",
-   "text": "Прошивка S711NKSSKEZL3 вышла в Южной Корее и содержит декабрьский патч безопасности, смартфон остаётся на One UI 8.5. Galaxy S23, S23+ и S23 Ultra получили One UI 9.0 на Android 17 ещё в октябре, сроки для S23 FE Samsung не назвала.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/20/one-ui-90-dlia-galaxy-s23-fe-snova-otkladyvaetsia-samsung-vypustila-ocerednoe-obnovlenie-dlia-etoi-modeli-no-eto-vsego-lis-dekabrskii-patc.html",
-   "shop": "/brand/Samsung/",
-   "shopText": "Samsung в каталоге"
+   "title": "Galaxy Buds Active и Galaxy Studio прошли сертификацию Bluetooth",
+   "text": "В базе Bluetooth SIG появились модели SM-R545 и SM-U700. По данным инсайдеров, Galaxy Studio станут полноразмерными наушниками с шумоподавлением и батареей 870 мА·ч, а Buds Active получат заушное крепление и защиту IP68. Samsung эти модели пока не анонсировала.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/samsung_galaxy_studio_galaxy_buds_active_bluetooth_sig_certified-news-75994.php",
+   "shop": "/tv-audio-i-video/naushniki/",
+   "shopText": "Наушники в каталоге"
   },
   {
    "tag": "Google",
@@ -20,22 +38,13 @@
    "shopText": "Google в каталоге"
   },
   {
-   "tag": "Redmi",
-   "title": "Redmi Pad 3 вышел в Китае с батареей 10 000 мА·ч",
-   "text": "Планшет получил 11-дюймовый экран 2560×1600 с частотой 90 Гц, процессор Helio G100 Ultra и зарядку 18 Вт. Ёмкость батареи выросла с 9000 до 10 000 мА·ч. Цена в Китае от 1799 юаней за версию 6/128 ГБ.",
-   "source": "GSMArena",
-   "url": "https://www.gsmarena.com/redmi_pad_3_arrives_with_familiar_looks_and_larger_battery_-news-75974.php",
-   "shop": "/planshety/",
-   "shopText": "Планшеты в каталоге"
-  },
-  {
-   "tag": "Samsung",
-   "title": "Все четыре Galaxy S27 прошли сертификацию в Индонезии",
-   "text": "В базе TKDN появились S27, S27+, S27 Pro и S27 Ultra с номерами от SM-S952B до SM-S958B, сертификаты выданы 15 декабря. Ранее линейка прошла FCC. По данным инсайдеров, анонс намечен на февраль.",
-   "source": "GSMArena",
-   "url": "https://www.gsmarena.com/entire_samsung_galaxy_s27_series_receives_one_more_certification-news-75962.php",
-   "shop": "/mobilnye-telefony/",
-   "shopText": "Смартфоны в каталоге"
+   "tag": "Apple",
+   "title": "iPhone 6s Plus и iPhone XS Max попали в список устаревших",
+   "text": "Apple перевела обе модели из винтажных в устаревшие: официальные сервисы их больше не ремонтируют, запчасти не поставляются. В этот список попадают устройства, которые сняли с продажи более семи лет назад. iPhone 6s и iPhone XS пока остаются винтажными.",
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/17/iphone-6s-plus-xs-max-obsolete/",
+   "shop": "/brand/Apple/",
+   "shopText": "Apple в каталоге"
   },
   {
    "tag": "Рынок",
@@ -45,13 +54,6 @@
    "url": "https://counterpointresearch.com/en/insights/refurbished-memory-to-power-over-50-million-smartphones-in-2027",
    "shop": "/mobilnye-telefony/",
    "shopText": "Смартфоны в каталоге"
-  },
-  {
-   "tag": "Яндекс",
-   "title": "ИИ-агент Яндекса научился настраивать умный дом и Станции",
-   "text": "В режиме «Действуй!» «Алиса AI» собирает сценарии по описанию в чате и ищет причины сбоев по истории запусков и датчикам. Функция входит в «Алису Плюс». Без подписки её можно попробовать за 450 квантов, которые Яндекс начисляет с 16 декабря.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/17/ii-agent-deistvui-v-alise-ai-vzial-umnyi-dom-iandeksa-pod-kontrol-stanciia-teper-ponimaet-sloznye-poruceniia.html"
   }
  ]
 }
