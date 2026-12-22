@@ -1,14 +1,30 @@
 {
- "updated": "21 декабря 2026, 17:55",
+ "updated": "22 декабря 2026, 08:54",
  "items": [
   {
    "tag": "Samsung",
-   "title": "Глава мобильного бизнеса Samsung: сначала нынешние владельцы Galaxy",
-   "text": "Вон-Джун Чхве, месяц назад сменивший ТМ Ро во главе подразделения MX, 21 декабря разослал сотрудникам первое письмо с пятью приоритетами. Первым он назвал нынешних владельцев Galaxy: их 1,2 млрд, и многие держат телефон дольше трёх лет.",
-   "source": "SamMobile",
-   "url": "https://www.sammobile.com/news/samsung-plans-to-put-existing-galaxy-users-first-with-the-galaxy-s27/",
+   "title": "Samsung представила 2-нм процессор Exynos 2700",
+   "text": "Чип с 10-ядерным CPU выпускают по второму поколению 2-нм техпроцесса, по сравнению с Exynos 2600 он быстрее на 19%, а графика и ИИ-блок прибавили по 33%. По данным инсайдеров, Exynos 2700 получат версии Galaxy S27 для Европы и Кореи.",
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/samsung-exynos-2700-announced-3748958/",
    "shop": "/brand/Samsung/",
    "shopText": "Samsung в каталоге"
+  },
+  {
+   "tag": "Apple",
+   "title": "Apple выпустила iOS 27.3.1 с исправлением трёх уязвимостей",
+   "text": "Обновление для iPhone и iPad вышло 21 декабря. Ошибку в резервном копировании, по данным Apple, могли использовать в целевых атаках на версиях iOS до 27.3.",
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/",
+   "shop": "/brand/Apple/",
+   "shopText": "Apple в каталоге"
+  },
+  {
+   "tag": "Valve",
+   "title": "Steam: на игры 2026 года пришлось 10% игрового времени",
+   "text": "Valve опубликовала итоги Steam Replay 2026. Доля новинок года снизилась с 14% в 2025 году до 10%, а игры старше восьми лет набрали 46% всего времени.",
+   "source": "3DNews",
+   "url": "https://3dnews.ru/1152921/geymeri-vsyo-bolshe-lyubyat-starie-igri-na-novinki-prishlos-lish-10-igrovogo-vremeni-v-steam"
   },
   {
    "tag": "Realme",
@@ -20,15 +36,6 @@
    "shopText": "Realme в каталоге"
   },
   {
-   "tag": "Honor",
-   "title": "Omdia: у Honor самая высокая средняя цена среди китайских брендов",
-   "text": "Речь о продажах за пределами Китая в январе–сентябре 2026 года среди десяти крупнейших китайских производителей. Ещё Honor быстрее всех в мировой десятке нарастила поставки смартфонов дороже $400.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/21/honor-uze-prodaet-na-mirovom-rynke-samye-dorogie-smartfony-sredi-vsex-kitaiskix-brendov.html",
-   "shop": "/brand/Honor/",
-   "shopText": "Honor в каталоге"
-  },
-  {
    "tag": "Рынок",
    "title": "Продажи 5G-смартфонов в России выросли за год на 0,4%",
    "text": "За январь–ноябрь 2026 года в России продали 7 млн смартфонов с поддержкой 5G, подсчитали в ICMR (бывшая «ГФК-Русь»). Годом ранее рост за тот же период составил 5,9%. Коммерческие сети 5G в 16 регионах запустили только в сентябре.",
@@ -36,15 +43,6 @@
    "url": "https://www.vedomosti.ru/technology/articles/2026/12/21/1422388-prodazhi-smartfonov-s-5g-perestali-rasti",
    "shop": "/mobilnye-telefony/",
    "shopText": "Смартфоны в каталоге"
-  },
-  {
-   "tag": "Apple",
-   "title": "В Японии iPhone разрешит отвечать на сообщения с чужих часов",
-   "text": "В 2027 году владельцы iPhone в Японии смогут отвечать на уведомления со смарт-часов других брендов. Apple также откроет для сторонних аксессуаров быстрое сопряжение и передачу сохранённых паролей Wi-Fi. План описан в годовом отчёте японской Комиссии по справедливой торговле.",
-   "source": "9to5Mac",
-   "url": "https://9to5mac.com/2026/12/20/iphone-notification-replies-third-party-smartwatches-japan/",
-   "shop": "/umnaya-elektronika/smart-chasy/",
-   "shopText": "Смарт-часы в каталоге"
   },
   {
    "tag": "Google",
