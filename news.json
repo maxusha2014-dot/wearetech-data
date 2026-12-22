@@ -1,12 +1,30 @@
 {
- "updated": "22 декабря 2026, 08:54",
+ "updated": "22 декабря 2026, 17:55",
  "items": [
   {
+   "tag": "Redmi",
+   "title": "Xiaomi представила в Китае линейку Redmi Note 18",
+   "text": "Базовая Redmi Note 18 получила 7-дюймовый экран 120 Гц и батарею 8888 мА·ч, версия 6/128 ГБ стоит в Китае 1499 юаней. У старшей Note 18 Pro Max аккумулятор на 10 080 мА·ч.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/22/eshhe-odin-plansetofon-ot-xiaomi-redmi-note-18-polucil-7-diuimovyi-ekran-i-batareiu-8888-mac-a-stoit-vsego-190.html",
+   "shop": "/brand/Redmi/",
+   "shopText": "Redmi в каталоге"
+  },
+  {
+   "tag": "Honor",
+   "title": "Honor показала глобальную версию Magic 9 Pro Max",
+   "text": "За пределами Китая смартфон получил батарею на 8000 мА·ч вместо 8800 мА·ч и две версии памяти: 12/256 и 12/512 ГБ. В ОАЭ продажи начнутся 28 декабря по цене от 4499 дирхамов.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/22/globalnym-pokupateliam-urezali-batareiu-ubrali-16-gb-ozu-i-1-tb-predstavlen-honor-magic-9-pro-max-dlia-mirovogo-rynka.html",
+   "shop": "/brand/Honor/",
+   "shopText": "Honor в каталоге"
+  },
+  {
    "tag": "Samsung",
-   "title": "Samsung представила 2-нм процессор Exynos 2700",
-   "text": "Чип с 10-ядерным CPU выпускают по второму поколению 2-нм техпроцесса, по сравнению с Exynos 2600 он быстрее на 19%, а графика и ИИ-блок прибавили по 33%. По данным инсайдеров, Exynos 2700 получат версии Galaxy S27 для Европы и Кореи.",
+   "title": "В коде ChatGPT нашли голосовую команду для смартфонов Galaxy",
+   "text": "В приложении ChatGPT версии 1.2026.349 есть строки для фразы активации «Hey ChatGPT» на смартфонах Samsung и для связки с приложениями «Календарь» и «Заметки». Функция пока не работает, OpenAI и Samsung её официально не объявляли.",
    "source": "Android Authority",
-   "url": "https://www.androidauthority.com/samsung-exynos-2700-announced-3748958/",
+   "url": "https://www.androidauthority.com/open-ai-hey-chatgpt-wake-word-samsung-phones-3748523/",
    "shop": "/brand/Samsung/",
    "shopText": "Samsung в каталоге"
   },
@@ -20,22 +38,6 @@
    "shopText": "Apple в каталоге"
   },
   {
-   "tag": "Valve",
-   "title": "Steam: на игры 2026 года пришлось 10% игрового времени",
-   "text": "Valve опубликовала итоги Steam Replay 2026. Доля новинок года снизилась с 14% в 2025 году до 10%, а игры старше восьми лет набрали 46% всего времени.",
-   "source": "3DNews",
-   "url": "https://3dnews.ru/1152921/geymeri-vsyo-bolshe-lyubyat-starie-igri-na-novinki-prishlos-lish-10-igrovogo-vremeni-v-steam"
-  },
-  {
-   "tag": "Realme",
-   "title": "Realme C01 с батареей 6500 мА·ч поступил в продажу в России",
-   "text": "На старте версия 4/64 ГБ стоит 16 тыс. рублей, 4/128 ГБ стоит 18 тыс., рекомендованные цены на 2 тыс. выше. У смартфона 6,8-дюймовый экран 120 Гц, процессор Unisoc T7250, защита IP64 и NFC.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/21/dva-dnia-bez-rozetki-nedorogo-realme-privezla-v-rossiiu-smartfon-c01.html",
-   "shop": "/brand/Realme/",
-   "shopText": "Realme в каталоге"
-  },
-  {
    "tag": "Рынок",
    "title": "Продажи 5G-смартфонов в России выросли за год на 0,4%",
    "text": "За январь–ноябрь 2026 года в России продали 7 млн смартфонов с поддержкой 5G, подсчитали в ICMR (бывшая «ГФК-Русь»). Годом ранее рост за тот же период составил 5,9%. Коммерческие сети 5G в 16 регионах запустили только в сентябре.",
@@ -45,13 +47,13 @@
    "shopText": "Смартфоны в каталоге"
   },
   {
-   "tag": "Google",
-   "title": "Характеристики Pixel 11a показал стенд в магазине до анонса",
-   "text": "Интерактивный стенд в австралийской сети JB Hi-Fi показал Tensor G6, 8 ГБ памяти и 6,3-дюймовый экран яркостью до 3300 нит. В продаже смартфона пока нет, Google его не представляла, цена неизвестна.",
-   "source": "Android Authority",
-   "url": "https://www.androidauthority.com/google-pixel-11a-retail-leak-specs-3748143/",
-   "shop": "/brand/Google/",
-   "shopText": "Google в каталоге"
+   "tag": "Realme",
+   "title": "Realme C01 с батареей 6500 мА·ч поступил в продажу в России",
+   "text": "На старте версия 4/64 ГБ стоит 16 тыс. рублей, 4/128 ГБ стоит 18 тыс., рекомендованные цены на 2 тыс. выше. У смартфона 6,8-дюймовый экран 120 Гц, процессор Unisoc T7250, защита IP64 и NFC.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/21/dva-dnia-bez-rozetki-nedorogo-realme-privezla-v-rossiiu-smartfon-c01.html",
+   "shop": "/brand/Realme/",
+   "shopText": "Realme в каталоге"
   }
  ]
 }
