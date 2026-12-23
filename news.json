@@ -1,32 +1,30 @@
 {
- "updated": "23 декабря 2026, 08:55",
+ "updated": "23 декабря 2026, 17:54",
  "items": [
   {
-   "tag": "Samsung",
-   "title": "Samsung представила процессор Exynos 2700 для Galaxy S27",
-   "text": "Чип выпускают по второму поколению 2-нм техпроцесса, он уже в массовом производстве. По данным Samsung, процессор на 19% быстрее Exynos 2600, а графика Xclipse 970 прибавила до 33%.",
+   "tag": "Яндекс",
+   "title": "Яндекс разрешил давать «Станциям» собственные имена",
+   "text": "Имя задаётся в приложении «Дом с Алисой» и работает на «Станции Миди», «Станции 2», «Станции 3» и «Станции Bork». В том же обновлении колонки и «ТВ Станции» научились сами переходить в автономный режим, если пропала связь с серверами Яндекса.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/23/etu-funkciiu-zdali-ot-iandeksa-po9-let-stanciiam-razresili-davat-svoi-imena-vyslo-bolsoe-obnovlenie.html"
+  },
+  {
+   "tag": "Huawei",
+   "title": "Huawei nova 17 выйдет 5 января, по данным инсайдеров",
+   "text": "Дату 5 января 2027 года назвал инсайдер в Weibo, сама Huawei её пока не объявляла. По данным инсайдеров, в серию войдут nova 17, nova 17 SE с батареей на 10 000 мА·ч и широкоформатная nova 17 View.",
    "source": "GSMArena",
-   "url": "https://www.gsmarena.com/samsung_exynos_2700_features_specs-news-76019.php",
-   "shop": "/brand/Samsung/",
-   "shopText": "Samsung в каталоге"
+   "url": "https://www.gsmarena.com/huawei_nova_17_series_launch_date_tipped-news-76032.php",
+   "shop": "/brand/Huawei/",
+   "shopText": "Huawei в каталоге"
   },
   {
-   "tag": "Google",
-   "title": "Android научится подключать наушники к экранам в самолётах",
-   "text": "В списке изменений Google Play services 26.50 появилась функция Transitive Pairing: телефон передаёт экрану в кресле данные сопряжения наушников с Fast Pair. Работать она будет только с бортовыми экранами, которые поддерживают эту технологию.",
-   "source": "Android Authority",
-   "url": "https://www.androidauthority.com/google-transitive-pairing-android-3748957/",
-   "shop": "/brand/Google/",
-   "shopText": "Google в каталоге"
-  },
-  {
-   "tag": "Apple",
-   "title": "Apple выпустила инструкцию по уходу за iPhone Duo",
-   "text": "В документе от 22 декабря Apple запрещает клеить плёнку на внутренний экран iPhone Duo и снимать с него матовый слой. Класть iPhone Duo на песок компания не советует, потому что частицы мешают работе шарнира.",
-   "source": "9to5Mac",
-   "url": "https://9to5mac.com/2026/12/22/apple-explains-how-to-take-care-of-your-iphone-duo/",
-   "shop": "/brand/Apple/",
-   "shopText": "Apple в каталоге"
+   "tag": "Samsung",
+   "title": "Galaxy Watch6, Watch7 и Watch Ultra получают One UI 9 Watch",
+   "text": "Стабильная прошивка на Wear OS 7 начала выходить 22 декабря, первыми её получили владельцы часов в Южной Корее и Индии. Для Galaxy Watch7 и Watch Ultra обновление весит около 1,9 ГБ.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/samsung_galaxy_watch6_watch7_watch_ultra_one_ui_9_watch_stable_update-news-76017.php",
+   "shop": "/umnaya-elektronika/smart-chasy/",
+   "shopText": "Смарт-часы в каталоге"
   },
   {
    "tag": "Redmi",
@@ -38,6 +36,15 @@
    "shopText": "Redmi в каталоге"
   },
   {
+   "tag": "Samsung",
+   "title": "Samsung представила процессор Exynos 2700 для Galaxy S27",
+   "text": "Чип выпускают по второму поколению 2-нм техпроцесса, он уже в массовом производстве. По данным Samsung, процессор на 19% быстрее Exynos 2600, а графика Xclipse 970 прибавила до 33%.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/samsung_exynos_2700_features_specs-news-76019.php",
+   "shop": "/brand/Samsung/",
+   "shopText": "Samsung в каталоге"
+  },
+  {
    "tag": "Рынок",
    "title": "Продажи 5G-смартфонов в России выросли за год на 0,4%",
    "text": "За январь–ноябрь 2026 года в России продали 7 млн смартфонов с поддержкой 5G, подсчитали в ICMR (бывшая «ГФК-Русь»). Годом ранее рост за тот же период составил 5,9%. Коммерческие сети 5G в 16 регионах запустили только в сентябре.",
@@ -45,15 +52,6 @@
    "url": "https://www.vedomosti.ru/technology/articles/2026/12/21/1422388-prodazhi-smartfonov-s-5g-perestali-rasti",
    "shop": "/mobilnye-telefony/",
    "shopText": "Смартфоны в каталоге"
-  },
-  {
-   "tag": "Realme",
-   "title": "Realme C01 с батареей 6500 мА·ч поступил в продажу в России",
-   "text": "На старте версия 4/64 ГБ стоит 16 тыс. рублей, 4/128 ГБ стоит 18 тыс., рекомендованные цены на 2 тыс. выше. У смартфона 6,8-дюймовый экран 120 Гц, процессор Unisoc T7250, защита IP64 и NFC.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/21/dva-dnia-bez-rozetki-nedorogo-realme-privezla-v-rossiiu-smartfon-c01.html",
-   "shop": "/brand/Realme/",
-   "shopText": "Realme в каталоге"
   }
  ]
 }
