@@ -1,6 +1,33 @@
 {
- "updated": "22 декабря 2026, 17:55",
+ "updated": "23 декабря 2026, 08:55",
  "items": [
+  {
+   "tag": "Samsung",
+   "title": "Samsung представила процессор Exynos 2700 для Galaxy S27",
+   "text": "Чип выпускают по второму поколению 2-нм техпроцесса, он уже в массовом производстве. По данным Samsung, процессор на 19% быстрее Exynos 2600, а графика Xclipse 970 прибавила до 33%.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/samsung_exynos_2700_features_specs-news-76019.php",
+   "shop": "/brand/Samsung/",
+   "shopText": "Samsung в каталоге"
+  },
+  {
+   "tag": "Google",
+   "title": "Android научится подключать наушники к экранам в самолётах",
+   "text": "В списке изменений Google Play services 26.50 появилась функция Transitive Pairing: телефон передаёт экрану в кресле данные сопряжения наушников с Fast Pair. Работать она будет только с бортовыми экранами, которые поддерживают эту технологию.",
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/google-transitive-pairing-android-3748957/",
+   "shop": "/brand/Google/",
+   "shopText": "Google в каталоге"
+  },
+  {
+   "tag": "Apple",
+   "title": "Apple выпустила инструкцию по уходу за iPhone Duo",
+   "text": "В документе от 22 декабря Apple запрещает клеить плёнку на внутренний экран iPhone Duo и снимать с него матовый слой. Класть iPhone Duo на песок компания не советует, потому что частицы мешают работе шарнира.",
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/22/apple-explains-how-to-take-care-of-your-iphone-duo/",
+   "shop": "/brand/Apple/",
+   "shopText": "Apple в каталоге"
+  },
   {
    "tag": "Redmi",
    "title": "Xiaomi представила в Китае линейку Redmi Note 18",
@@ -9,33 +36,6 @@
    "url": "https://www.ixbt.com/news/2026/12/22/eshhe-odin-plansetofon-ot-xiaomi-redmi-note-18-polucil-7-diuimovyi-ekran-i-batareiu-8888-mac-a-stoit-vsego-190.html",
    "shop": "/brand/Redmi/",
    "shopText": "Redmi в каталоге"
-  },
-  {
-   "tag": "Honor",
-   "title": "Honor показала глобальную версию Magic 9 Pro Max",
-   "text": "За пределами Китая смартфон получил батарею на 8000 мА·ч вместо 8800 мА·ч и две версии памяти: 12/256 и 12/512 ГБ. В ОАЭ продажи начнутся 28 декабря по цене от 4499 дирхамов.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/22/globalnym-pokupateliam-urezali-batareiu-ubrali-16-gb-ozu-i-1-tb-predstavlen-honor-magic-9-pro-max-dlia-mirovogo-rynka.html",
-   "shop": "/brand/Honor/",
-   "shopText": "Honor в каталоге"
-  },
-  {
-   "tag": "Samsung",
-   "title": "В коде ChatGPT нашли голосовую команду для смартфонов Galaxy",
-   "text": "В приложении ChatGPT версии 1.2026.349 есть строки для фразы активации «Hey ChatGPT» на смартфонах Samsung и для связки с приложениями «Календарь» и «Заметки». Функция пока не работает, OpenAI и Samsung её официально не объявляли.",
-   "source": "Android Authority",
-   "url": "https://www.androidauthority.com/open-ai-hey-chatgpt-wake-word-samsung-phones-3748523/",
-   "shop": "/brand/Samsung/",
-   "shopText": "Samsung в каталоге"
-  },
-  {
-   "tag": "Apple",
-   "title": "Apple выпустила iOS 27.3.1 с исправлением трёх уязвимостей",
-   "text": "Обновление для iPhone и iPad вышло 21 декабря. Ошибку в резервном копировании, по данным Apple, могли использовать в целевых атаках на версиях iOS до 27.3.",
-   "source": "MacRumors",
-   "url": "https://www.macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/",
-   "shop": "/brand/Apple/",
-   "shopText": "Apple в каталоге"
   },
   {
    "tag": "Рынок",
