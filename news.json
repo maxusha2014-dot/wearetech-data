@@ -1,6 +1,42 @@
 {
- "updated": "24 декабря 2026, 08:55",
+ "updated": "24 декабря 2026, 17:55",
  "items": [
+  {
+   "tag": "Samsung",
+   "title": "Galaxy S23 FE получил бета-версию One UI 9",
+   "text": "Сборка ZZL4 весит около 3,4 ГБ и включает декабрьский патч безопасности. Записаться на тест можно через Samsung Members, пока только в Индии и Южной Корее. One UI 9 станет для S23 FE последним крупным обновлением системы.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/samsung_galaxy_s23_fe_android_17_one_ui_9_beta-news-76047.php",
+   "shop": "/brand/Samsung/",
+   "shopText": "Samsung в каталоге"
+  },
+  {
+   "tag": "Huawei",
+   "title": "Mate 90 Pro Max с вентилятором в камере, по данным инсайдеров",
+   "text": "По данным инсайдеров, Mate 90 Pro Max Wind Edition уже принимают на предзаказ в офлайн-магазинах Китая. Вентилятор охлаждения встроят в блок основной камеры, остальная начинка повторит обычный Mate 90 Pro Max с Kirin 9050 и батареей 6800 мА·ч.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/huawei_mate_90_pro_max_with_active_cooling_fan_said_to_launch_soon-news-76044.php",
+   "shop": "/brand/Huawei/",
+   "shopText": "Huawei в каталоге"
+  },
+  {
+   "tag": "Honor",
+   "title": "В Китае начались продажи Honor Magic 9 Pro Max Lucky Red",
+   "text": "Новогодняя версия в красном цвете выпускается только с 16 ГБ памяти и накопителем на 1 ТБ, цена 8499 юаней. Начинка совпадает с обычной моделью: экран 6,8 дюйма, камеры на 200 Мп, батарея 8800 мА·ч с зарядкой 100 Вт.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/24/monstr-na-8800-mac-s-kameroi-arri-zashhitoi-ip69k-i-podderzkoi-texniki-apple-startovali-prodazi-honor-magic-9-pro-max-lucky-red-v-kitae.html",
+   "shop": "/brand/Honor/",
+   "shopText": "Honor в каталоге"
+  },
+  {
+   "tag": "Рынок",
+   "title": "Полноценный запуск 5G в России сдвигается на 2027 год",
+   "text": "Минцифры подготовит правила применения оборудования 5G к марту 2027 года, решение по отечественной криптографии ждут к сентябрю. Роскомнадзор пока не получил от операторов ни одной заявки на регистрацию станций в диапазоне 4,63–4,99 ГГц.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/24/ne-xvataet-ni-bazovyx-stancii-ni-pravil-polnocennyi-zapusk-setei-5g-v-rossii-zatiagivaetsia-do-2027-goda.html",
+   "shop": "/mobilnye-telefony/",
+   "shopText": "Смартфоны в каталоге"
+  },
   {
    "tag": "Huawei",
    "title": "Huawei покажет смартфоны серии nova 17 5 января",
@@ -18,40 +54,6 @@
    "url": "https://www.gsmarena.com/galaxy_s27_series_may_support_ocean_mode_video_recording_in_expert_raw-news-76037.php",
    "shop": "/brand/Samsung/",
    "shopText": "Samsung в каталоге"
-  },
-  {
-   "tag": "Apple",
-   "title": "Часы других брендов в Японии смогут отвечать на сообщения с iPhone",
-   "text": "Apple откроет производителям часов ответы на уведомления, сопряжение при поднесении к iPhone и передачу паролей Wi-Fi в 2027 году. Это следует из отчёта Комиссии по справедливой торговле Японии от 18 декабря.",
-   "source": "9to5Mac",
-   "url": "https://9to5mac.com/2026/12/20/iphone-notification-replies-third-party-smartwatches-japan/",
-   "shop": "/umnaya-elektronika/smart-chasy/",
-   "shopText": "Смарт-часы в каталоге"
-  },
-  {
-   "tag": "Рынок",
-   "title": "Трафик в 3G-сетях российских операторов упал за год",
-   "text": "У МТС доля 3G в мобильном трафике за 2026 год снизилась с 18% до 10%, у «Билайна» объём 3G-трафика сократился на 71,9%, у «МегаФона» на 29%. Освободившиеся частоты операторы переводят под LTE и 5G.",
-   "source": "Forbes",
-   "url": "https://www.forbes.ru/tekhnologii/574879-trafik-v-setah-3g-sokrasaetsa-rekordnymi-tempami",
-   "shop": "/mobilnye-telefony/",
-   "shopText": "Смартфоны в каталоге"
-  },
-  {
-   "tag": "Яндекс",
-   "title": "Яндекс разрешил давать «Станциям» собственные имена",
-   "text": "Имя задаётся в приложении «Дом с Алисой» и работает на «Станции Миди», «Станции 2», «Станции 3» и «Станции Bork». В том же обновлении колонки и «ТВ Станции» научились сами переходить в автономный режим, если пропала связь с серверами Яндекса.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/23/etu-funkciiu-zdali-ot-iandeksa-po9-let-stanciiam-razresili-davat-svoi-imena-vyslo-bolsoe-obnovlenie.html"
-  },
-  {
-   "tag": "Redmi",
-   "title": "Xiaomi представила в Китае линейку Redmi Note 18",
-   "text": "Базовая Redmi Note 18 получила 7-дюймовый экран 120 Гц и батарею 8888 мА·ч, версия 6/128 ГБ стоит в Китае 1499 юаней. У старшей Note 18 Pro Max аккумулятор на 10 080 мА·ч.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/22/eshhe-odin-plansetofon-ot-xiaomi-redmi-note-18-polucil-7-diuimovyi-ekran-i-batareiu-8888-mac-a-stoit-vsego-190.html",
-   "shop": "/brand/Redmi/",
-   "shopText": "Redmi в каталоге"
   }
  ]
 }
