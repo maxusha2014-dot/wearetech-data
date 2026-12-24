@@ -1,30 +1,48 @@
 {
- "updated": "23 декабря 2026, 17:54",
+ "updated": "24 декабря 2026, 08:55",
  "items": [
+  {
+   "tag": "Huawei",
+   "title": "Huawei покажет смартфоны серии nova 17 5 января",
+   "text": "Компания официально назначила презентацию на 5 января 2027 года, начало в 14:30 по пекинскому времени (9:30 по Москве). В Китае уже принимают предзаказы на nova 17 View с широким экраном.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/24/huawei-pokazala-smartfon-kotoryi-ne-zaxocetsia-vypuskat-iz-ruk-eto-nova-17-view.html",
+   "shop": "/brand/Huawei/",
+   "shopText": "Huawei в каталоге"
+  },
+  {
+   "tag": "Samsung",
+   "title": "Galaxy S27 будет снимать видео под водой, по данным инсайдеров",
+   "text": "В коде Expert RAW версии 6.0.04.6 нашли видеорежим Ocean Mode: 4K до 60 кадров/с на основную камеру и 30 кадров/с на сверхширокоугольную. На Galaxy S26 эта сборка приложения не запускается.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/galaxy_s27_series_may_support_ocean_mode_video_recording_in_expert_raw-news-76037.php",
+   "shop": "/brand/Samsung/",
+   "shopText": "Samsung в каталоге"
+  },
+  {
+   "tag": "Apple",
+   "title": "Часы других брендов в Японии смогут отвечать на сообщения с iPhone",
+   "text": "Apple откроет производителям часов ответы на уведомления, сопряжение при поднесении к iPhone и передачу паролей Wi-Fi в 2027 году. Это следует из отчёта Комиссии по справедливой торговле Японии от 18 декабря.",
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/20/iphone-notification-replies-third-party-smartwatches-japan/",
+   "shop": "/umnaya-elektronika/smart-chasy/",
+   "shopText": "Смарт-часы в каталоге"
+  },
+  {
+   "tag": "Рынок",
+   "title": "Трафик в 3G-сетях российских операторов упал за год",
+   "text": "У МТС доля 3G в мобильном трафике за 2026 год снизилась с 18% до 10%, у «Билайна» объём 3G-трафика сократился на 71,9%, у «МегаФона» на 29%. Освободившиеся частоты операторы переводят под LTE и 5G.",
+   "source": "Forbes",
+   "url": "https://www.forbes.ru/tekhnologii/574879-trafik-v-setah-3g-sokrasaetsa-rekordnymi-tempami",
+   "shop": "/mobilnye-telefony/",
+   "shopText": "Смартфоны в каталоге"
+  },
   {
    "tag": "Яндекс",
    "title": "Яндекс разрешил давать «Станциям» собственные имена",
    "text": "Имя задаётся в приложении «Дом с Алисой» и работает на «Станции Миди», «Станции 2», «Станции 3» и «Станции Bork». В том же обновлении колонки и «ТВ Станции» научились сами переходить в автономный режим, если пропала связь с серверами Яндекса.",
    "source": "iXBT",
    "url": "https://www.ixbt.com/news/2026/12/23/etu-funkciiu-zdali-ot-iandeksa-po9-let-stanciiam-razresili-davat-svoi-imena-vyslo-bolsoe-obnovlenie.html"
-  },
-  {
-   "tag": "Huawei",
-   "title": "Huawei nova 17 выйдет 5 января, по данным инсайдеров",
-   "text": "Дату 5 января 2027 года назвал инсайдер в Weibo, сама Huawei её пока не объявляла. По данным инсайдеров, в серию войдут nova 17, nova 17 SE с батареей на 10 000 мА·ч и широкоформатная nova 17 View.",
-   "source": "GSMArena",
-   "url": "https://www.gsmarena.com/huawei_nova_17_series_launch_date_tipped-news-76032.php",
-   "shop": "/brand/Huawei/",
-   "shopText": "Huawei в каталоге"
-  },
-  {
-   "tag": "Samsung",
-   "title": "Galaxy Watch6, Watch7 и Watch Ultra получают One UI 9 Watch",
-   "text": "Стабильная прошивка на Wear OS 7 начала выходить 22 декабря, первыми её получили владельцы часов в Южной Корее и Индии. Для Galaxy Watch7 и Watch Ultra обновление весит около 1,9 ГБ.",
-   "source": "GSMArena",
-   "url": "https://www.gsmarena.com/samsung_galaxy_watch6_watch7_watch_ultra_one_ui_9_watch_stable_update-news-76017.php",
-   "shop": "/umnaya-elektronika/smart-chasy/",
-   "shopText": "Смарт-часы в каталоге"
   },
   {
    "tag": "Redmi",
@@ -34,24 +52,6 @@
    "url": "https://www.ixbt.com/news/2026/12/22/eshhe-odin-plansetofon-ot-xiaomi-redmi-note-18-polucil-7-diuimovyi-ekran-i-batareiu-8888-mac-a-stoit-vsego-190.html",
    "shop": "/brand/Redmi/",
    "shopText": "Redmi в каталоге"
-  },
-  {
-   "tag": "Samsung",
-   "title": "Samsung представила процессор Exynos 2700 для Galaxy S27",
-   "text": "Чип выпускают по второму поколению 2-нм техпроцесса, он уже в массовом производстве. По данным Samsung, процессор на 19% быстрее Exynos 2600, а графика Xclipse 970 прибавила до 33%.",
-   "source": "GSMArena",
-   "url": "https://www.gsmarena.com/samsung_exynos_2700_features_specs-news-76019.php",
-   "shop": "/brand/Samsung/",
-   "shopText": "Samsung в каталоге"
-  },
-  {
-   "tag": "Рынок",
-   "title": "Продажи 5G-смартфонов в России выросли за год на 0,4%",
-   "text": "За январь–ноябрь 2026 года в России продали 7 млн смартфонов с поддержкой 5G, подсчитали в ICMR (бывшая «ГФК-Русь»). Годом ранее рост за тот же период составил 5,9%. Коммерческие сети 5G в 16 регионах запустили только в сентябре.",
-   "source": "Ведомости",
-   "url": "https://www.vedomosti.ru/technology/articles/2026/12/21/1422388-prodazhi-smartfonov-s-5g-perestali-rasti",
-   "shop": "/mobilnye-telefony/",
-   "shopText": "Смартфоны в каталоге"
   }
  ]
 }
