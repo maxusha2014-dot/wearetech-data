@@ -1,6 +1,24 @@
 {
- "updated": "25 декабря 2026, 08:55",
+ "updated": "25 декабря 2026, 17:54",
  "items": [
+  {
+   "tag": "Samsung",
+   "title": "Смартфоны Samsung получили доступ к сетям 5G в России",
+   "text": "Samsung сняла заводское ограничение на работу своих смартфонов в российских сетях 5G, сообщил 25 декабря глава Минцифры Максут Шадаев. Операторы «большой четвёрки» запустили 5G 11 сентября на частотах LTE в отдельных зонах.",
+   "source": "Коммерсантъ",
+   "url": "https://www.kommersant.ru/doc/9208848",
+   "shop": "/brand/Samsung/",
+   "shopText": "Samsung в каталоге"
+  },
+  {
+   "tag": "Google",
+   "title": "Google поднимет цены на Pixel 11 в Индии с 1 января",
+   "text": "По данным Moneycontrol, с 1 января 2027 года семь версий Pixel 11, 11 Pro, 11 Pro XL и 11 Pro Fold подорожают в Индии на 10–15 тысяч рупий. Pixel 11 на 256 ГБ будет стоить 99 999 рупий вместо 89 999.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/technology/tech-news/google-pixel-11-price-hike-india-january-2027-126122400258_1.html",
+   "shop": "/brand/Google/",
+   "shopText": "Google в каталоге"
+  },
   {
    "tag": "Samsung",
    "title": "Раскрыты характеристики всей линейки Galaxy S27, по данным инсайдеров",
@@ -29,31 +47,11 @@
    "shopText": "Honor в каталоге"
   },
   {
-   "tag": "OnePlus",
-   "title": "OnePlus N7 Lite получит батарею 8000 мА·ч, по данным инсайдеров",
-   "text": "По данным инсайдеров, бюджетный N7 Lite построят на Dimensity 6360 с поддержкой 5G, экран получит разрешение Full HD+ и частоту 120 Гц. Батарея вырастет до 8000 мА·ч, зарядка до 45 Вт против 7000 мА·ч у N6 Lite.",
-   "source": "Notebookcheck",
-   "url": "https://www.notebookcheck.net/New-affordable-OnePlus-phone-with-8-000mAh-battery-leaked.1488062.0.html",
-   "shop": "/brand/OnePlus/",
-   "shopText": "OnePlus в каталоге"
-  },
-  {
-   "tag": "Huawei",
-   "title": "Huawei покажет смартфоны серии nova 17 5 января",
-   "text": "Компания официально назначила презентацию на 5 января 2027 года, начало в 14:30 по пекинскому времени (9:30 по Москве). В Китае уже принимают предзаказы на nova 17 View с широким экраном.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/24/huawei-pokazala-smartfon-kotoryi-ne-zaxocetsia-vypuskat-iz-ruk-eto-nova-17-view.html",
-   "shop": "/brand/Huawei/",
-   "shopText": "Huawei в каталоге"
-  },
-  {
-   "tag": "Рынок",
-   "title": "Полноценный запуск 5G в России сдвигается на 2027 год",
-   "text": "Минцифры подготовит правила применения оборудования 5G к марту 2027 года, решение по отечественной криптографии ждут к сентябрю. Роскомнадзор пока не получил от операторов ни одной заявки на регистрацию станций в диапазоне 4,63–4,99 ГГц.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/24/ne-xvataet-ni-bazovyx-stancii-ni-pravil-polnocennyi-zapusk-setei-5g-v-rossii-zatiagivaetsia-do-2027-goda.html",
-   "shop": "/mobilnye-telefony/",
-   "shopText": "Смартфоны в каталоге"
+   "tag": "Nothing",
+   "title": "Nothing покажет бюджетный Phone (4c) 28 декабря",
+   "text": "Компания опубликовала тизер: смартфон в белом корпусе с текстурной задней панелью и двойной камерой в диагональном блоке. Премьера пройдёт в Индии, цену там ждут ниже 25 000 рупий.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/technology/tech-news/nothing-phone-4c-teased-ahead-of-december-28-india-launch-what-to-expect-126122500193_1.html"
   }
  ]
 }
