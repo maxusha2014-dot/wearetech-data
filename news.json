@@ -1,41 +1,41 @@
 {
- "updated": "24 декабря 2026, 17:55",
+ "updated": "25 декабря 2026, 08:55",
  "items": [
   {
    "tag": "Samsung",
-   "title": "Galaxy S23 FE получил бета-версию One UI 9",
-   "text": "Сборка ZZL4 весит около 3,4 ГБ и включает декабрьский патч безопасности. Записаться на тест можно через Samsung Members, пока только в Индии и Южной Корее. One UI 9 станет для S23 FE последним крупным обновлением системы.",
+   "title": "Раскрыты характеристики всей линейки Galaxy S27, по данным инсайдеров",
+   "text": "По данным инсайдеров, Galaxy S27 и S27+ повторят прошлогодние модели, но перейдут на Exynos 2700, а S27+ потеряет чип UWB. Galaxy S27 Ultra получит Snapdragon 8 Elite Extreme Gen 6 for Galaxy и телевик 5x, а модуль 3x и лазерный автофокус уберут. Презентацию ждут в конце января или начале февраля.",
    "source": "GSMArena",
-   "url": "https://www.gsmarena.com/samsung_galaxy_s23_fe_android_17_one_ui_9_beta-news-76047.php",
+   "url": "https://www.gsmarena.com/new_leak_confirms_galaxy_s27_s27_s27_pro_and_s27_ultra_specs-news-76060.php",
    "shop": "/brand/Samsung/",
    "shopText": "Samsung в каталоге"
   },
   {
-   "tag": "Huawei",
-   "title": "Mate 90 Pro Max с вентилятором в камере, по данным инсайдеров",
-   "text": "По данным инсайдеров, Mate 90 Pro Max Wind Edition уже принимают на предзаказ в офлайн-магазинах Китая. Вентилятор охлаждения встроят в блок основной камеры, остальная начинка повторит обычный Mate 90 Pro Max с Kirin 9050 и батареей 6800 мА·ч.",
-   "source": "GSMArena",
-   "url": "https://www.gsmarena.com/huawei_mate_90_pro_max_with_active_cooling_fan_said_to_launch_soon-news-76044.php",
-   "shop": "/brand/Huawei/",
-   "shopText": "Huawei в каталоге"
+   "tag": "Apple",
+   "title": "iPhone 20 Pro получит стекло, изогнутое по четырём сторонам",
+   "text": "По данным инсайдеров, в сеть попали фото защитного стекла iPhone 20 Pro с завода Foxconn: оно закруглено по всем четырём краям. Линейка выйдет в 2027 году, диагонали экранов вырастут до 6,4 и 7 дюймов.",
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/",
+   "shop": "/brand/Apple/",
+   "shopText": "Apple в каталоге"
   },
   {
    "tag": "Honor",
-   "title": "В Китае начались продажи Honor Magic 9 Pro Max Lucky Red",
-   "text": "Новогодняя версия в красном цвете выпускается только с 16 ГБ памяти и накопителем на 1 ТБ, цена 8499 юаней. Начинка совпадает с обычной моделью: экран 6,8 дюйма, камеры на 200 Мп, батарея 8800 мА·ч с зарядкой 100 Вт.",
+   "title": "Honor открыла предзаказ на X10 Note с экраном 7,5 дюйма",
+   "text": "Модель с батареей 9000 мА·ч, зарядкой 45 Вт и Snapdragon 4 Gen 4 выходит в четырёх версиях памяти, старшая на 8/512 ГБ стоит около 390 долларов. Продажи в Китае начнутся 30 декабря.",
    "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/24/monstr-na-8800-mac-s-kameroi-arri-zashhitoi-ip69k-i-podderzkoi-texniki-apple-startovali-prodazi-honor-magic-9-pro-max-lucky-red-v-kitae.html",
+   "url": "https://www.ixbt.com/news/2026/12/25/ogromnyi-ekran-75-diuima-i-bolsaia-batareia-9000-mac-otkrylis-polnocennye-predzakazy-honor-x10-note-v-topovoi-versii-8-gb-ozu-i-512-gb-fles-pamiati.html",
    "shop": "/brand/Honor/",
    "shopText": "Honor в каталоге"
   },
   {
-   "tag": "Рынок",
-   "title": "Полноценный запуск 5G в России сдвигается на 2027 год",
-   "text": "Минцифры подготовит правила применения оборудования 5G к марту 2027 года, решение по отечественной криптографии ждут к сентябрю. Роскомнадзор пока не получил от операторов ни одной заявки на регистрацию станций в диапазоне 4,63–4,99 ГГц.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/24/ne-xvataet-ni-bazovyx-stancii-ni-pravil-polnocennyi-zapusk-setei-5g-v-rossii-zatiagivaetsia-do-2027-goda.html",
-   "shop": "/mobilnye-telefony/",
-   "shopText": "Смартфоны в каталоге"
+   "tag": "OnePlus",
+   "title": "OnePlus N7 Lite получит батарею 8000 мА·ч, по данным инсайдеров",
+   "text": "По данным инсайдеров, бюджетный N7 Lite построят на Dimensity 6360 с поддержкой 5G, экран получит разрешение Full HD+ и частоту 120 Гц. Батарея вырастет до 8000 мА·ч, зарядка до 45 Вт против 7000 мА·ч у N6 Lite.",
+   "source": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/New-affordable-OnePlus-phone-with-8-000mAh-battery-leaked.1488062.0.html",
+   "shop": "/brand/OnePlus/",
+   "shopText": "OnePlus в каталоге"
   },
   {
    "tag": "Huawei",
@@ -47,13 +47,13 @@
    "shopText": "Huawei в каталоге"
   },
   {
-   "tag": "Samsung",
-   "title": "Galaxy S27 будет снимать видео под водой, по данным инсайдеров",
-   "text": "В коде Expert RAW версии 6.0.04.6 нашли видеорежим Ocean Mode: 4K до 60 кадров/с на основную камеру и 30 кадров/с на сверхширокоугольную. На Galaxy S26 эта сборка приложения не запускается.",
-   "source": "GSMArena",
-   "url": "https://www.gsmarena.com/galaxy_s27_series_may_support_ocean_mode_video_recording_in_expert_raw-news-76037.php",
-   "shop": "/brand/Samsung/",
-   "shopText": "Samsung в каталоге"
+   "tag": "Рынок",
+   "title": "Полноценный запуск 5G в России сдвигается на 2027 год",
+   "text": "Минцифры подготовит правила применения оборудования 5G к марту 2027 года, решение по отечественной криптографии ждут к сентябрю. Роскомнадзор пока не получил от операторов ни одной заявки на регистрацию станций в диапазоне 4,63–4,99 ГГц.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/24/ne-xvataet-ni-bazovyx-stancii-ni-pravil-polnocennyi-zapusk-setei-5g-v-rossii-zatiagivaetsia-do-2027-goda.html",
+   "shop": "/mobilnye-telefony/",
+   "shopText": "Смартфоны в каталоге"
   }
  ]
 }
