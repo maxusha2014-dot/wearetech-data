@@ -28,14 +28,26 @@ def work(i,w):
     except Exception as e: pass
     rgb=flat(g.resize((W,H),Image.LANCZOS) if g.size!=(W,H) else g) if d<15 else fc
     ca=np.asarray(c)[:,:,3].astype(np.float32)/255; R=np.asarray(rgb,dtype=np.float32); mn=R.min(2); st=R.max(2)-mn
-    A=mask(rgb); o=ca>.5; P=A>.5; iou=(o&P).sum()/max(1,(o|P).sum()); ar=P.sum()/max(1,o.sum())
-    note='iou%.3f ar%.2f src%.1f'%(iou,ar,d)
-    if o.mean()>.985: return note+' KADR'
+    o=ca>.5
+    if o.mean()>.985: return 'KADR'
+    A=None; iou=-1; tr=0
+    for pad in (0,.12,.35):
+        if pad:
+            p=int(max(W,H)*pad); b=Image.new('RGB',(W+2*p,H+2*p),'white'); b.paste(rgb,(p,p)); M=mask(b)[p:p+H,p:p+W]
+        else: M=mask(rgb)
+        P=M>.5; q=(o&P).sum()/max(1,(o|P).sum()); tr+=1
+        if q>iou: iou=q; A=M; ar=P.sum()/max(1,o.sum())
+        if iou>.72: break
+    note='iou%.3f ar%.2f src%.1f t%d'%(iou,ar,d,tr)
     if iou>.6 and .5<ar<1.6:
-        a=np.clip((A-.5)*2.2+.5,0,1); keep=(ca>.7)&((mn<140)|(st>60)); a=np.maximum(a,keep*ca); k='AI'
+        a=np.clip((A-.5)*2.2+.5,0,1); keep=(ca>.7)&((mn<140)|(st>24)); a=np.maximum(a,keep*ca); k='AI'
     else:
         a=ca.copy(); l=(mn>=232)&(st<14); lab,q=nd.label(l|(ca<.3)); t=np.unique(lab[ca<.3]); z=np.isin(lab,t[t>0])&(ca>=.3)
-        if not int(w): a[z]=0
+        if not int(w):
+            a[z]=0; r=(mn>=236)&(st<12)&(a>.7); lb,q=nd.label(r); ob=nd.find_objects(lb)
+            for j,b in enumerate(ob,1):
+                y,x=b; n_=(lb[b]==j).sum()
+                if n_>W*H*.0004 and y.start>H*.5 and x.stop-x.start<W*(.6 if W<H*.65 else .15) and .15<(x.start+x.stop)/2/W<.85 and A[b][lb[b]==j].mean()<.4: a[lb==j]=0
         k='PRAVILO'
     lab,q=nd.label(a>.3)
     if q>1:

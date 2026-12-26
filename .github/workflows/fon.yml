@@ -13,13 +13,13 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        n: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+        n: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - run: pip install -q onnxruntime numpy pillow scipy && curl -sL --retry 5 -o model.onnx https://github.com/danielgatis/rembg/releases/download/v0.0.0/BiRefNet-general-epoch_244.onnx && ls -l model.onnx
-      - run: IDS="$(cat ids.txt)" python cut.py ${{ matrix.n }} 14
+      - run: IDS="$(cat ids.txt)" python cut.py ${{ matrix.n }} 20
       - uses: actions/upload-artifact@v4
         with: {name: 'o${{ matrix.n }}', path: out, retention-days: 3}
   itog:
