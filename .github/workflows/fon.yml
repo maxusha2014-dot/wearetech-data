@@ -1,22 +1,20 @@
-name: Вырезка фона
+name: Обработка фото
 on:
   push:
     branches: [foto-fon]
 permissions:
   contents: write
 env:
-  BASE: https://wearetech.ru/wa-data/public/shop/f-832521b616e810465e06
+  BASE: https://wearetech.ru/wa-data/public/shop/f-971b62dde6746b9a5c08e64b
 jobs:
-  fix:
+  prep:
     runs-on: ubuntu-latest
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
-        with: {ref: foto-fon-gotovo, path: g}
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - run: |
-          pip install -q numpy scipy pillow; mkdir g/f; cat g/f.tar.* | tar xf - -C g/f; python fix.py
-          mkdir r; mv s2 fix.txt r/; tar cf - -C o $(cd o; ls *.webp) | split -b 45M -d - r/f.tar.; cd r; md5sum f.tar.* > md5; ls -l
-          git init -q -b foto-fon-itog; git config user.name bot; git config user.email bot@users.noreply.github.com; git add -A; git commit -qm "Результат"
-          git push -qf https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} foto-fon-itog
+          pip install -q numpy pillow; python prep.py; mkdir r; mv meta.json r/; tar cf - t | split -b 45M -d - r/t.tar.; cd r; ls -l
+          git init -q -b foto-fon-gotovo; git config user.name bot; git config user.email bot@users.noreply.github.com; git add -A; git commit -qm "Миниатюры"
+          git push -qf https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} foto-fon-gotovo
