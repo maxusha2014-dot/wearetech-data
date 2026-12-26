@@ -1,6 +1,15 @@
 {
- "updated": "25 декабря 2026, 17:54",
+ "updated": "26 декабря 2026, 08:59",
  "items": [
+  {
+   "tag": "ИИ",
+   "title": "Российские ИИ-помощники предложили предустанавливать на смартфоны",
+   "text": "Минцифры 25 декабря опубликовало для общественного обсуждения проект постановления правительства, пользоваться помощниками можно будет по желанию. С 2028 года предустановленные ассистенты должны работать только на суверенных или национальных ИИ-моделях.",
+   "source": "Интерфакс",
+   "url": "https://www.interfax.ru/russia/1139001",
+   "shop": "/mobilnye-telefony/",
+   "shopText": "Смартфоны в каталоге"
+  },
   {
    "tag": "Samsung",
    "title": "Смартфоны Samsung получили доступ к сетям 5G в России",
@@ -11,31 +20,22 @@
    "shopText": "Samsung в каталоге"
   },
   {
-   "tag": "Google",
-   "title": "Google поднимет цены на Pixel 11 в Индии с 1 января",
-   "text": "По данным Moneycontrol, с 1 января 2027 года семь версий Pixel 11, 11 Pro, 11 Pro XL и 11 Pro Fold подорожают в Индии на 10–15 тысяч рупий. Pixel 11 на 256 ГБ будет стоить 99 999 рупий вместо 89 999.",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/technology/tech-news/google-pixel-11-price-hike-india-january-2027-126122400258_1.html",
-   "shop": "/brand/Google/",
-   "shopText": "Google в каталоге"
+   "tag": "iQOO",
+   "title": "В России начались продажи iQOO 16 с батареей 8300 мА·ч",
+   "text": "Смартфон на Snapdragon 8 Elite Extreme Gen 6 с экраном 6,85 дюйма и частотой 165 Гц стоит 120 тысяч рублей за версию 12/256 ГБ и 130 тысяч за 12/512 ГБ. До 25 января 2027 года действуют цены 112,5 и 125 тысяч рублей.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/25/batareia-na-8300-mac-i-ekran-165-gc-iqoo-16-dobralsia-do-rossii.html",
+   "shop": "/mobilnye-telefony/",
+   "shopText": "Смартфоны в каталоге"
   },
   {
-   "tag": "Samsung",
-   "title": "Раскрыты характеристики всей линейки Galaxy S27, по данным инсайдеров",
-   "text": "По данным инсайдеров, Galaxy S27 и S27+ повторят прошлогодние модели, но перейдут на Exynos 2700, а S27+ потеряет чип UWB. Galaxy S27 Ultra получит Snapdragon 8 Elite Extreme Gen 6 for Galaxy и телевик 5x, а модуль 3x и лазерный автофокус уберут. Презентацию ждут в конце января или начале февраля.",
+   "tag": "Huawei",
+   "title": "Huawei показала широкий смартфон nova 17 View",
+   "text": "Серия nova 17 выйдет в Китае 5 января, nova 17 View уже доступен для предзаказа. У модели три камеры в горизонтальном блоке, три цвета корпуса и версия на 12/512 ГБ.",
    "source": "GSMArena",
-   "url": "https://www.gsmarena.com/new_leak_confirms_galaxy_s27_s27_s27_pro_and_s27_ultra_specs-news-76060.php",
-   "shop": "/brand/Samsung/",
-   "shopText": "Samsung в каталоге"
-  },
-  {
-   "tag": "Apple",
-   "title": "iPhone 20 Pro получит стекло, изогнутое по четырём сторонам",
-   "text": "По данным инсайдеров, в сеть попали фото защитного стекла iPhone 20 Pro с завода Foxconn: оно закруглено по всем четырём краям. Линейка выйдет в 2027 году, диагонали экранов вырастут до 6,4 и 7 дюймов.",
-   "source": "9to5Mac",
-   "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/",
-   "shop": "/brand/Apple/",
-   "shopText": "Apple в каталоге"
+   "url": "https://www.gsmarena.com/huawei_nova_17_view_design_revealed_ahead_of_january_5_debut-news-76046.php",
+   "shop": "/brand/Huawei/",
+   "shopText": "Huawei в каталоге"
   },
   {
    "tag": "Honor",
@@ -47,11 +47,13 @@
    "shopText": "Honor в каталоге"
   },
   {
-   "tag": "Nothing",
-   "title": "Nothing покажет бюджетный Phone (4c) 28 декабря",
-   "text": "Компания опубликовала тизер: смартфон в белом корпусе с текстурной задней панелью и двойной камерой в диагональном блоке. Премьера пройдёт в Индии, цену там ждут ниже 25 000 рупий.",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/technology/tech-news/nothing-phone-4c-teased-ahead-of-december-28-india-launch-what-to-expect-126122500193_1.html"
+   "tag": "Samsung",
+   "title": "Раскрыты характеристики всей линейки Galaxy S27, по данным инсайдеров",
+   "text": "По данным инсайдеров, Galaxy S27 и S27+ повторят прошлогодние модели, но перейдут на Exynos 2700, а S27+ потеряет чип UWB. Galaxy S27 Ultra получит Snapdragon 8 Elite Extreme Gen 6 for Galaxy и телевик 5x, а модуль 3x и лазерный автофокус уберут. Презентацию ждут в конце января или начале февраля.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/new_leak_confirms_galaxy_s27_s27_s27_pro_and_s27_ultra_specs-news-76060.php",
+   "shop": "/brand/Samsung/",
+   "shopText": "Samsung в каталоге"
   }
  ]
 }
