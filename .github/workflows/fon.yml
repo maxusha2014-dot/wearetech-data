@@ -7,33 +7,16 @@ permissions:
 env:
   BASE: https://wearetech.ru/wa-data/public/shop/f-832521b616e810465e06
 jobs:
-  cut:
-    runs-on: ubuntu-latest
-    timeout-minutes: 300
-    strategy:
-      fail-fast: false
-      matrix:
-        n: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: {python-version: '3.12'}
-      - run: pip install -q onnxruntime numpy pillow scipy && curl -sL --retry 5 -o model.onnx https://github.com/danielgatis/rembg/releases/download/v0.0.0/BiRefNet-general-epoch_244.onnx && ls -l model.onnx
-      - run: IDS="$(cat ids.txt)" python cut.py ${{ matrix.n }} 20
-      - uses: actions/upload-artifact@v4
-        with: {name: 'o${{ matrix.n }}', path: out, retention-days: 3}
-  itog:
-    needs: cut
-    if: always()
+  fix:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: {ref: foto-fon-gotovo, path: g}
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
-      - uses: actions/download-artifact@v4
-        with: {path: out, merge-multiple: true}
       - run: |
-          pip install -q pillow; python sheet.py
-          mkdir r; mv sheets r/; cp out/log.txt r/; tar cf - -C out $(cd out; ls *.webp) | split -b 45M -d - r/f.tar.; cd r; md5sum f.tar.* > md5; ls -l
-          git init -q -b foto-fon-gotovo; git config user.name bot; git config user.email bot@users.noreply.github.com; git add -A; git commit -qm "Результат"
-          git push -qf https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} foto-fon-gotovo
+          pip install -q numpy scipy pillow; mkdir g/f; cat g/f.tar.* | tar xf - -C g/f; python fix.py
+          mkdir r; mv s2 fix.txt r/; tar cf - -C o $(cd o; ls *.webp) | split -b 45M -d - r/f.tar.; cd r; md5sum f.tar.* > md5; ls -l
+          git init -q -b foto-fon-itog; git config user.name bot; git config user.email bot@users.noreply.github.com; git add -A; git commit -qm "Результат"
+          git push -qf https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} foto-fon-itog
