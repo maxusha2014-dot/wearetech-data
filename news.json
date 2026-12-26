@@ -1,14 +1,30 @@
 {
- "updated": "26 декабря 2026, 08:59",
+ "updated": "26 декабря 2026, 17:54",
  "items": [
   {
-   "tag": "ИИ",
-   "title": "Российские ИИ-помощники предложили предустанавливать на смартфоны",
-   "text": "Минцифры 25 декабря опубликовало для общественного обсуждения проект постановления правительства, пользоваться помощниками можно будет по желанию. С 2028 года предустановленные ассистенты должны работать только на суверенных или национальных ИИ-моделях.",
-   "source": "Интерфакс",
-   "url": "https://www.interfax.ru/russia/1139001",
-   "shop": "/mobilnye-telefony/",
-   "shopText": "Смартфоны в каталоге"
+   "tag": "Рынок",
+   "title": "Goldman Sachs ждёт подорожания ноутбуков и смартфонов в 2027 году",
+   "text": "Из-за спроса дата-центров для ИИ чипы памяти за год подорожали примерно на 300%. Goldman Sachs прогнозирует, что к концу 2027 года компьютеры подорожают ещё на 10%, а смартфоны на 5%.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/26/desevyx-pk-i-smartfonov-bolse-ne-budet-goldman-sachs-predskazal-novyi-skacok-cen-posle-podorozaniia-pamiati-na-300.html",
+   "shop": "/kompyutery-i-noutbuki/",
+   "shopText": "Ноутбуки в каталоге"
+  },
+  {
+   "tag": "Huawei",
+   "title": "Mate X8 активировали 200 тысяч раз за 17 дней, по данным инсайдеров",
+   "text": "По данным инсайдеров, складной Huawei Mate X8 за 17 дней продаж активировали более 200 тысяч раз, а спрос временами опережал поставки. Смартфон с внутренним экраном 8,2 дюйма вышел в Китае 4 декабря по цене от 12 999 юаней, около 1850 долларов.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/26/smartfon-huawei-za-1850-stal-xitom-bolse-200-tys-aktivacii-huawei-mate-x8-vsego-za-17-dnei.html",
+   "shop": "/brand/Huawei/",
+   "shopText": "Huawei в каталоге"
+  },
+  {
+   "tag": "Wi-Fi",
+   "title": "В России упростят правила для роутеров Wi-Fi 6E",
+   "text": "ГКРЧ в 2027 году рассмотрит повышение допустимой мощности оборудования в диапазоне 5925–6425 МГц, сейчас предел составляет 200 мВт. Пользоваться этим диапазоном в помещениях без регистрации разрешили в 2024 году.",
+   "source": "CNews",
+   "url": "https://www.cnews.ru/news/top/2026-12-25_v_kvartirah_rossiyan_mozhet"
   },
   {
    "tag": "Samsung",
@@ -27,24 +43,6 @@
    "url": "https://www.ixbt.com/news/2026/12/25/batareia-na-8300-mac-i-ekran-165-gc-iqoo-16-dobralsia-do-rossii.html",
    "shop": "/mobilnye-telefony/",
    "shopText": "Смартфоны в каталоге"
-  },
-  {
-   "tag": "Huawei",
-   "title": "Huawei показала широкий смартфон nova 17 View",
-   "text": "Серия nova 17 выйдет в Китае 5 января, nova 17 View уже доступен для предзаказа. У модели три камеры в горизонтальном блоке, три цвета корпуса и версия на 12/512 ГБ.",
-   "source": "GSMArena",
-   "url": "https://www.gsmarena.com/huawei_nova_17_view_design_revealed_ahead_of_january_5_debut-news-76046.php",
-   "shop": "/brand/Huawei/",
-   "shopText": "Huawei в каталоге"
-  },
-  {
-   "tag": "Honor",
-   "title": "Honor открыла предзаказ на X10 Note с экраном 7,5 дюйма",
-   "text": "Модель с батареей 9000 мА·ч, зарядкой 45 Вт и Snapdragon 4 Gen 4 выходит в четырёх версиях памяти, старшая на 8/512 ГБ стоит около 390 долларов. Продажи в Китае начнутся 30 декабря.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/25/ogromnyi-ekran-75-diuima-i-bolsaia-batareia-9000-mac-otkrylis-polnocennye-predzakazy-honor-x10-note-v-topovoi-versii-8-gb-ozu-i-512-gb-fles-pamiati.html",
-   "shop": "/brand/Honor/",
-   "shopText": "Honor в каталоге"
   },
   {
    "tag": "Samsung",
