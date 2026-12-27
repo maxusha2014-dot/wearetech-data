@@ -1,6 +1,40 @@
 {
- "updated": "26 декабря 2026, 17:54",
+ "updated": "27 декабря 2026, 08:55",
  "items": [
+  {
+   "tag": "Рынок",
+   "title": "С 27 декабря в России начали взимать технологический сбор",
+   "text": "Базовая ставка составляет 373 рубля за смартфон и 746 рублей за ноутбук, а для моделей с данными в системе маркировки она снижается на треть. Ассоциация торговых компаний ждёт роста цен на эту технику на 1–10%.",
+   "source": "Коммерсантъ",
+   "url": "https://www.kommersant.ru/doc/9146173",
+   "shop": "/mobilnye-telefony/",
+   "shopText": "Смартфоны в каталоге"
+  },
+  {
+   "tag": "ИИ",
+   "title": "Минцифры предложило предустанавливать ИИ-помощников на смартфоны",
+   "text": "Проект постановления вынесли на обсуждение 25 декабря. До конца 2027 года покупателям предложат два самых популярных помощника из реестра российского ПО, а при первом включении смартфона от них можно будет отказаться.",
+   "source": "Интерфакс",
+   "url": "https://www.interfax.ru/russia/1139001"
+  },
+  {
+   "tag": "Honor",
+   "title": "Honor выпустила планшетофон Tablet X10 Note с экраном 7,5 дюйма",
+   "text": "Honor Tablet X10 Note вышел 26 декабря. Он работает на Snapdragon 4 Gen 4, получил батарею 9000 мА·ч с зарядкой 45 Вт и защиту IP68/IP69K, а весит 278 г.",
+   "source": "3DNews",
+   "url": "https://3dnews.ru/1153138/predstavlen-smartfonpererostok-honor-tablet-x10-note-s-yomkoy-batareey-i-75dyuymovim-ekranom",
+   "shop": "/brand/Honor/",
+   "shopText": "Honor в каталоге"
+  },
+  {
+   "tag": "Samsung",
+   "title": "Samsung готовит два ноутбука на Android, по данным инсайдеров",
+   "text": "По данным инсайдеров, модели с экранами 14 и 16 дюймов получат Snapdragon X Elite и 16 ГБ оперативной памяти. 14-дюймовую версию заметили в базе сертификации Safety Korea, анонс ждут в 2027 году.",
+   "source": "Android Police",
+   "url": "https://www.androidpolice.com/samsungs-android-laptop-breaks-cover/",
+   "shop": "/kompyutery-i-noutbuki/",
+   "shopText": "Ноутбуки в каталоге"
+  },
   {
    "tag": "Рынок",
    "title": "Goldman Sachs ждёт подорожания ноутбуков и смартфонов в 2027 году",
@@ -9,40 +43,6 @@
    "url": "https://www.ixbt.com/news/2026/12/26/desevyx-pk-i-smartfonov-bolse-ne-budet-goldman-sachs-predskazal-novyi-skacok-cen-posle-podorozaniia-pamiati-na-300.html",
    "shop": "/kompyutery-i-noutbuki/",
    "shopText": "Ноутбуки в каталоге"
-  },
-  {
-   "tag": "Huawei",
-   "title": "Mate X8 активировали 200 тысяч раз за 17 дней, по данным инсайдеров",
-   "text": "По данным инсайдеров, складной Huawei Mate X8 за 17 дней продаж активировали более 200 тысяч раз, а спрос временами опережал поставки. Смартфон с внутренним экраном 8,2 дюйма вышел в Китае 4 декабря по цене от 12 999 юаней, около 1850 долларов.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/26/smartfon-huawei-za-1850-stal-xitom-bolse-200-tys-aktivacii-huawei-mate-x8-vsego-za-17-dnei.html",
-   "shop": "/brand/Huawei/",
-   "shopText": "Huawei в каталоге"
-  },
-  {
-   "tag": "Wi-Fi",
-   "title": "В России упростят правила для роутеров Wi-Fi 6E",
-   "text": "ГКРЧ в 2027 году рассмотрит повышение допустимой мощности оборудования в диапазоне 5925–6425 МГц, сейчас предел составляет 200 мВт. Пользоваться этим диапазоном в помещениях без регистрации разрешили в 2024 году.",
-   "source": "CNews",
-   "url": "https://www.cnews.ru/news/top/2026-12-25_v_kvartirah_rossiyan_mozhet"
-  },
-  {
-   "tag": "Samsung",
-   "title": "Смартфоны Samsung получили доступ к сетям 5G в России",
-   "text": "Samsung сняла заводское ограничение на работу своих смартфонов в российских сетях 5G, сообщил 25 декабря глава Минцифры Максут Шадаев. Операторы «большой четвёрки» запустили 5G 11 сентября на частотах LTE в отдельных зонах.",
-   "source": "Коммерсантъ",
-   "url": "https://www.kommersant.ru/doc/9208848",
-   "shop": "/brand/Samsung/",
-   "shopText": "Samsung в каталоге"
-  },
-  {
-   "tag": "iQOO",
-   "title": "В России начались продажи iQOO 16 с батареей 8300 мА·ч",
-   "text": "Смартфон на Snapdragon 8 Elite Extreme Gen 6 с экраном 6,85 дюйма и частотой 165 Гц стоит 120 тысяч рублей за версию 12/256 ГБ и 130 тысяч за 12/512 ГБ. До 25 января 2027 года действуют цены 112,5 и 125 тысяч рублей.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/25/batareia-na-8300-mac-i-ekran-165-gc-iqoo-16-dobralsia-do-rossii.html",
-   "shop": "/mobilnye-telefony/",
-   "shopText": "Смартфоны в каталоге"
   },
   {
    "tag": "Samsung",
