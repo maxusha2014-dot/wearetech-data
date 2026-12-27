@@ -20,6 +20,8 @@ def mask(rgb):
     return np.asarray(img(y).resize(rgb.size,Image.LANCZOS),dtype=np.float32)/255
 def work(i,x_):
     g=ImageOps.exif_transpose(Image.open(io.BytesIO(get(B+'/src/%s'%i)))).convert('RGBA')
+    print('RAZMER',i,g.size,flush=True)
+    if max(g.size)>2500: g.thumbnail((2500,2500),Image.LANCZOS)
     A0=np.asarray(g)[:,:,3]; own=(A0<30).mean()>.03 and (np.concatenate([A0[0],A0[-1],A0[:,0],A0[:,-1]])<30).mean()>.5
     w=Image.new('RGBA',g.size,'white'); w.alpha_composite(g); rgb=w.convert('RGB'); a=np.asarray(rgb)
     r=a.max((1,2)); t=0
