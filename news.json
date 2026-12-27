@@ -1,5 +1,5 @@
 {
- "updated": "27 декабря 2026, 08:55",
+ "updated": "27 декабря 2026, 17:55",
  "items": [
   {
    "tag": "Рынок",
@@ -11,38 +11,31 @@
    "shopText": "Смартфоны в каталоге"
   },
   {
-   "tag": "ИИ",
-   "title": "Минцифры предложило предустанавливать ИИ-помощников на смартфоны",
-   "text": "Проект постановления вынесли на обсуждение 25 декабря. До конца 2027 года покупателям предложат два самых популярных помощника из реестра российского ПО, а при первом включении смартфона от них можно будет отказаться.",
-   "source": "Интерфакс",
-   "url": "https://www.interfax.ru/russia/1139001"
-  },
-  {
    "tag": "Honor",
-   "title": "Honor выпустила планшетофон Tablet X10 Note с экраном 7,5 дюйма",
-   "text": "Honor Tablet X10 Note вышел 26 декабря. Он работает на Snapdragon 4 Gen 4, получил батарею 9000 мА·ч с зарядкой 45 Вт и защиту IP68/IP69K, а весит 278 г.",
-   "source": "3DNews",
-   "url": "https://3dnews.ru/1153138/predstavlen-smartfonpererostok-honor-tablet-x10-note-s-yomkoy-batareey-i-75dyuymovim-ekranom",
+   "title": "Honor назвала дату презентации X90 Pro Max: 4 января",
+   "text": "Honor покажет X90 Pro Max в Китае 4 января 2027 года. По данным инсайдеров, смартфон получит экран 6,96 дюйма, батарею 13 500 мА·ч, зарядку 90 Вт и чип Dimensity 7550 Elite.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/27/ogromnaia-batareia-13-500-mac-90-vt-i-bolsoi-ekran-696-diuima-honor-x90-pro-max-vyxodit-4-ianvaria-2027-goda.html",
    "shop": "/brand/Honor/",
    "shopText": "Honor в каталоге"
   },
   {
-   "tag": "Samsung",
-   "title": "Samsung готовит два ноутбука на Android, по данным инсайдеров",
-   "text": "По данным инсайдеров, модели с экранами 14 и 16 дюймов получат Snapdragon X Elite и 16 ГБ оперативной памяти. 14-дюймовую версию заметили в базе сертификации Safety Korea, анонс ждут в 2027 году.",
-   "source": "Android Police",
-   "url": "https://www.androidpolice.com/samsungs-android-laptop-breaks-cover/",
-   "shop": "/kompyutery-i-noutbuki/",
-   "shopText": "Ноутбуки в каталоге"
+   "tag": "Huawei",
+   "title": "Huawei начала продавать восстановленные Mate 80 дешевле новых",
+   "text": "С 27 декабря в китайском Huawei Mall продают восстановленные смартфоны линейки Mate 80 по цене от 4199 юаней, это на 1200–2300 юаней ниже новых. На них дают годовую гарантию и 7 дней на возврат без объяснения причин.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/27/kak-novye-no-na-350-desevle-oficialno-vosstanovlennye-smartfony-serii-huawei-mate-80-vysli-v-prodazu-v-kitae-s-bolsoi-skidkoi.html",
+   "shop": "/brand/Huawei/",
+   "shopText": "Huawei в каталоге"
   },
   {
-   "tag": "Рынок",
-   "title": "Goldman Sachs ждёт подорожания ноутбуков и смартфонов в 2027 году",
-   "text": "Из-за спроса дата-центров для ИИ чипы памяти за год подорожали примерно на 300%. Goldman Sachs прогнозирует, что к концу 2027 года компьютеры подорожают ещё на 10%, а смартфоны на 5%.",
+   "tag": "Sony",
+   "title": "Аналитик Omdia ждёт, что Sony будет продавать PS6 в убыток",
+   "text": "Джеймс Маквиртер из Omdia в интервью журналу Edge предположил, что Sony частично возьмёт на себя стоимость производства PlayStation 6, чтобы удержать розничную цену. Причина в подорожании чипов памяти и накопителей.",
    "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/26/desevyx-pk-i-smartfonov-bolse-ne-budet-goldman-sachs-predskazal-novyi-skacok-cen-posle-podorozaniia-pamiati-na-300.html",
-   "shop": "/kompyutery-i-noutbuki/",
-   "shopText": "Ноутбуки в каталоге"
+   "url": "https://www.ixbt.com/news/2026/12/27/playstation-6-ne-udarit-po-koselku-sony-budet-prodavat-novuiu-konsol-sebe-v-ubytok-radi-uderzaniia-igrokov-po-prognozu-omdia.html",
+   "shop": "/konsoli/",
+   "shopText": "Консоли в каталоге"
   },
   {
    "tag": "Samsung",
@@ -52,6 +45,15 @@
    "url": "https://www.gsmarena.com/new_leak_confirms_galaxy_s27_s27_s27_pro_and_s27_ultra_specs-news-76060.php",
    "shop": "/brand/Samsung/",
    "shopText": "Samsung в каталоге"
+  },
+  {
+   "tag": "Рынок",
+   "title": "Goldman Sachs ждёт подорожания ноутбуков и смартфонов в 2027 году",
+   "text": "Из-за спроса дата-центров для ИИ чипы памяти за год подорожали примерно на 300%. Goldman Sachs прогнозирует, что к концу 2027 года компьютеры подорожают ещё на 10%, а смартфоны на 5%.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/26/desevyx-pk-i-smartfonov-bolse-ne-budet-goldman-sachs-predskazal-novyi-skacok-cen-posle-podorozaniia-pamiati-na-300.html",
+   "shop": "/kompyutery-i-noutbuki/",
+   "shopText": "Ноутбуки в каталоге"
   }
  ]
 }
