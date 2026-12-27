@@ -11,7 +11,7 @@ def get(u):
     raise x
 S=ort.InferenceSession('model.onnx',providers=['CPUExecutionProvider']); I=S.get_inputs()[0].name
 R_=lambda t:set(sum([list(range(int(a.split('-')[0]),int(a.split('-')[-1])+1)) for a in t.split()],[]))
-PR=R_('308 602 607 608 612 624 638 1021 1022 1069 1156 1159 1277 1551 1572 1582 1584 1597 1602 1638'); FA=R_('182 185 193 491 498 506 522 886 909 931 941 990 1047 1257 1372 1377 1386 1403 1409 1410 1453 1454 1534 1539 1562 1606 1608'); BAR=R_('580-586'); DROP=R_('871 875 967')
+PR=R_(''); FA=R_('61 62 2024 2025 2026 2033 2034 2035 2036'); BAR=R_(''); DROP=R_('')
 img=lambda a: Image.fromarray((np.clip(a,0,1)*255).astype(np.uint8))
 def mask(rgb):
     x=np.asarray(rgb.resize((1024,1024),Image.LANCZOS),dtype=np.float32)/255
