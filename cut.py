@@ -1,4 +1,4 @@
-import sys,os,io,time,urllib.request
+import signal,sys,os,io,time,urllib.request
 import numpy as np, onnxruntime as ort
 from scipy import ndimage as nd
 from PIL import Image,ImageFilter,ImageOps
@@ -63,10 +63,13 @@ def work(i,x_):
         ys=np.nonzero((al>.1).any(1))[0]; xs=np.nonzero((al>.1).any(0))[0]; y0,y1,x0,x1=ys[0],ys[-1]+1,xs[0],xs[-1]+1; p=int(max(y1-y0,x1-x0)*.02)+2
         c=x.crop((x0,y0,x1,y1)); x=Image.new('RGBA',(c.size[0]+2*p,c.size[1]+2*p),(255,255,255,0)); x.paste(c,(p,p))
     x.save('out/%s.webp'%i,'WEBP',quality=88,alpha_quality=95,method=5); return '%s %s %dx%d'%(k,note,*x.size)
+def _t(*a): raise TimeoutError('dolgo')
+signal.signal(signal.SIGALRM,_t)
 L=open('ids.txt').read().split()
 with open('out/log%d.txt'%n,'w') as f:
-    for q in range(n,len(L),m):
+    for q in list(map(int,open('nado.txt').read().split()))[n::m]:
         t=time.time()
+        signal.alarm(400)
         try: r=work(L[q],q) if q not in DROP else 'UBRANO'
         except Exception as e: r='OSHIBKA '+repr(e)[:90].replace(B,'')
         f.write('%d %s %s %.0fs\n'%(q,L[q],r,time.time()-t)); f.flush()
