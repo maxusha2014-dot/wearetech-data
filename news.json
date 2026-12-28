@@ -1,6 +1,13 @@
 {
- "updated": "28 декабря 2026, 08:54",
+ "updated": "28 декабря 2026, 17:56",
  "items": [
+  {
+   "tag": "Рынок",
+   "title": "С 1 января покупки у зарубежных продавцов обложат НДС 22%",
+   "text": "НДС начнут брать с товаров из-за пределов ЕАЭС, купленных онлайн, в том числе у иностранных продавцов на маркетплейсах. Для заказов дороже 200 евро пошлину будут считать как 5% от всей цены вместо 15% от суммы сверх порога, если к этому сроку вступят в силу поправки в Таможенный кодекс ЕАЭС.",
+   "source": "Российская газета",
+   "url": "https://rg.ru/2026/12/28/na-skolko-podorozhaet-elektronika-v-2027-godu-tri-glavnyh-faktora.html"
+  },
   {
    "tag": "Рынок",
    "title": "С 27 декабря в России начали взимать технологический сбор",
@@ -9,6 +16,24 @@
    "url": "https://www.kommersant.ru/doc/9146173",
    "shop": "/mobilnye-telefony/",
    "shopText": "Смартфоны в каталоге"
+  },
+  {
+   "tag": "Samsung",
+   "title": "Galaxy A58 прошёл сертификацию MIIT в Китае",
+   "text": "В базе китайского регулятора MIIT появилась модель SM-A5860 с поддержкой 5G. По более ранним записям 3C и Geekbench, Galaxy A58 получит зарядку 45 Вт, чип Exynos 1680 и 8 ГБ оперативной памяти.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/samsung_galaxy_a58_miit_certification-news-76072.php",
+   "shop": "/brand/Samsung/",
+   "shopText": "Samsung в каталоге"
+  },
+  {
+   "tag": "Honor",
+   "title": "Планшет Honor X10 Note поступит в продажу в Китае 30 декабря",
+   "text": "У Honor X10 Note экран 7,5 дюйма, слот для SIM-карты с 5G и разговорный динамик, поэтому по нему можно звонить как по смартфону. Внутри Snapdragon 4 Gen 4 и батарея на 9000 мА·ч с зарядкой 45 Вт, цена начинается с 1899 юаней.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/the_honor_tablet_x10_note_is_going_on_sale_before_the_year_ends-news-76063.php",
+   "shop": "/brand/Honor/",
+   "shopText": "Honor в каталоге"
   },
   {
    "tag": "Apple",
@@ -20,24 +45,6 @@
    "shopText": "Apple в каталоге"
   },
   {
-   "tag": "Samsung",
-   "title": "Galaxy S27 Ultra выйдет в пяти цветах, по данным инсайдеров",
-   "text": "Инсайдер Эван Бласс назвал цвета Galaxy S27 Ultra: Aqua Blue, Blue Black, Cream, Pink Vanilla и Raspberry. По его словам, Samsung проведёт презентацию Unpacked в феврале, хотя раньше её ждали в конце января.",
-   "source": "Android Authority",
-   "url": "https://www.androidauthority.com/galaxy-s27-leak-colors-hint-february-launch-3750015/",
-   "shop": "/brand/Samsung/",
-   "shopText": "Samsung в каталоге"
-  },
-  {
-   "tag": "Honor",
-   "title": "Honor назвала дату презентации X90 Pro Max: 4 января",
-   "text": "Honor покажет X90 Pro Max в Китае 4 января 2027 года. По данным инсайдеров, смартфон получит экран 6,96 дюйма, батарею 13 500 мА·ч, зарядку 90 Вт и чип Dimensity 7550 Elite.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/27/ogromnaia-batareia-13-500-mac-90-vt-i-bolsoi-ekran-696-diuima-honor-x90-pro-max-vyxodit-4-ianvaria-2027-goda.html",
-   "shop": "/brand/Honor/",
-   "shopText": "Honor в каталоге"
-  },
-  {
    "tag": "Redmi",
    "title": "Redmi Turbo 6 получит батарею на 9000 мА·ч, по данным инсайдеров",
    "text": "По данным инсайдера Digital Chat Station, у Redmi Turbo 6 будет экран 6,59 дюйма с разрешением 1.5K, чип Snapdragon 7 Gen 4, основная камера на 200 Мп и зарядка 100 Вт. Версии памяти начнутся с 8/256 ГБ, старшая получит 12/512 ГБ.",
@@ -45,15 +52,6 @@
    "url": "https://www.gsmarena.com/redmi_turbo_6_specs_leak-news-76071.php",
    "shop": "/brand/Redmi/",
    "shopText": "Redmi в каталоге"
-  },
-  {
-   "tag": "Huawei",
-   "title": "Huawei начала продавать восстановленные Mate 80 дешевле новых",
-   "text": "С 27 декабря в китайском Huawei Mall продают восстановленные смартфоны линейки Mate 80 по цене от 4199 юаней, это на 1200–2300 юаней ниже новых. На них дают годовую гарантию и 7 дней на возврат без объяснения причин.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/27/kak-novye-no-na-350-desevle-oficialno-vosstanovlennye-smartfony-serii-huawei-mate-80-vysli-v-prodazu-v-kitae-s-bolsoi-skidkoi.html",
-   "shop": "/brand/Huawei/",
-   "shopText": "Huawei в каталоге"
   }
  ]
 }
