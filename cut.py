@@ -11,7 +11,7 @@ def get(u):
     raise x
 S=ort.InferenceSession('model.onnx',providers=['CPUExecutionProvider']); I=S.get_inputs()[0].name
 R_=lambda t:set(sum([list(range(int(a.split('-')[0]),int(a.split('-')[-1])+1)) for a in t.split()],[]))
-PR=R_(''); FA=R_(''); BAR=R_(''); DROP=R_('')
+PR=R_(''); FA=R_(open('nado.txt').read()); BAR=R_(''); DROP=R_('')
 img=lambda a: Image.fromarray((np.clip(a,0,1)*255).astype(np.uint8))
 def mask(rgb):
     x=np.asarray(rgb.resize((1024,1024),Image.LANCZOS),dtype=np.float32)/255
@@ -22,7 +22,7 @@ def work(i,x_):
     g=ImageOps.exif_transpose(Image.open(io.BytesIO(SRC[i]))).convert('RGBA')
     print('RAZMER',i,g.size,flush=True)
     if max(g.size)>2500: g.thumbnail((2500,2500),Image.LANCZOS)
-    A0=np.asarray(g)[:,:,3]; own=(A0<30).mean()>.03 and (np.concatenate([A0[0],A0[-1],A0[:,0],A0[:,-1]])<30).mean()>.5
+    A0=np.asarray(g)[:,:,3]; own=x_ not in FA and (A0<30).mean()>.03 and (np.concatenate([A0[0],A0[-1],A0[:,0],A0[:,-1]])<30).mean()>.5
     w=Image.new('RGBA',g.size,'white'); w.alpha_composite(g); rgb=w.convert('RGB'); a=np.asarray(rgb)
     r=a.max((1,2)); t=0
     while t<len(r)//3 and r[t]<22: t+=1
@@ -67,7 +67,7 @@ def work(i,x_):
     x.save('out/%s.webp'%i,'WEBP',quality=88,alpha_quality=95,method=5); return '%s %s %dx%d'%(k,note,*x.size)
 def _t(*a): raise TimeoutError('dolgo')
 signal.signal(signal.SIGALRM,_t)
-L=[l.split() for l in open('ids.txt')]; N=len(L); MY=list(range(N*n//m,N*(n+1)//m)); SRC={}; cur=None
+L=[l.split() for l in open('ids.txt')]; N=len(L); T_=sorted(FA); MY=T_[n*len(T_)//m:(n+1)*len(T_)//m]; SRC={}; cur=None
 import tarfile
 with open('out/log%d.txt'%n,'w') as f:
     for q in MY:
