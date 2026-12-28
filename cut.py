@@ -6,12 +6,12 @@ Image.MAX_IMAGE_PIXELS=None
 B=os.environ['BASE']; n,m=int(sys.argv[1]),int(sys.argv[2]); os.makedirs('out',exist_ok=True)
 def get(u):
     for t in range(5):
-        try: return urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0'}),timeout=60).read()
+        try: return urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0'}),timeout=300).read()
         except Exception as e: x=e; time.sleep(3*(t+1))
     raise x
 S=ort.InferenceSession('model.onnx',providers=['CPUExecutionProvider']); I=S.get_inputs()[0].name
 R_=lambda t:set(sum([list(range(int(a.split('-')[0]),int(a.split('-')[-1])+1)) for a in t.split()],[]))
-PR=R_(''); FA=R_('61 62 2024 2025 2026 2033 2034 2035 2036'); BAR=R_(''); DROP=R_('')
+PR=R_(''); FA=R_(''); BAR=R_(''); DROP=R_('')
 img=lambda a: Image.fromarray((np.clip(a,0,1)*255).astype(np.uint8))
 def mask(rgb):
     x=np.asarray(rgb.resize((1024,1024),Image.LANCZOS),dtype=np.float32)/255
@@ -19,7 +19,7 @@ def mask(rgb):
     y=S.run(None,{I:x.transpose(2,0,1)[None]})[0][0,0]; y=1/(1+np.exp(-y))
     return np.asarray(img(y).resize(rgb.size,Image.LANCZOS),dtype=np.float32)/255
 def work(i,x_):
-    g=ImageOps.exif_transpose(Image.open(io.BytesIO(get(B+'/src/%s'%i)))).convert('RGBA')
+    g=ImageOps.exif_transpose(Image.open(io.BytesIO(SRC[i]))).convert('RGBA')
     print('RAZMER',i,g.size,flush=True)
     if max(g.size)>2500: g.thumbnail((2500,2500),Image.LANCZOS)
     A0=np.asarray(g)[:,:,3]; own=(A0<30).mean()>.03 and (np.concatenate([A0[0],A0[-1],A0[:,0],A0[:,-1]])<30).mean()>.5
@@ -67,11 +67,14 @@ def work(i,x_):
     x.save('out/%s.webp'%i,'WEBP',quality=88,alpha_quality=95,method=5); return '%s %s %dx%d'%(k,note,*x.size)
 def _t(*a): raise TimeoutError('dolgo')
 signal.signal(signal.SIGALRM,_t)
-L=open('ids.txt').read().split()
+L=[l.split() for l in open('ids.txt')]; N=len(L); MY=list(range(N*n//m,N*(n+1)//m)); SRC={}; cur=None
+import tarfile
 with open('out/log%d.txt'%n,'w') as f:
-    for q in list(map(int,open('nado.txt').read().split()))[n::m]:
+    for q in MY:
+        if L[q][1]!=cur:
+            cur=L[q][1]; w={L[x][0] for x in MY if L[x][1]==cur}; z=tarfile.open(fileobj=io.BytesIO(get(B+'/p%03d.tar'%int(cur)))); SRC={os.path.basename(t.name):z.extractfile(t).read() for t in z if os.path.basename(t.name) in w}; print('tar',cur,len(SRC),flush=True)
         t=time.time()
         signal.alarm(400)
-        try: r=work(L[q],q) if q not in DROP else 'UBRANO'
+        try: r=work(L[q][0],q) if q not in DROP else 'UBRANO'
         except Exception as e: r='OSHIBKA '+repr(e)[:90].replace(B,'')
-        f.write('%d %s %s %.0fs\n'%(q,L[q],r,time.time()-t)); f.flush()
+        signal.alarm(0); f.write('%d %s %s %.0fs\n'%(q,L[q][0],r,time.time()-t)); f.flush()
