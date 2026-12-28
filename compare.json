@@ -1,5 +1,5 @@
 {
- "updated": "21 декабря 2026",
+ "updated": "28 декабря 2026",
  "models": [
   {
    "t": "phone",
@@ -563,6 +563,11 @@
   },
   {
    "t": "phone",
+   "n": "vivo X300 Ultra",
+   "u": "/mobilnye-telefony/smartfony-vivo/vivo-x300-ultra/"
+  },
+  {
+   "t": "phone",
    "n": "vivo X500",
    "u": "/mobilnye-telefony/smartfony-vivo/vivo-x500/"
   },
@@ -823,6 +828,36 @@
   },
   {
    "t": "laptop",
+   "n": "Acer Aspire Go",
+   "u": "/kompyutery-i-noutbuki/noutbuki/noutbuki-acer/acer-aspire-go/"
+  },
+  {
+   "t": "laptop",
+   "n": "Acer Aspire Lite",
+   "u": "/kompyutery-i-noutbuki/noutbuki/noutbuki-acer/acer-aspire-lite/"
+  },
+  {
+   "t": "laptop",
+   "n": "Acer Extensa",
+   "u": "/kompyutery-i-noutbuki/noutbuki/noutbuki-acer/acer-extensa/"
+  },
+  {
+   "t": "laptop",
+   "n": "Acer Nitro V",
+   "u": "/kompyutery-i-noutbuki/noutbuki/noutbuki-acer/acer-nitro-v/"
+  },
+  {
+   "t": "laptop",
+   "n": "Acer Predator",
+   "u": "/kompyutery-i-noutbuki/noutbuki/noutbuki-acer/acer-predator/"
+  },
+  {
+   "t": "laptop",
+   "n": "Acer Swift Edge",
+   "u": "/kompyutery-i-noutbuki/noutbuki/noutbuki-acer/acer-swift-edge/"
+  },
+  {
+   "t": "laptop",
    "n": "Apple MacBook Neo",
    "u": "/kompyutery-i-noutbuki/noutbuki/noutbuki-apple/macbook-neo/"
   },
@@ -883,8 +918,23 @@
   },
   {
    "t": "laptop",
-   "n": "Ноутбуки Honor",
-   "u": "/kompyutery-i-noutbuki/noutbuki/noutbuki-honor/"
+   "n": "Honor MagicBook X",
+   "u": "/kompyutery-i-noutbuki/noutbuki/noutbuki-honor/honor-magicbook-x/"
+  },
+  {
+   "t": "laptop",
+   "n": "Honor MagicBook 16",
+   "u": "/kompyutery-i-noutbuki/noutbuki/noutbuki-honor/honor-magicbook/"
+  },
+  {
+   "t": "laptop",
+   "n": "Honor MagicBook Art",
+   "u": "/kompyutery-i-noutbuki/noutbuki/noutbuki-honor/honor-magicbook-art/"
+  },
+  {
+   "t": "laptop",
+   "n": "Honor MagicBook Pro",
+   "u": "/kompyutery-i-noutbuki/noutbuki/noutbuki-honor/honor-magicbook-pro/"
   },
   {
    "t": "laptop",
@@ -1292,6 +1342,16 @@
    "u": "/tv-audio-i-video/tv-pristavki/apple-tv/"
   },
   {
+   "t": "tv",
+   "n": "Проекторы",
+   "u": "/tv-audio-i-video/proektory/"
+  },
+  {
+   "t": "tv",
+   "n": "Телевизоры",
+   "u": "/tv-audio-i-video/televizory/"
+  },
+  {
    "t": "console",
    "n": "Nintendo",
    "u": "/konsoli/nintendo/"
@@ -1308,8 +1368,8 @@
   },
   {
    "t": "console",
-   "n": "Steam Deck",
-   "u": "/konsoli/steam-deck/"
+   "n": "Valve Steam Deck",
+   "u": "/konsoli/valve-steam-deck/"
   },
   {
    "t": "console",
@@ -1373,6 +1433,24 @@
    "b_who": "тем, кто много снимает на дальний зум и не хочет заряжать телефон каждый вечер"
   },
   {
+   "a": "/mobilnye-telefony/smartfony-vivo/vivo-x300-ultra/",
+   "b": "/mobilnye-telefony/smartfony-xiaomi/17-ultra/",
+   "title": "vivo X300 Ultra vs Xiaomi 17 Ultra",
+   "verdict": "Два камерофона на Snapdragon 8 Elite Gen 5. У vivo X300 Ultra основная камера и перископ по 200 Мп, а экран чётче и быстрее: 3168×1440 на 144 Гц. Xiaomi 17 Ultra легче на 8 г, держит батарею на 6800 мА·ч и снимает в фирменных стилях Leica.",
+   "a_pros": [
+    "основная камера и перископ по 200 Мп, оптический зум 3,7x",
+    "экран 6,82 дюйма 3168×1440, до 144 Гц и 4500 нит",
+    "проводная зарядка 100 Вт и беспроводная 40 Вт"
+   ],
+   "b_pros": [
+    "аккумулятор 6800 мА·ч против 6600",
+    "экран крупнее, 6,9 дюйма, а вес меньше: 224 г против 232 г",
+    "оптический зум 3x и 4,3x, стили съёмки Leica"
+   ],
+   "a_who": "тем, кто снимает на зум и хочет самый чёткий экран",
+   "b_who": "тем, кому важны автономность и цвет снимков в духе Leica"
+  },
+  {
    "a": "/mobilnye-telefony/smartfony-vivo/vivo-x500-pro/",
    "b": "/mobilnye-telefony/smartfony-xiaomi/xiaomi-18-pro/",
    "title": "vivo X500 Pro vs Xiaomi 18 Pro",
@@ -1407,24 +1485,6 @@
    ],
    "a_who": "тем, кто снимает на зум и хочет «чистый» Android",
    "b_who": "тем, кому важен лёгкий телефон и цена"
-  },
-  {
-   "a": "/mobilnye-telefony/smartfony-oneplus/15/",
-   "b": "/mobilnye-telefony/smartfony-samsung/galaxy-s26-plus/",
-   "title": "OnePlus 15 vs Galaxy S26+",
-   "verdict": "Стоят почти одинаково, но устроены по-разному. OnePlus 15 сделан на выносливость: аккумулятор 7300 мА·ч и Snapdragon 8 Elite Gen 5. Galaxy S26+ легче, ярче экраном и с более долгой поддержкой.",
-   "a_pros": [
-    "аккумулятор 7300 мА·ч против 4900",
-    "Snapdragon 8 Elite Gen 5",
-    "оптический зум 3,5x"
-   ],
-   "b_pros": [
-    "легче: 190 г против 215 г",
-    "экран ярче: 2600 нит против 1800",
-    "долгая поддержка обновлениями Samsung"
-   ],
-   "a_who": "тем, кто много играет и далеко от розетки",
-   "b_who": "тем, кому нужен лёгкий флагман на каждый день"
   },
   {
    "a": "/mobilnye-telefony/smartfony-poco/poco-f9-ultra/",
