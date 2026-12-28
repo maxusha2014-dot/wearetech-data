@@ -1,5 +1,5 @@
 {
- "updated": "27 декабря 2026, 17:55",
+ "updated": "28 декабря 2026, 08:54",
  "items": [
   {
    "tag": "Рынок",
@@ -11,6 +11,24 @@
    "shopText": "Смартфоны в каталоге"
   },
   {
+   "tag": "Apple",
+   "title": "iPhone 18 и iPhone 18e могут представить 1 марта 2027 года",
+   "text": "По прогнозу Forbes, Apple покажет iPhone 18 и iPhone 18e 1 марта, а продажи начнутся 12 марта 2027 года. По данным инсайдеров, массовое производство смартфонов стартует в первую неделю января.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/28/apple-zapuskaet-iphone-18-i-iphone-18e-v-proizvodstvo-oficialnaia-premera-1-marta-2027-goda.html",
+   "shop": "/brand/Apple/",
+   "shopText": "Apple в каталоге"
+  },
+  {
+   "tag": "Samsung",
+   "title": "Galaxy S27 Ultra выйдет в пяти цветах, по данным инсайдеров",
+   "text": "Инсайдер Эван Бласс назвал цвета Galaxy S27 Ultra: Aqua Blue, Blue Black, Cream, Pink Vanilla и Raspberry. По его словам, Samsung проведёт презентацию Unpacked в феврале, хотя раньше её ждали в конце января.",
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/galaxy-s27-leak-colors-hint-february-launch-3750015/",
+   "shop": "/brand/Samsung/",
+   "shopText": "Samsung в каталоге"
+  },
+  {
    "tag": "Honor",
    "title": "Honor назвала дату презентации X90 Pro Max: 4 января",
    "text": "Honor покажет X90 Pro Max в Китае 4 января 2027 года. По данным инсайдеров, смартфон получит экран 6,96 дюйма, батарею 13 500 мА·ч, зарядку 90 Вт и чип Dimensity 7550 Elite.",
@@ -20,6 +38,15 @@
    "shopText": "Honor в каталоге"
   },
   {
+   "tag": "Redmi",
+   "title": "Redmi Turbo 6 получит батарею на 9000 мА·ч, по данным инсайдеров",
+   "text": "По данным инсайдера Digital Chat Station, у Redmi Turbo 6 будет экран 6,59 дюйма с разрешением 1.5K, чип Snapdragon 7 Gen 4, основная камера на 200 Мп и зарядка 100 Вт. Версии памяти начнутся с 8/256 ГБ, старшая получит 12/512 ГБ.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/redmi_turbo_6_specs_leak-news-76071.php",
+   "shop": "/brand/Redmi/",
+   "shopText": "Redmi в каталоге"
+  },
+  {
    "tag": "Huawei",
    "title": "Huawei начала продавать восстановленные Mate 80 дешевле новых",
    "text": "С 27 декабря в китайском Huawei Mall продают восстановленные смартфоны линейки Mate 80 по цене от 4199 юаней, это на 1200–2300 юаней ниже новых. На них дают годовую гарантию и 7 дней на возврат без объяснения причин.",
@@ -27,33 +54,6 @@
    "url": "https://www.ixbt.com/news/2026/12/27/kak-novye-no-na-350-desevle-oficialno-vosstanovlennye-smartfony-serii-huawei-mate-80-vysli-v-prodazu-v-kitae-s-bolsoi-skidkoi.html",
    "shop": "/brand/Huawei/",
    "shopText": "Huawei в каталоге"
-  },
-  {
-   "tag": "Sony",
-   "title": "Аналитик Omdia ждёт, что Sony будет продавать PS6 в убыток",
-   "text": "Джеймс Маквиртер из Omdia в интервью журналу Edge предположил, что Sony частично возьмёт на себя стоимость производства PlayStation 6, чтобы удержать розничную цену. Причина в подорожании чипов памяти и накопителей.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/27/playstation-6-ne-udarit-po-koselku-sony-budet-prodavat-novuiu-konsol-sebe-v-ubytok-radi-uderzaniia-igrokov-po-prognozu-omdia.html",
-   "shop": "/konsoli/",
-   "shopText": "Консоли в каталоге"
-  },
-  {
-   "tag": "Samsung",
-   "title": "Раскрыты характеристики всей линейки Galaxy S27, по данным инсайдеров",
-   "text": "По данным инсайдеров, Galaxy S27 и S27+ повторят прошлогодние модели, но перейдут на Exynos 2700, а S27+ потеряет чип UWB. Galaxy S27 Ultra получит Snapdragon 8 Elite Extreme Gen 6 for Galaxy и телевик 5x, а модуль 3x и лазерный автофокус уберут. Презентацию ждут в конце января или начале февраля.",
-   "source": "GSMArena",
-   "url": "https://www.gsmarena.com/new_leak_confirms_galaxy_s27_s27_s27_pro_and_s27_ultra_specs-news-76060.php",
-   "shop": "/brand/Samsung/",
-   "shopText": "Samsung в каталоге"
-  },
-  {
-   "tag": "Рынок",
-   "title": "Goldman Sachs ждёт подорожания ноутбуков и смартфонов в 2027 году",
-   "text": "Из-за спроса дата-центров для ИИ чипы памяти за год подорожали примерно на 300%. Goldman Sachs прогнозирует, что к концу 2027 года компьютеры подорожают ещё на 10%, а смартфоны на 5%.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/26/desevyx-pk-i-smartfonov-bolse-ne-budet-goldman-sachs-predskazal-novyi-skacok-cen-posle-podorozaniia-pamiati-na-300.html",
-   "shop": "/kompyutery-i-noutbuki/",
-   "shopText": "Ноутбуки в каталоге"
   }
  ]
 }
