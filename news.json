@@ -1,14 +1,30 @@
 {
- "updated": "29 декабря 2026, 08:54",
+ "updated": "29 декабря 2026, 17:54",
  "items": [
   {
-   "tag": "Honor",
-   "title": "Honor X90 Pro Max с батареей на 13 500 мА·ч покажут 4 января",
-   "text": "Honor открыла предзаказ на X90 Pro Max в Китае, презентация пройдёт 4 января 2027 года. У смартфона экран 6,96 дюйма с соотношением сторон 18,8:9 и кремний-углеродный аккумулятор на 13 500 мА·ч, по данным инсайдеров внутри будет Dimensity 7550 Elite и зарядка 90 Вт.",
+   "tag": "Samsung",
+   "title": "Galaxy S27 Ultra может стоить $1499, анонс ожидают в феврале",
+   "text": "По данным инсайдеров, Samsung оценит Galaxy S27 в $999, S27+ в $1199, S27 Pro в $1399 и S27 Ultra в $1499. Ultra получит Snapdragon 8 Elite Extreme Gen 6, экран 6,9 дюйма и батарею на 5700 мА·ч, а остальные модели перейдут на Exynos 2700.",
    "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/28/ogromnaia-batareia-13-500-mac-90-vt-i-bolsoi-ekran-696-diuima-honor-x90-pro-max-vpervye-pokazali-licom.html",
-   "shop": "/brand/Honor/",
-   "shopText": "Honor в каталоге"
+   "url": "https://www.ixbt.com/news/2026/12/28/kamera-200-mp-zariadka-60-vt-i-ekran-2k-raskryty-podrobnye-xarakteristiki-i-ceny-galaxy-s27-galaxy-s27-galaxy-s27-pro-i-galaxy-s27-ultra.html",
+   "shop": "/brand/Samsung/",
+   "shopText": "Samsung в каталоге"
+  },
+  {
+   "tag": "Huawei",
+   "title": "Huawei открыла предзаказ на nova 17, премьера пройдёт 5 января",
+   "text": "Заказать nova 17 и широкоэкранный nova 17 View уже можно в китайском магазине VMall, базовая модель выйдет в версиях 12/256 и 12/512 ГБ. По данным инсайдеров, nova 17 получит Kirin 9010S и батарею на 7200 мА·ч, а у nova 17 View будут Kirin 9015S и 7000 мА·ч.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/huawei_nova_17_design_officially_revealed_as_preorders_go_live-news-76090.php",
+   "shop": "/brand/Huawei/",
+   "shopText": "Huawei в каталоге"
+  },
+  {
+   "tag": "Рынок",
+   "title": "С 1 января зарубежные интернет-покупки облагаются НДС 22%",
+   "text": "Налог распространяется и на посылки дешевле 200 евро, которые раньше от него освобождались. Платить НДС будет иностранный продавец или маркетплейс, через который сделан заказ.",
+   "source": "Ведомости",
+   "url": "https://www.vedomosti.ru/society/articles/2026/12/27/1423214-chto-izmenitsya-v-yanvare"
   },
   {
    "tag": "Рынок",
@@ -20,31 +36,13 @@
    "shopText": "Смартфоны в каталоге"
   },
   {
-   "tag": "Redmi",
-   "title": "Redmi A8 Pro 5G выйдет 11 января на чипе Snapdragon",
-   "text": "Xiaomi назначила премьеру Redmi A8 Pro 5G в Индии на 11 января. Модель перейдёт на процессор Qualcomm Snapdragon, у предшественника A7 Pro 5G стояли Unisoc T8300 и батарея на 6300 мА·ч.",
-   "source": "GSMArena",
-   "url": "https://www.gsmarena.com/redmi_starts_teasing_the_a8_pro_5g_heres_when_it_will_launch-news-76082.php",
-   "shop": "/brand/Redmi/",
-   "shopText": "Redmi в каталоге"
-  },
-  {
-   "tag": "Samsung",
-   "title": "Galaxy Z Fold9 может вернуть поддержку S Pen",
-   "text": "В коде Samsung Notes версии 4.4.51.9 нашлась модель F98, которую связывают с Galaxy Z Fold9, в списке устройств с поддержкой S Pen. Samsung убрала стилус начиная с Galaxy Z Fold7, а выход Fold9 ожидают в июле 2027 года.",
-   "source": "9to5Google",
-   "url": "https://9to5google.com/2026/12/28/galaxy-z-fold-9-seems-likely-to-revive-s-pen-support-samsung-app-hints/",
-   "shop": "/brand/Samsung/",
-   "shopText": "Samsung в каталоге"
-  },
-  {
-   "tag": "Samsung",
-   "title": "Samsung готовит первые полноразмерные наушники Galaxy Studio",
-   "text": "В сеть попали изображения Galaxy Studio и спортивных наушников Galaxy Buds Active с заушными дужками, обе модели уже прошли сертификацию Bluetooth SIG. По данным инсайдеров, Galaxy Studio получат аккумулятор на 870 мА·ч и шумоподавление, а анонс ожидают вместе с Galaxy S27.",
-   "source": "GSMArena",
-   "url": "https://www.gsmarena.com/samsungs_first_overear_headphones_and_earhook_earbuds_leak_in_images-news-76085.php",
-   "shop": "/tv-audio-i-video/naushniki/",
-   "shopText": "Наушники в каталоге"
+   "tag": "Honor",
+   "title": "Honor X90 Pro Max с батареей на 13 500 мА·ч покажут 4 января",
+   "text": "Honor открыла предзаказ на X90 Pro Max в Китае, презентация пройдёт 4 января 2027 года. У смартфона экран 6,96 дюйма с соотношением сторон 18,8:9 и кремний-углеродный аккумулятор на 13 500 мА·ч, по данным инсайдеров внутри будет Dimensity 7550 Elite и зарядка 90 Вт.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/28/ogromnaia-batareia-13-500-mac-90-vt-i-bolsoi-ekran-696-diuima-honor-x90-pro-max-vpervye-pokazali-licom.html",
+   "shop": "/brand/Honor/",
+   "shopText": "Honor в каталоге"
   },
   {
    "tag": "Apple",
