@@ -1,12 +1,14 @@
 {
- "updated": "28 декабря 2026, 17:56",
+ "updated": "29 декабря 2026, 08:54",
  "items": [
   {
-   "tag": "Рынок",
-   "title": "С 1 января покупки у зарубежных продавцов обложат НДС 22%",
-   "text": "НДС начнут брать с товаров из-за пределов ЕАЭС, купленных онлайн, в том числе у иностранных продавцов на маркетплейсах. Для заказов дороже 200 евро пошлину будут считать как 5% от всей цены вместо 15% от суммы сверх порога, если к этому сроку вступят в силу поправки в Таможенный кодекс ЕАЭС.",
-   "source": "Российская газета",
-   "url": "https://rg.ru/2026/12/28/na-skolko-podorozhaet-elektronika-v-2027-godu-tri-glavnyh-faktora.html"
+   "tag": "Honor",
+   "title": "Honor X90 Pro Max с батареей на 13 500 мА·ч покажут 4 января",
+   "text": "Honor открыла предзаказ на X90 Pro Max в Китае, презентация пройдёт 4 января 2027 года. У смартфона экран 6,96 дюйма с соотношением сторон 18,8:9 и кремний-углеродный аккумулятор на 13 500 мА·ч, по данным инсайдеров внутри будет Dimensity 7550 Elite и зарядка 90 Вт.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/28/ogromnaia-batareia-13-500-mac-90-vt-i-bolsoi-ekran-696-diuima-honor-x90-pro-max-vpervye-pokazali-licom.html",
+   "shop": "/brand/Honor/",
+   "shopText": "Honor в каталоге"
   },
   {
    "tag": "Рынок",
@@ -18,22 +20,31 @@
    "shopText": "Смартфоны в каталоге"
   },
   {
-   "tag": "Samsung",
-   "title": "Galaxy A58 прошёл сертификацию MIIT в Китае",
-   "text": "В базе китайского регулятора MIIT появилась модель SM-A5860 с поддержкой 5G. По более ранним записям 3C и Geekbench, Galaxy A58 получит зарядку 45 Вт, чип Exynos 1680 и 8 ГБ оперативной памяти.",
+   "tag": "Redmi",
+   "title": "Redmi A8 Pro 5G выйдет 11 января на чипе Snapdragon",
+   "text": "Xiaomi назначила премьеру Redmi A8 Pro 5G в Индии на 11 января. Модель перейдёт на процессор Qualcomm Snapdragon, у предшественника A7 Pro 5G стояли Unisoc T8300 и батарея на 6300 мА·ч.",
    "source": "GSMArena",
-   "url": "https://www.gsmarena.com/samsung_galaxy_a58_miit_certification-news-76072.php",
+   "url": "https://www.gsmarena.com/redmi_starts_teasing_the_a8_pro_5g_heres_when_it_will_launch-news-76082.php",
+   "shop": "/brand/Redmi/",
+   "shopText": "Redmi в каталоге"
+  },
+  {
+   "tag": "Samsung",
+   "title": "Galaxy Z Fold9 может вернуть поддержку S Pen",
+   "text": "В коде Samsung Notes версии 4.4.51.9 нашлась модель F98, которую связывают с Galaxy Z Fold9, в списке устройств с поддержкой S Pen. Samsung убрала стилус начиная с Galaxy Z Fold7, а выход Fold9 ожидают в июле 2027 года.",
+   "source": "9to5Google",
+   "url": "https://9to5google.com/2026/12/28/galaxy-z-fold-9-seems-likely-to-revive-s-pen-support-samsung-app-hints/",
    "shop": "/brand/Samsung/",
    "shopText": "Samsung в каталоге"
   },
   {
-   "tag": "Honor",
-   "title": "Планшет Honor X10 Note поступит в продажу в Китае 30 декабря",
-   "text": "У Honor X10 Note экран 7,5 дюйма, слот для SIM-карты с 5G и разговорный динамик, поэтому по нему можно звонить как по смартфону. Внутри Snapdragon 4 Gen 4 и батарея на 9000 мА·ч с зарядкой 45 Вт, цена начинается с 1899 юаней.",
+   "tag": "Samsung",
+   "title": "Samsung готовит первые полноразмерные наушники Galaxy Studio",
+   "text": "В сеть попали изображения Galaxy Studio и спортивных наушников Galaxy Buds Active с заушными дужками, обе модели уже прошли сертификацию Bluetooth SIG. По данным инсайдеров, Galaxy Studio получат аккумулятор на 870 мА·ч и шумоподавление, а анонс ожидают вместе с Galaxy S27.",
    "source": "GSMArena",
-   "url": "https://www.gsmarena.com/the_honor_tablet_x10_note_is_going_on_sale_before_the_year_ends-news-76063.php",
-   "shop": "/brand/Honor/",
-   "shopText": "Honor в каталоге"
+   "url": "https://www.gsmarena.com/samsungs_first_overear_headphones_and_earhook_earbuds_leak_in_images-news-76085.php",
+   "shop": "/tv-audio-i-video/naushniki/",
+   "shopText": "Наушники в каталоге"
   },
   {
    "tag": "Apple",
@@ -43,15 +54,6 @@
    "url": "https://www.ixbt.com/news/2026/12/28/apple-zapuskaet-iphone-18-i-iphone-18e-v-proizvodstvo-oficialnaia-premera-1-marta-2027-goda.html",
    "shop": "/brand/Apple/",
    "shopText": "Apple в каталоге"
-  },
-  {
-   "tag": "Redmi",
-   "title": "Redmi Turbo 6 получит батарею на 9000 мА·ч, по данным инсайдеров",
-   "text": "По данным инсайдера Digital Chat Station, у Redmi Turbo 6 будет экран 6,59 дюйма с разрешением 1.5K, чип Snapdragon 7 Gen 4, основная камера на 200 Мп и зарядка 100 Вт. Версии памяти начнутся с 8/256 ГБ, старшая получит 12/512 ГБ.",
-   "source": "GSMArena",
-   "url": "https://www.gsmarena.com/redmi_turbo_6_specs_leak-news-76071.php",
-   "shop": "/brand/Redmi/",
-   "shopText": "Redmi в каталоге"
   }
  ]
 }
