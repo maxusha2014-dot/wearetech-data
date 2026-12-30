@@ -1,12 +1,30 @@
 {
- "updated": "30 декабря 2026, 08:54",
+ "updated": "30 декабря 2026, 18:05",
  "items": [
+  {
+   "tag": "Google",
+   "title": "Google убирает функцию Camera Coach со смартфонов Pixel",
+   "text": "Подсказки для съёмки Camera Coach появились в 2025 году вместе с Pixel 10, теперь Google их отключает. По данным Android Authority, функцией пользовалось слишком мало владельцев.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "shop": "/brand/Google/",
+   "shopText": "Google в каталоге"
+  },
   {
    "tag": "Apple",
    "title": "iPhone 18, iPhone 18e и iPhone Air 2 могут выйти одновременно",
    "text": "По данным инсайдеров, Apple представит три смартфона на одном мероприятии, а поставки начнутся 10 марта 2027 года. Срок могут сдвинуть: ранее сообщалось о переносе старта сборки iPhone 18 на конец марта.",
    "source": "iXBT",
    "url": "https://www.ixbt.com/news/2026/12/30/apple-narusit-mnogoletniuiu-tradiciiu-radi-novoi-strategii-srazu-tri-smartfona-iphone-18-18e-i-air-2-dolzny-predstavit-odnovremenno.html",
+   "shop": "/brand/Apple/",
+   "shopText": "Apple в каталоге"
+  },
+  {
+   "tag": "Apple",
+   "title": "iPhone 20 Pro получит OLED-панели Samsung нового поколения",
+   "text": "По данным инсайдеров, на которых ссылается The Elec, Apple предварительно одобрила материалы Samsung Display поколения M17 для iPhone 20 Pro. Сейчас в iPhone 18 Pro используются панели поколения M16.",
+   "source": "GSMArena",
+   "url": "https://m.gsmarena.com/the_elec_the_iphone_20_pro_models_will_use_next_gen_samsung_displays-amp-76103.php",
    "shop": "/brand/Apple/",
    "shopText": "Apple в каталоге"
   },
@@ -18,24 +36,6 @@
    "url": "https://www.gsmarena.com/the_honor_tablet_x10_note_is_going_on_sale_before_the_year_ends-news-76063.php",
    "shop": "/brand/Honor/",
    "shopText": "Honor в каталоге"
-  },
-  {
-   "tag": "Redmi",
-   "title": "Redmi A8 Pro 5G представят 11 января",
-   "text": "Xiaomi подтвердила дату премьеры Redmi A8 Pro 5G в Индии. Смартфон получит процессор Snapdragon и три цвета корпуса, цены и характеристики объявят в день запуска.",
-   "source": "FoneArena",
-   "url": "https://www.fonearena.com/blog/499431/redmi-a8-pro-5g-india-launch-date.html",
-   "shop": "/brand/Redmi/",
-   "shopText": "Redmi в каталоге"
-  },
-  {
-   "tag": "Samsung",
-   "title": "Появились изображения наушников Galaxy Studio и Galaxy Buds Active",
-   "text": "Galaxy Studio станут первыми полноразмерными наушниками Samsung, а Buds Active получат крепление за ухо. По данным инсайдеров, обе модели покажут на Galaxy Unpacked вместе с серией Galaxy S27.",
-   "source": "GSMArena",
-   "url": "https://www.gsmarena.com/samsungs_first_overear_headphones_and_earhook_earbuds_leak_in_images-news-76085.php",
-   "shop": "/tv-audio-i-video/naushniki/",
-   "shopText": "Наушники в каталоге"
   },
   {
    "tag": "Huawei",
