@@ -1,14 +1,41 @@
 {
- "updated": "29 декабря 2026, 17:54",
+ "updated": "30 декабря 2026, 08:54",
  "items": [
   {
-   "tag": "Samsung",
-   "title": "Galaxy S27 Ultra может стоить $1499, анонс ожидают в феврале",
-   "text": "По данным инсайдеров, Samsung оценит Galaxy S27 в $999, S27+ в $1199, S27 Pro в $1399 и S27 Ultra в $1499. Ultra получит Snapdragon 8 Elite Extreme Gen 6, экран 6,9 дюйма и батарею на 5700 мА·ч, а остальные модели перейдут на Exynos 2700.",
+   "tag": "Apple",
+   "title": "iPhone 18, iPhone 18e и iPhone Air 2 могут выйти одновременно",
+   "text": "По данным инсайдеров, Apple представит три смартфона на одном мероприятии, а поставки начнутся 10 марта 2027 года. Срок могут сдвинуть: ранее сообщалось о переносе старта сборки iPhone 18 на конец марта.",
    "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/28/kamera-200-mp-zariadka-60-vt-i-ekran-2k-raskryty-podrobnye-xarakteristiki-i-ceny-galaxy-s27-galaxy-s27-galaxy-s27-pro-i-galaxy-s27-ultra.html",
-   "shop": "/brand/Samsung/",
-   "shopText": "Samsung в каталоге"
+   "url": "https://www.ixbt.com/news/2026/12/30/apple-narusit-mnogoletniuiu-tradiciiu-radi-novoi-strategii-srazu-tri-smartfona-iphone-18-18e-i-air-2-dolzny-predstavit-odnovremenno.html",
+   "shop": "/brand/Apple/",
+   "shopText": "Apple в каталоге"
+  },
+  {
+   "tag": "Honor",
+   "title": "Honor X10 Note с экраном 7,5 дюйма поступает в продажу в Китае",
+   "text": "Продажи стартуют 30 декабря, версия 6/128 ГБ стоит 1899 юаней. У X10 Note экран 120 Гц, поддержка 5G и двух SIM-карт, аккумулятор на 9000 мА·ч с зарядкой 45 Вт.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/the_honor_tablet_x10_note_is_going_on_sale_before_the_year_ends-news-76063.php",
+   "shop": "/brand/Honor/",
+   "shopText": "Honor в каталоге"
+  },
+  {
+   "tag": "Redmi",
+   "title": "Redmi A8 Pro 5G представят 11 января",
+   "text": "Xiaomi подтвердила дату премьеры Redmi A8 Pro 5G в Индии. Смартфон получит процессор Snapdragon и три цвета корпуса, цены и характеристики объявят в день запуска.",
+   "source": "FoneArena",
+   "url": "https://www.fonearena.com/blog/499431/redmi-a8-pro-5g-india-launch-date.html",
+   "shop": "/brand/Redmi/",
+   "shopText": "Redmi в каталоге"
+  },
+  {
+   "tag": "Samsung",
+   "title": "Появились изображения наушников Galaxy Studio и Galaxy Buds Active",
+   "text": "Galaxy Studio станут первыми полноразмерными наушниками Samsung, а Buds Active получат крепление за ухо. По данным инсайдеров, обе модели покажут на Galaxy Unpacked вместе с серией Galaxy S27.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/samsungs_first_overear_headphones_and_earhook_earbuds_leak_in_images-news-76085.php",
+   "shop": "/tv-audio-i-video/naushniki/",
+   "shopText": "Наушники в каталоге"
   },
   {
    "tag": "Huawei",
@@ -21,37 +48,12 @@
   },
   {
    "tag": "Рынок",
-   "title": "С 1 января зарубежные интернет-покупки облагаются НДС 22%",
-   "text": "Налог распространяется и на посылки дешевле 200 евро, которые раньше от него освобождались. Платить НДС будет иностранный продавец или маркетплейс, через который сделан заказ.",
-   "source": "Ведомости",
-   "url": "https://www.vedomosti.ru/society/articles/2026/12/27/1423214-chto-izmenitsya-v-yanvare"
-  },
-  {
-   "tag": "Рынок",
    "title": "С 27 декабря в России начали взимать технологический сбор",
    "text": "Базовая ставка составляет 373 рубля за смартфон и 746 рублей за ноутбук, а для моделей с данными в системе маркировки она снижается на треть. Ассоциация торговых компаний ждёт роста цен на эту технику на 1–10%.",
    "source": "Коммерсантъ",
    "url": "https://www.kommersant.ru/doc/9146173",
    "shop": "/mobilnye-telefony/",
    "shopText": "Смартфоны в каталоге"
-  },
-  {
-   "tag": "Honor",
-   "title": "Honor X90 Pro Max с батареей на 13 500 мА·ч покажут 4 января",
-   "text": "Honor открыла предзаказ на X90 Pro Max в Китае, презентация пройдёт 4 января 2027 года. У смартфона экран 6,96 дюйма с соотношением сторон 18,8:9 и кремний-углеродный аккумулятор на 13 500 мА·ч, по данным инсайдеров внутри будет Dimensity 7550 Elite и зарядка 90 Вт.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/28/ogromnaia-batareia-13-500-mac-90-vt-i-bolsoi-ekran-696-diuima-honor-x90-pro-max-vpervye-pokazali-licom.html",
-   "shop": "/brand/Honor/",
-   "shopText": "Honor в каталоге"
-  },
-  {
-   "tag": "Apple",
-   "title": "iPhone 18 и iPhone 18e могут представить 1 марта 2027 года",
-   "text": "По прогнозу Forbes, Apple покажет iPhone 18 и iPhone 18e 1 марта, а продажи начнутся 12 марта 2027 года. По данным инсайдеров, массовое производство смартфонов стартует в первую неделю января.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/28/apple-zapuskaet-iphone-18-i-iphone-18e-v-proizvodstvo-oficialnaia-premera-1-marta-2027-goda.html",
-   "shop": "/brand/Apple/",
-   "shopText": "Apple в каталоге"
   }
  ]
 }
