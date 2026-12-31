@@ -1,5 +1,5 @@
 {
- "updated": "31 декабря 2026, 08:59",
+ "updated": "31 декабря 2026, 10:43",
  "items": [
   {
    "tag": "Huawei",
@@ -18,6 +18,13 @@
    "url": "https://www.ixbt.com/news/2026/12/31/ocerednoi-bag-v-galaxy-s26-ultra-nekotorye-smartfony-nepravilno-otobrazaiut-statistiku-rasxoda-batarei-samsung-priznala-problemu.html",
    "shop": "/brand/Samsung/",
    "shopText": "Samsung в каталоге"
+  },
+  {
+   "tag": "Рынок",
+   "title": "Память для смартфонов в начале 2027 года подорожает до 21%",
+   "text": "По прогнозу SigmaIntell, в первом квартале 2027 года контрактные цены на мобильную DRAM вырастут до 21%, а флеш-память UFS 3.1 на 256 ГБ подешевеет на 8%. Производители переводят мощности на память для серверов ИИ, а на флеш-память снижается спрос.",
+   "source": "3DNews",
+   "url": "https://3dnews.ru/1153297/pamyat-dlya-smartfonov-poshla-vraznos-operativnaya-podorogaet-na-21-a-fleshpamyat-podesheveet"
   },
   {
    "tag": "Android",
@@ -45,15 +52,6 @@
    "url": "https://www.kommersant.ru/doc/9146173",
    "shop": "/mobilnye-telefony/",
    "shopText": "Смартфоны в каталоге"
-  },
-  {
-   "tag": "Honor",
-   "title": "Honor X10 Note с экраном 7,5 дюйма поступает в продажу в Китае",
-   "text": "Продажи стартуют 30 декабря, версия 6/128 ГБ стоит 1899 юаней. У X10 Note экран 120 Гц, поддержка 5G и двух SIM-карт, аккумулятор на 9000 мА·ч с зарядкой 45 Вт.",
-   "source": "GSMArena",
-   "url": "https://www.gsmarena.com/the_honor_tablet_x10_note_is_going_on_sale_before_the_year_ends-news-76063.php",
-   "shop": "/brand/Honor/",
-   "shopText": "Honor в каталоге"
   }
  ]
 }
