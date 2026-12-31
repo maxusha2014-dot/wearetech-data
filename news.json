@@ -1,12 +1,30 @@
 {
- "updated": "30 декабря 2026, 19:15",
+ "updated": "31 декабря 2026, 08:59",
  "items": [
   {
-   "tag": "Google",
-   "title": "Google отключит Camera Coach на смартфонах Pixel 31 января",
-   "text": "Подсказки для съёмки Camera Coach появились в 2025 году вместе с Pixel 10, а 31 января 2027 года их уберут из приложения камеры на Pixel 10, 10a и 11. Google объяснила решение тем, что функцией пользовались редко.",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "tag": "Huawei",
+   "title": "Huawei показала nova 17 Super Edition с батареей на 12 100 мА·ч",
+   "text": "Huawei опубликовала первое официальное изображение смартфона и открыла предзаказ в Китае. Аккумулятор на 12 100 мА·ч стал самым ёмким в телефонах компании, а премьера серии nova 17 назначена на 5 января 2027 года.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/31/huawei-ustanovila-v-smartfon-rekordnuiu-batareiu-12-100-mac-opublikovano-pervoe-oficialnoe-izobrazenie-nova-17-super-edition.html",
+   "shop": "/brand/Huawei/",
+   "shopText": "Huawei в каталоге"
+  },
+  {
+   "tag": "Samsung",
+   "title": "Samsung признала сбой статистики батареи на части Galaxy S26 Ultra",
+   "text": "После обновления до One UI 9 инструмент Battery Tracker на некоторых Galaxy S26 Ultra показывает «нет данных» вместо расхода заряда по приложениям. Samsung нашла причину и обещает исправление в одном из следующих обновлений приложения, срок не назван.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/12/31/ocerednoi-bag-v-galaxy-s26-ultra-nekotorye-smartfony-nepravilno-otobrazaiut-statistiku-rasxoda-batarei-samsung-priznala-problemu.html",
+   "shop": "/brand/Samsung/",
+   "shopText": "Samsung в каталоге"
+  },
+  {
+   "tag": "Android",
+   "title": "В коде Android 18 нашли функцию одного номера на двух смартфонах",
+   "text": "Android Authority обнаружила в бета-версии Android 18 функцию Fast Switch: номер работает на одном телефоне, а на втором звонки, SMS и мобильный интернет ограничиваются. Чтобы перенести номер обратно, достаточно заблокировать и разблокировать устройство. Google функцию пока не анонсировала.",
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/android-18-fast-switch-multi-device-handling-teardown-3749271/",
    "shop": "/brand/Google/",
    "shopText": "Google в каталоге"
   },
@@ -20,13 +38,13 @@
    "shopText": "Apple в каталоге"
   },
   {
-   "tag": "Apple",
-   "title": "iPhone 20 Pro может получить OLED-панели Samsung поколения M17",
-   "text": "По данным инсайдеров, на которых ссылается The Elec, Apple одобрила материалы Samsung Display поколения M17 для iPhone 20 Pro, а массовое производство панелей ожидается в мае или июне 2027 года. В iPhone 18 Pro используется предыдущее поколение M16.",
-   "source": "GSMArena",
-   "url": "https://www.gsmarena.com/the_elec_the_iphone_20_pro_models_will_use_next_gen_samsung_displays-news-76103.php",
-   "shop": "/brand/Apple/",
-   "shopText": "Apple в каталоге"
+   "tag": "Рынок",
+   "title": "С 27 декабря в России начали взимать технологический сбор",
+   "text": "Базовая ставка составляет 373 рубля за смартфон и 746 рублей за ноутбук, а для моделей с данными в системе маркировки она снижается на треть. Ассоциация торговых компаний ждёт роста цен на эту технику на 1–10%.",
+   "source": "Коммерсантъ",
+   "url": "https://www.kommersant.ru/doc/9146173",
+   "shop": "/mobilnye-telefony/",
+   "shopText": "Смартфоны в каталоге"
   },
   {
    "tag": "Honor",
@@ -36,24 +54,6 @@
    "url": "https://www.gsmarena.com/the_honor_tablet_x10_note_is_going_on_sale_before_the_year_ends-news-76063.php",
    "shop": "/brand/Honor/",
    "shopText": "Honor в каталоге"
-  },
-  {
-   "tag": "Huawei",
-   "title": "Huawei открыла предзаказ на nova 17, премьера пройдёт 5 января",
-   "text": "Заказать nova 17 и широкоэкранный nova 17 View уже можно в китайском магазине VMall, базовая модель выйдет в версиях 12/256 и 12/512 ГБ. По данным инсайдеров, nova 17 получит Kirin 9010S и батарею на 7200 мА·ч, а у nova 17 View будут Kirin 9015S и 7000 мА·ч.",
-   "source": "GSMArena",
-   "url": "https://www.gsmarena.com/huawei_nova_17_design_officially_revealed_as_preorders_go_live-news-76090.php",
-   "shop": "/brand/Huawei/",
-   "shopText": "Huawei в каталоге"
-  },
-  {
-   "tag": "Рынок",
-   "title": "С 27 декабря в России начали взимать технологический сбор",
-   "text": "Базовая ставка составляет 373 рубля за смартфон и 746 рублей за ноутбук, а для моделей с данными в системе маркировки она снижается на треть. Ассоциация торговых компаний ждёт роста цен на эту технику на 1–10%.",
-   "source": "Коммерсантъ",
-   "url": "https://www.kommersant.ru/doc/9146173",
-   "shop": "/mobilnye-telefony/",
-   "shopText": "Смартфоны в каталоге"
   }
  ]
 }
