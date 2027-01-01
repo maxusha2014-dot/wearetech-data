@@ -1,6 +1,31 @@
 {
- "updated": "1 января 2027, 08:54",
+ "updated": "1 января 2027, 17:54",
  "items": [
+  {
+   "tag": "Google",
+   "title": "Google подняла цены на Pixel 11 через четыре месяца после старта",
+   "text": "С 1 января Pixel 11 Pro на 256 ГБ в американском Google Store стоит $1199 вместо $1099, а версия на 1 ТБ подорожала на $350, до $1799. Цены выросли также в Великобритании, Германии и Японии, где Pixel 11 Pro на 1 ТБ стал дороже на 29%.",
+   "source": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/Google-raises-Pixel-11-prices-by-up-to-29-in-the-US-UK-Germany-and-Japan-four-months-after-launch.1493358.0.html",
+   "shop": "/brand/Google/",
+   "shopText": "Google в каталоге"
+  },
+  {
+   "tag": "Samsung",
+   "title": "Galaxy S27 может подорожать на 10% по сравнению с Galaxy S26",
+   "text": "По данным инсайдеров, на которых ссылается корейский телеканал Seoul Economic TV, Samsung рассматривает стартовые цены около $1000 за Galaxy S27 и $1400 за Galaxy S27 Ultra. Причиной называют рост цен на память, а презентация четырёх моделей серии ожидается в феврале.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/new_report_points_to_a_10_galaxy_s27_price_hike_across_the_lineup-news-76133.php",
+   "shop": "/brand/Samsung/",
+   "shopText": "Samsung в каталоге"
+  },
+  {
+   "tag": "Рынок",
+   "title": "С 1 января покупки в зарубежных интернет-магазинах облагаются НДС",
+   "text": "Заказы дешевле 200 евро, которые раньше ввозились без пошлины и налога, теперь облагаются НДС по ставке 22%. На посылки дороже этого порога начисляются НДС 22% и таможенная пошлина 5%.",
+   "source": "Ведомости",
+   "url": "https://www.vedomosti.ru/society/articles/2026/12/27/1423214-chto-izmenitsya-v-yanvare"
+  },
   {
    "tag": "Honor",
    "title": "Honor X90 Pro Max с батареей на 13 500 мА·ч выйдет 4 января",
@@ -21,37 +46,12 @@
   },
   {
    "tag": "Рынок",
-   "title": "Доля китайских смартфонов в Европе за год упала с 25% до 19%",
-   "text": "По данным Financial Times, китайские бренды теряют европейский рынок, потому что из-за подорожания памяти почти исчезли дешёвые модели. В третьем квартале 2026 года Samsung заняла 35% поставок в Европе, Apple получила 31%, подсчитала Counterpoint.",
-   "source": "3DNews",
-   "url": "https://3dnews.ru/1153319/bum-ii-vitesnyaet-kitayskie-smartfoni-s-evropeyskogo-rinka-a-sanktsii-ssha-oslognyayut-rabotu-fabrik",
-   "shop": "/mobilnye-telefony/",
-   "shopText": "Смартфоны в каталоге"
-  },
-  {
-   "tag": "Samsung",
-   "title": "Samsung покажет на CES 2027 OLED-монитор с частотой 720 Гц",
-   "text": "В линейку Odyssey 2027 года вошли шесть моделей с диагональю от 32 до 57 дюймов. 49-дюймовый Odyssey OLED G9 работает в режиме Dual QHD на 360 Гц или в Dual HD на 720 Гц, цены и сроки продаж Samsung объявит позже.",
-   "source": "Samsung Newsroom",
-   "url": "https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027",
-   "shop": "/brand/Samsung/",
-   "shopText": "Samsung в каталоге"
-  },
-  {
-   "tag": "Рынок",
    "title": "С 27 декабря в России начали взимать технологический сбор",
    "text": "Базовая ставка составляет 373 рубля за смартфон и 746 рублей за ноутбук, а для моделей с данными в системе маркировки она снижается на треть. Ассоциация торговых компаний ждёт роста цен на эту технику на 1–10%.",
    "source": "Коммерсантъ",
    "url": "https://www.kommersant.ru/doc/9146173",
    "shop": "/mobilnye-telefony/",
    "shopText": "Смартфоны в каталоге"
-  },
-  {
-   "tag": "Рынок",
-   "title": "Память для смартфонов в начале 2027 года подорожает до 21%",
-   "text": "По прогнозу SigmaIntell, в первом квартале 2027 года контрактные цены на мобильную DRAM вырастут до 21%, а флеш-память UFS 3.1 на 256 ГБ подешевеет на 8%. Производители переводят мощности на память для серверов ИИ, а на флеш-память снижается спрос.",
-   "source": "3DNews",
-   "url": "https://3dnews.ru/1153297/pamyat-dlya-smartfonov-poshla-vraznos-operativnaya-podorogaet-na-21-a-fleshpamyat-podesheveet"
   }
  ]
 }
