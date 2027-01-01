@@ -1,6 +1,15 @@
 {
- "updated": "31 декабря 2026, 17:54",
+ "updated": "1 января 2027, 08:54",
  "items": [
+  {
+   "tag": "Honor",
+   "title": "Honor X90 Pro Max с батареей на 13 500 мА·ч выйдет 4 января",
+   "text": "Honor подтвердила, что смартфон получит аккумулятор на 13 500 мА·ч и 7-дюймовый экран с широким соотношением сторон. Премьера в Китае пройдёт 4 января 2027 года, на странице предзаказа указаны версии с 8 или 12 ГБ оперативной памяти и до 512 ГБ встроенной.",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/honor_x90_pro_max_with_7inch_display_and_13500mah_battery_launching_january_4-news-76081.php",
+   "shop": "/brand/Honor/",
+   "shopText": "Honor в каталоге"
+  },
   {
    "tag": "Huawei",
    "title": "Huawei показала nova 17 Super Edition с батареей на 12 100 мА·ч",
@@ -11,38 +20,22 @@
    "shopText": "Huawei в каталоге"
   },
   {
-   "tag": "Samsung",
-   "title": "Samsung не даст Galaxy S24 и Z Fold 6 новый сканер документов",
-   "text": "Улучшенный сканер из Galaxy S26 с One UI 8.5 получили Galaxy S25, Z Fold 7, Z Flip 7 и Z Fold SE, а Galaxy S24, Z Fold 6 и Z Flip 6 остались без него. Модератор Samsung Members объяснил это производительностью процессора, хотя в Z Fold SE стоит тот же Snapdragon 8 Gen 3 for Galaxy, что и в Galaxy S24 Ultra.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/31/flagmanam-2024-goda-ne-xvataet-moshhnosti-samsung-lisila-galaxy-s24-ultra-fold-6-i-flip-6-novogo-skanera-dokumentov-smartfonam-2024-goda-ne-xvataet-moshhnosti-samsung-lisila-galaxy-s24-ultra-fold-6-i-flip-6-novogo-skanera-dokumentov.html",
-   "shop": "/brand/Samsung/",
-   "shopText": "Samsung в каталоге"
-  },
-  {
-   "tag": "Samsung",
-   "title": "Samsung признала сбой статистики батареи на части Galaxy S26 Ultra",
-   "text": "После обновления до One UI 9 инструмент Battery Tracker на некоторых Galaxy S26 Ultra показывает «нет данных» вместо расхода заряда по приложениям. Samsung нашла причину и обещает исправление в одном из следующих обновлений приложения, срок не назван.",
-   "source": "iXBT",
-   "url": "https://www.ixbt.com/news/2026/12/31/ocerednoi-bag-v-galaxy-s26-ultra-nekotorye-smartfony-nepravilno-otobrazaiut-statistiku-rasxoda-batarei-samsung-priznala-problemu.html",
-   "shop": "/brand/Samsung/",
-   "shopText": "Samsung в каталоге"
-  },
-  {
    "tag": "Рынок",
-   "title": "Память для смартфонов в начале 2027 года подорожает до 21%",
-   "text": "По прогнозу SigmaIntell, в первом квартале 2027 года контрактные цены на мобильную DRAM вырастут до 21%, а флеш-память UFS 3.1 на 256 ГБ подешевеет на 8%. Производители переводят мощности на память для серверов ИИ, а на флеш-память снижается спрос.",
+   "title": "Доля китайских смартфонов в Европе за год упала с 25% до 19%",
+   "text": "По данным Financial Times, китайские бренды теряют европейский рынок, потому что из-за подорожания памяти почти исчезли дешёвые модели. В третьем квартале 2026 года Samsung заняла 35% поставок в Европе, Apple получила 31%, подсчитала Counterpoint.",
    "source": "3DNews",
-   "url": "https://3dnews.ru/1153297/pamyat-dlya-smartfonov-poshla-vraznos-operativnaya-podorogaet-na-21-a-fleshpamyat-podesheveet"
+   "url": "https://3dnews.ru/1153319/bum-ii-vitesnyaet-kitayskie-smartfoni-s-evropeyskogo-rinka-a-sanktsii-ssha-oslognyayut-rabotu-fabrik",
+   "shop": "/mobilnye-telefony/",
+   "shopText": "Смартфоны в каталоге"
   },
   {
-   "tag": "Android",
-   "title": "В коде Android 18 нашли функцию одного номера на двух смартфонах",
-   "text": "Android Authority обнаружила в бета-версии Android 18 функцию Fast Switch: номер работает на одном телефоне, а на втором звонки, SMS и мобильный интернет ограничиваются. Чтобы перенести номер обратно, достаточно заблокировать и разблокировать устройство. Google функцию пока не анонсировала.",
-   "source": "Android Authority",
-   "url": "https://www.androidauthority.com/android-18-fast-switch-multi-device-handling-teardown-3749271/",
-   "shop": "/brand/Google/",
-   "shopText": "Google в каталоге"
+   "tag": "Samsung",
+   "title": "Samsung покажет на CES 2027 OLED-монитор с частотой 720 Гц",
+   "text": "В линейку Odyssey 2027 года вошли шесть моделей с диагональю от 32 до 57 дюймов. 49-дюймовый Odyssey OLED G9 работает в режиме Dual QHD на 360 Гц или в Dual HD на 720 Гц, цены и сроки продаж Samsung объявит позже.",
+   "source": "Samsung Newsroom",
+   "url": "https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027",
+   "shop": "/brand/Samsung/",
+   "shopText": "Samsung в каталоге"
   },
   {
    "tag": "Рынок",
@@ -52,6 +45,13 @@
    "url": "https://www.kommersant.ru/doc/9146173",
    "shop": "/mobilnye-telefony/",
    "shopText": "Смартфоны в каталоге"
+  },
+  {
+   "tag": "Рынок",
+   "title": "Память для смартфонов в начале 2027 года подорожает до 21%",
+   "text": "По прогнозу SigmaIntell, в первом квартале 2027 года контрактные цены на мобильную DRAM вырастут до 21%, а флеш-память UFS 3.1 на 256 ГБ подешевеет на 8%. Производители переводят мощности на память для серверов ИИ, а на флеш-память снижается спрос.",
+   "source": "3DNews",
+   "url": "https://3dnews.ru/1153297/pamyat-dlya-smartfonov-poshla-vraznos-operativnaya-podorogaet-na-21-a-fleshpamyat-podesheveet"
   }
  ]
 }
