@@ -1,6 +1,24 @@
 {
- "updated": "1 января 2027, 17:54",
+ "updated": "2 января 2027, 09:00",
  "items": [
+  {
+   "tag": "Samsung",
+   "title": "Презентация Galaxy S27 пройдёт 17 февраля, по данным инсайдеров",
+   "text": "По данным инсайдеров, Samsung покажет серию Galaxy S27 на Galaxy Unpacked 17 февраля 2027 года, на восемь дней раньше, чем S26 в прошлом году. В линейке впервые будет четыре модели: к S27, S27+ и S27 Ultra добавится Galaxy S27 Pro.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2027/01/02/samsung-lomaet-tradicii-nazvana-tocnaia-data-anonsa-galaxy-s27-v-lineike-vpervye-poiavitsia-galaxy-s27-pro.html",
+   "shop": "/brand/Samsung/",
+   "shopText": "Samsung в каталоге"
+  },
+  {
+   "tag": "AnTuTu",
+   "title": "AnTuTu назвала самые выгодные смартфоны 2026 года",
+   "text": "В подборку AnTuTu по соотношению цены и производительности на китайском рынке вошли Honor Win RT2 с батареей на 12 070 мА·ч за 3149 юаней и Redmi K100 с батареей на 10 000 мА·ч за 2549 юаней. Redmi K100 возглавлял ценовой рейтинг AnTuTu в октябре и ноябре 2026 года.",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2027/01/01/nazvany-samye-vygodnye-smartfony-2026-goda-po-sootnoseniiu-ceny-i-proizvoditelnosti-eto-honor-win-rt2-i-redmi-k100.html",
+   "shop": "/mobilnye-telefony/",
+   "shopText": "Смартфоны в каталоге"
+  },
   {
    "tag": "Google",
    "title": "Google подняла цены на Pixel 11 через четыре месяца после старта",
@@ -9,15 +27,6 @@
    "url": "https://www.notebookcheck.net/Google-raises-Pixel-11-prices-by-up-to-29-in-the-US-UK-Germany-and-Japan-four-months-after-launch.1493358.0.html",
    "shop": "/brand/Google/",
    "shopText": "Google в каталоге"
-  },
-  {
-   "tag": "Samsung",
-   "title": "Galaxy S27 может подорожать на 10% по сравнению с Galaxy S26",
-   "text": "По данным инсайдеров, на которых ссылается корейский телеканал Seoul Economic TV, Samsung рассматривает стартовые цены около $1000 за Galaxy S27 и $1400 за Galaxy S27 Ultra. Причиной называют рост цен на память, а презентация четырёх моделей серии ожидается в феврале.",
-   "source": "GSMArena",
-   "url": "https://www.gsmarena.com/new_report_points_to_a_10_galaxy_s27_price_hike_across_the_lineup-news-76133.php",
-   "shop": "/brand/Samsung/",
-   "shopText": "Samsung в каталоге"
   },
   {
    "tag": "Рынок",
@@ -43,15 +52,6 @@
    "url": "https://www.ixbt.com/news/2026/12/31/huawei-ustanovila-v-smartfon-rekordnuiu-batareiu-12-100-mac-opublikovano-pervoe-oficialnoe-izobrazenie-nova-17-super-edition.html",
    "shop": "/brand/Huawei/",
    "shopText": "Huawei в каталоге"
-  },
-  {
-   "tag": "Рынок",
-   "title": "С 27 декабря в России начали взимать технологический сбор",
-   "text": "Базовая ставка составляет 373 рубля за смартфон и 746 рублей за ноутбук, а для моделей с данными в системе маркировки она снижается на треть. Ассоциация торговых компаний ждёт роста цен на эту технику на 1–10%.",
-   "source": "Коммерсантъ",
-   "url": "https://www.kommersant.ru/doc/9146173",
-   "shop": "/mobilnye-telefony/",
-   "shopText": "Смартфоны в каталоге"
   }
  ]
 }
